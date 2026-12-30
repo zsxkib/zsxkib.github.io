@@ -1,11 +1,11 @@
 main {width:min(88%,43rem);padding-top:2rem}
 .mast {display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.95rem;padding-bottom:1rem;border-bottom:1px solid var(--rule);margin-bottom:2.6rem}
-h1 {font-size:clamp(2.55rem,7vw,4.3rem);letter-spacing:-.05em}
-h2 {font-size:clamp(1.8rem,5vw,2.3rem);line-height:1.12}
+h1 {font-size:clamp(2.1rem,4.2vw,3rem);letter-spacing:-.024em}
+h2 {font-size:clamp(1.55rem,3vw,1.8rem);line-height:1.12}
 strong {color:var(--ink);font-variant-numeric:tabular-nums}
 p + p,.prose p,section p {margin-top:.94rem}
 figure {margin:1.9rem 0 1.5rem;padding:1.35rem clamp(.9rem,3vw,1.5rem);border-radius:.6rem;background:var(--tint)}
-figure h2 {font-size:clamp(1.6rem,4.5vw,2rem)}
+figure h2 {font-size:clamp(1.44rem,3vw,1.65rem)}
 figcaption p {margin-top:.45rem}
 svg {width:100%;max-width:33rem;display:block;overflow:visible;margin:1.5rem auto .6rem;color:var(--ink);font:500 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
 svg text,svg circle {fill:currentColor}

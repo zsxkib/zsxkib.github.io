@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>Reference portrait and five facial landmarks. Schematic.</title>
+<rect width="352" height="236" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<defs>
+<g id="p">
+ <rect width="135" height="148" rx="4" fill="currentColor"/>
+ <path d="M9 148v-9q4-19 44-28v-18h29v18q38 8 44 28v9Z" fill="#3a5873"/>
+ <path d="M53 118l14 12 15-12v-25H53Z" fill="#c98b70"/>
+ <path d="M33 64Q33 23 67 19T101 65L95 87Q89 99 68 107Q47 100 40 87Z" fill="#e4ad8e"/>
+ <path d="M33 69Q16 27 47 15Q74-5 104 24L98 69L91 41Q61 48 45 34Z" fill="#263342"/>
+ <path fill="none" stroke="#6c4034" stroke-width="2" d="M44 62l11-2m23 0 11 2m-21 3-3 11 5 1m-14 10q11 4 22 0"/>
+</g>
+</defs>
+<use href="#p" transform="translate(17 25)" color="#e4eef8"/>
+<g transform="translate(200 25)">
+ <rect width="135" height="148" rx="4" fill="#142b49"/>
+ <g stroke="#305074" stroke-width=".9"><path d="M0 30h135M0 60h135M0 90h135M0 120h135M27 0v148M54 0v148M81 0v148M108 0v148"/></g>
+ <path d="M30 64Q29 15 67 15T105 64L96 87Q90 101 67 109Q44 101 38 87Z" stroke="#889db6" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+</g>
+<path d="M162 99h27m-9-9 9 9-9 9" fill="none" stroke="#526880" stroke-width="3"/>
+<g transform="translate(17 25)"><path d="M49 65 67 77 85 65M56 88 67 77 78 88" fill="none" stroke="#71eef0" stroke-width="2.5"/><circle cx="49" cy="65" r="4.8" fill="#5cdae5" stroke="#17334b" stroke-width="1.4"/><circle cx="85" cy="65" r="4.8" fill="#5cdae5" stroke="#17334b" stroke-width="1.4"/><circle cx="67" cy="77" r="4.8" fill="#ffbd44" stroke="#17334b" stroke-width="1.4"/><circle cx="56" cy="88" r="4.8" fill="#fe7378" stroke="#17334b" stroke-width="1.4"/><circle cx="78" cy="88" r="4.8" fill="#fe7378" stroke="#17334b" stroke-width="1.4"/></g><g transform="translate(200 25)"><path d="M49 65 67 77 85 65M56 88 67 77 78 88" fill="none" stroke="#71eef0" stroke-width="2.5"/><circle cx="49" cy="65" r="4.8" fill="#5cdae5" stroke="#17334b" stroke-width="1.4"/><circle cx="85" cy="65" r="4.8" fill="#5cdae5" stroke="#17334b" stroke-width="1.4"/><circle cx="67" cy="77" r="4.8" fill="#ffbd44" stroke="#17334b" stroke-width="1.4"/><circle cx="56" cy="88" r="4.8" fill="#fe7378" stroke="#17334b" stroke-width="1.4"/><circle cx="78" cy="88" r="4.8" fill="#fe7378" stroke="#17334b" stroke-width="1.4"/></g><text x="84" y="204" font-size="17" font-weight="400" text-anchor="middle" fill="#152d4a">Reference</text>
+<text x="268" y="204" font-size="17" font-weight="400" text-anchor="middle" fill="#152d4a">Keypoints</text>
+
+</g>
+</svg>

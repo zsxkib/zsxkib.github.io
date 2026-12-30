@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>Two kinds of Wikipedia retrieval and three articles for answering a question. Schematic.</title>
+<rect width="352" height="236" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<text x="176" y="29" font-size="18" font-weight="700" text-anchor="middle" fill="#152d4a">Question</text>
+<g fill="none" stroke="#8ba3ba" stroke-width="2"><path d="M176 38v11H88v12m88-12h88v12M88 103v15h176v-15M176 118v14M176 168v17"/></g><rect x="15" y="60" width="146" height="43" rx="4" fill="#e6f1fb"/><text x="88" y="88" font-size="18" font-weight="600" text-anchor="middle" fill="#1369bb">TF-IDF</text>
+<rect x="191" y="60" width="146" height="43" rx="4" fill="#e6f1fb"/><text x="264" y="88" font-size="18" font-weight="600" text-anchor="middle" fill="#1369bb">Embeddings</text>
+<rect x="108" y="131" width="36" height="37" rx="2" fill="#fff" stroke="#3c8898" stroke-width="1.8"/><path d="M115 141h22m-22 8h21m-21 8h13" stroke="#3c8898" stroke-width="2"/><rect x="158" y="131" width="36" height="37" rx="2" fill="#fff" stroke="#3c8898" stroke-width="1.8"/><path d="M165 141h22m-22 8h21m-21 8h13" stroke="#3c8898" stroke-width="2"/><rect x="208" y="131" width="36" height="37" rx="2" fill="#fff" stroke="#3c8898" stroke-width="1.8"/><path d="M215 141h22m-22 8h21m-21 8h13" stroke="#3c8898" stroke-width="2"/><rect x="77" y="184" width="198" height="38" rx="4" fill="#dff4ec"/><text x="176" y="209" font-size="18" font-weight="700" text-anchor="middle" fill="#048679">Answer</text>
+
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>AUC on FaceShifter video under random and averaged frame sampling</title>
+<rect width="352" height="236" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<text x="157" y="27" font-size="16" font-weight="400" text-anchor="middle" fill="#5f6e7b">Random</text>
+<text x="279" y="27" font-size="16" font-weight="400" text-anchor="middle" fill="#5f6e7b">Averaged</text>
+<path d="M162 38v171M272 38v171" stroke="#cfd9e5" stroke-width="2"/><path d="M162 53L272 199" fill="none" stroke="#1369bb" stroke-width="4"/><circle cx="162" cy="53" r="5.5" fill="#1369bb"/><circle cx="272" cy="199" r="5.5" fill="#1369bb"/><text x="10" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#1369bb">Meso4</text>
+<text x="149" y="58" font-size="15" font-weight="700" text-anchor="end" fill="#1369bb">0.704</text>
+<text x="284" y="204" font-size="15" font-weight="700" text-anchor="start" fill="#1369bb">0.631</text>
+<path d="M162 77L272 137" fill="none" stroke="#048679" stroke-width="4"/><circle cx="162" cy="77" r="5.5" fill="#048679"/><circle cx="272" cy="137" r="5.5" fill="#048679"/><text x="10" y="82" font-size="14" font-weight="400" text-anchor="start" fill="#048679">MesoInception</text>
+<text x="149" y="82" font-size="15" font-weight="700" text-anchor="end" fill="#048679">0.692</text>
+<text x="284" y="142" font-size="15" font-weight="700" text-anchor="start" fill="#048679">0.662</text>
+<path d="M162 135L272 111" fill="none" stroke="#b45119" stroke-width="4"/><circle cx="162" cy="135" r="5.5" fill="#b45119"/><circle cx="272" cy="111" r="5.5" fill="#b45119"/><text x="10" y="140" font-size="14" font-weight="400" text-anchor="start" fill="#b45119">ViT</text>
+<text x="149" y="140" font-size="15" font-weight="700" text-anchor="end" fill="#b45119">0.663</text>
+<text x="284" y="116" font-size="15" font-weight="700" text-anchor="start" fill="#b45119">0.675</text>
+
+</g>
+</svg>

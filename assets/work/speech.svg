@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>Illustration of a price prompt evaluated with two recognisers.</title>
+<rect width="352" height="236" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<text x="176" y="32" font-size="19" font-weight="700" text-anchor="middle" fill="#152d4a">“Your total is $18.50.”</text>
+<text x="176" y="57" font-size="16" font-weight="400" text-anchor="middle" fill="#5f6e7b">Text to speech</text>
+<path stroke="#1369bb" stroke-width="2.2" stroke-linecap="round" d="M27 99.4v1.1M30 98.9v2.2M33 99.5v1.0M36 99.1v1.8M39 99.5v0.9M42 99.4v1.2M45 98.8v2.5M48 99.3v1.4M51 98.8v2.5M54 98.7v2.7M57 98.2v3.6M60 97.4v5.2M63 97.3v5.3M66 93.0v13.9M69 95.5v9.0M72 92.6v14.7M75 93.1v13.9M78 87.7v24.5M81 83.0v34.0M84 70.9v58.2M87 79.8v40.5M90 84.9v30.1M93 81.7v36.6M96 66.5v67.0M99 87.5v25.1M102 78.1v43.7M105 84.2v31.6M108 81.2v37.6M111 87.2v25.7M114 83.0v33.9M117 86.2v27.6M120 84.6v30.8M123 81.8v36.4M126 86.2v27.7M129 91.8v16.4M132 93.0v14.0M135 83.7v32.7M138 88.9v22.1M141 92.1v15.8M144 83.8v32.4M147 87.1v25.8M150 84.3v31.4M153 80.8v38.4M156 87.7v24.6M159 85.5v29.0M162 75.5v49.0M165 87.5v24.9M168 75.4v49.2M171 87.7v24.6M174 76.8v46.4M177 77.4v45.2M180 74.5v51.0M183 78.1v43.7M186 85.0v29.9M189 90.6v18.8M192 92.3v15.4M195 89.8v20.5M198 91.3v17.4M201 95.6v8.9M204 90.8v18.4M207 93.9v12.3M210 93.0v13.9M213 95.7v8.6M216 95.4v9.2M219 96.5v7.0M222 93.9v12.2M225 93.9v12.3M228 91.9v16.2M231 91.5v17.0M234 86.1v27.8M237 84.3v31.4M240 91.5v17.1M243 88.1v23.7M246 90.5v18.9M249 83.3v33.3M252 78.5v43.1M255 89.2v21.7M258 81.0v38.1M261 87.8v24.5M264 92.0v16.0M267 82.0v36.1M270 88.2v23.5M273 91.0v18.1M276 88.4v23.1M279 91.5v17.1M282 90.4v19.2M285 91.0v18.1M288 92.1v15.8M291 91.8v16.5M294 94.6v10.7M297 96.4v7.2M300 96.9v6.2M303 97.3v5.5M306 96.2v7.6M309 97.2v5.5M312 96.5v7.0M315 97.7v4.7M318 97.6v4.7M321 97.5v5.0M324 99.1v1.7"/>
+<path d="M176 138v14H92v13m84-13h82v13" fill="none" stroke="#6888ad" stroke-width="2"/><rect x="20" y="166" width="147" height="47" rx="5" fill="#e6f1fb"/><text x="93" y="196" font-size="18" font-weight="700" text-anchor="middle" fill="#1369bb">Whisper-1</text>
+<rect x="185" y="166" width="147" height="47" rx="5" fill="#e6f1fb"/><text x="258" y="196" font-size="18" font-weight="700" text-anchor="middle" fill="#1369bb">Nova-3</text>
+
+</g>
+</svg>

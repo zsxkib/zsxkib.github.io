@@ -3,104 +3,127 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, noarchive">
-  <title>Sakib Ahamed · Research and engineering profile</title>
-  <meta name="description" content="Research interests, software contributions and contact details for Sakib Ahamed, AI Engineer at Statecraft.">
-  <link rel="stylesheet" href="/portfolio.css">
+  <title>Sakib Ahamed · Research profile</title>
+  <link rel="canonical" href="https://zsxkib.github.io/profile/">
+  <meta name="description" content="Sakib Ahamed, AI engineer at Statecraft. Research interests, University of Edinburgh thesis, software used in research, open-source work and contact details.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Sakib Ahamed · Research profile">
+  <meta property="og:url" content="https://zsxkib.github.io/profile/">
+  <meta property="og:description" content="Sakib Ahamed, AI engineer at Statecraft. Research interests, University of Edinburgh thesis, software used in research, open-source work and contact details.">
+  <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
+  <meta property="og:image:alt" content="Sakib Ahamed">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/sa.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/lato/regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/academic.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Sakib Ahamed",
+    "alternateName": [
+      "zsxkib",
+      "zsakib_"
+    ],
+    "jobTitle": "AI Engineer",
+    "url": "https://zsxkib.github.io/",
+    "image": "https://zsxkib.github.io/images/sakib-ahamed.jpg",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Statecraft",
+      "url": "https://statecraft.ai/"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Edinburgh"
+    },
+    "sameAs": [
+      "https://github.com/zsxkib",
+      "https://replicate.com/zsxkib",
+      "https://x.com/zsakib_"
+    ]
+  }
+}
+  </script>
 </head>
 <body>
+<a class="skip" href="#content">Skip to main content</a>
 <main id="top">
-<header>
-  <div class="identity">
-    <div>
-      <h1>Sakib Ahamed</h1>
-      <p class="role">AI Engineer at <a href="https://statecraft.ai/">Statecraft</a></p>
-      <address id="contact">zsakib.ahamed@gmail.com</address>
-    </div>
-    <img class="landscape" src="/images/ridgeline.svg" alt="" width="440" height="178">
+<header class="bio">
+  <div>
+    <h1>Sakib Ahamed</h1>
+    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. I work on machine learning systems, with a particular interest in generative video, speech synthesis and how we evaluate models on unfamiliar data.</p>
+    <p>Previously I worked at Hedra, Replicate and Lenz Labs. I earned my MInf with First Class Honours at the University of Edinburgh, where I studied deepfake detection.</p>
+    <address id="contact">zsakib.ahamed@gmail.com</address>
+    <nav class="links personal" aria-label="Profiles">
+        <a href="/">Homepage</a>
+        <span aria-hidden="true">/</span> <a href="/Sakib.Ahamed.CV.pdf">CV</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib">GitHub</a>
+        <span aria-hidden="true">/</span> <a href="https://replicate.com/zsxkib">Replicate</a>
+        <span aria-hidden="true">/</span> <a href="https://x.com/zsakib_">X</a>
+      </nav>
   </div>
-  <p class="intro">I work on model inference and evaluation. I’m interested in how dataset design affects what a test can tell us, and how to make research software easier to reproduce.</p>
-  <nav class="links" aria-label="Profiles">
-    <a href="/">Full portfolio →</a>
-    <a rel="me" href="https://github.com/zsxkib">GitHub <span>@zsxkib</span></a>
-    <a rel="me" href="https://replicate.com/zsxkib">Replicate <span>@zsxkib</span></a>
-    <a rel="me" href="https://x.com/zsakib_">X <span>@zsakib_</span></a>
-  </nav>
+  <img class="portrait" src="/images/sakib-ahamed.jpg" width="400" height="400" alt="Sakib Ahamed" fetchpriority="high">
 </header>
+<div id="content">
 <section aria-labelledby="research">
   <h2 id="research">Research</h2>
-  <article>
-    <div class="meta">University of Edinburgh · MInf · 2022</div>
-    <h3>A.I. Vision for Social Good: Deepfake Video Detection</h3>
-    <p>For my master’s thesis, I kept the people in the Celeb-DF v2 test set out of training. I compared three families of detectors across changes in frame sampling, evaluation method and test data. Edinburgh lists it among its <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">outstanding projects</a>.</p>
-    <div class="links"><a href="/deepfake-detection/rankings/">Compare detector rankings →</a><a href="/deepfake-detection/">All 225 results →</a><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">Thesis (PDF)</a></div>
+  <article class="feature">
+    <a class="figure" href="/deepfake-detection/" tabindex="-1"><img width="352" height="236" src="/assets/work/detector.svg" alt="Plot of deepfake detection results"></a>
+    <div>
+      <h3><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">A.I. Vision for Social Good: Deepfake Video Detection</a></h3>
+      <p class="credit">Sakib Ahamed · MInf thesis, University of Edinburgh, 2022</p>
+      <p>I compared convolutional networks, a variational autoencoder and a Vision Transformer across different types of manipulated video. Edinburgh included my thesis in its <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">outstanding projects list</a>.</p>
+      <div class="links">
+        <a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">thesis</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/MInf-2.0-DeepFake-Detection">code</a>
+        <span aria-hidden="true">/</span> <a href="/deepfake-detection/table-8-1.csv">data</a>
+        <span aria-hidden="true">/</span> <a href="/deepfake-detection/">225 results</a>
+      </div>
+    </div>
+  </article>
+  <article class="feature">
+    <a class="figure" href="/deepfake-detection/rankings/" tabindex="-1"><img width="352" height="236" src="/assets/work/ranking.svg" alt="Plot of deepfake detection results"></a>
+    <div>
+      <h3><a href="/deepfake-detection/rankings/">When the runner-up is the safer choice</a></h3>
+      <p class="credit">Interactive research note, 2026</p>
+      <p>I revisited the thesis results to ask how a choice of detector holds up when the method for sampling frames changes. Explore the effect of treating near ties as equivalent.</p>
+      <div class="links">
+        <a href="/deepfake-detection/rankings/">note</a>
+        <span aria-hidden="true">/</span> <a href="/deepfake-detection/rankings/comparisons.csv">comparison data</a>
+        <span aria-hidden="true">/</span> <a href="/deepfake-detection/rankings/compare.py">analysis code</a>
+      </div>
+    </div>
   </article>
 </section>
 <section aria-labelledby="use">
-  <h2 id="use">Software in research</h2>
-  <div>
-    <article>
-      <div class="meta">Dograh · Engineering benchmark · 2026</div>
-      <h3>How speech models read dates, prices and phone numbers</h3>
-      <p>Dograh’s <a href="https://dograh.com/hub/experiments/tts-verbalization-benchmark">benchmark</a> compared seven speech models on 1,080 English sentences. Its <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/results/manifests/chatterbox-multilingual.json#L39-L46">run record</a> identifies the <a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">Chatterbox Multilingual deployment</a> I built for Resemble AI’s model.</p>
-    </article>
-    <article>
-      <div class="meta">Hume AI Research · Preprint · 2026</div>
-      <h3>RW-Voice-EQ Bench</h3>
-      <p>Hume’s team evaluated speech systems including Nari Labs’ Dia. <a href="https://arxiv.org/html/2607.14846#A1.T4.9.23.2">Table 4</a> identifies the <a href="https://replicate.com/zsxkib/dia">Dia deployment</a> I built at Replicate.</p>
-    </article>
-    <article>
-      <div class="meta">Universitat Ramon Llull · Conference paper · 2024</div>
-      <h3>DemetrIA</h3>
-      <p>The authors describe the dataset preparation and model training steps in <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=3">section 2.2</a>. References 21 and 22 cite the <a href="/#voice">two RVC tools I adapted for Replicate</a> under my handle, zsxkib.</p>
-    </article>
-  </div>
+  <h2 id="use">Research using my software</h2>
+  <ul class="entries">
+    <li><span>Dograh Research, 2026</span><div>The <a href="https://dograh.com/hub/experiments/tts-verbalization-benchmark">TTS verbalization benchmark</a> tested seven speech models on 1,080 English sentences. Its <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/results/manifests/chatterbox-multilingual.json#L39-L46">run manifest</a> identifies my <a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">Chatterbox Multilingual deployment</a>.</div></li>
+    <li><span>Hume AI, 2026</span><div>The authors of <a href="https://arxiv.org/abs/2607.14846">RW-Voice-EQ Bench</a> used my <a href="https://replicate.com/zsxkib/dia">Dia deployment</a> in their evaluation. See <a href="https://arxiv.org/pdf/2607.14846#page=29">Table 4</a> in the preprint.</div></li>
+    <li><span>Universitat Ramon Llull, 2024</span><div>Jesús Vaquerizo-Serrano and Marc Arnela describe their <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=3">voice reconstruction workflow</a> in DemetrIA. References 21 and 22 cite <a href="/#voice">my RVC tools</a> under my GitHub handle, zsxkib.</div></li>
+  </ul>
 </section>
-<section class="work" aria-labelledby="projects">
-  <h2 id="projects">Engineering</h2>
-  <div>
-    <article>
-      <svg class="mark" viewBox="0 0 90 60" aria-hidden="true" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-        <path d="M3 29v2"/><path d="M7 27v6"/><path d="M11 24v12"/><path d="M15 27v6"/><path d="M19 20v20"/><path d="M23 23v14"/><path d="M27 13v34"/><path d="M31 3v54" stroke="var(--sun)"/><path d="M35 12v36" stroke="var(--sun)"/><path d="M39 7v46" stroke="var(--sun)"/><path d="M43 19v22"/><path d="M47 26v8"/><path d="M51 22v16"/><path d="M55 27v6"/><path d="M59 23v14"/><path d="M63 18v24"/><path d="M67 11v38"/><path d="M71 16v28"/><path d="M75 25v10"/><path d="M79 21v18"/><path d="M83 26v8"/><path d="M87 29v2"/>
-      </svg>
-      <div>
-        <h3>MMAudio</h3>
-        <p>I wrote <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">prediction code</a> for synchronized video and sound. <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> integrated my deployment into its sound effects feature.</p>
-      </div>
-    </article>
-    <article>
-      <svg class="mark" viewBox="0 0 90 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M17 19V6h14M59 6h14v13M73 41v13H59M31 54H17V41"/>
-        <ellipse cx="45" cy="30" rx="16" ry="22" stroke-dasharray="2 2.5"/>
-        <path d="M45 27v6h-3M38 40q7 5 14 0"/>
-        <g fill="var(--sun)" stroke="none"><circle cx="38" cy="24" r="2.6"/><circle cx="52" cy="24" r="2.6"/></g>
-      </svg>
-      <div>
-        <h3>InstantID</h3>
-        <p>The team <a href="https://github.com/instantX-research/InstantID/pull/23">merged my Cog integration</a> for running their model locally on a compatible GPU.</p>
-      </div>
-    </article>
-    <article>
-      <svg class="mark" viewBox="0 0 90 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
-        <path d="M45 28l34 15-34 15-34-15z" fill="var(--paper)"/><path d="M45 22l34 15-34 15-34-15z" fill="var(--paper)"/><path d="M45 16l34 15-34 15-34-15z" fill="var(--paper)"/><path d="M45 10l34 15-34 15-34-15z" fill="var(--paper)"/><path d="M45 4l34 15-34 15-34-15z" fill="var(--paper)"/><circle cx="45" cy="19" r="5.2" stroke="none" fill="var(--sun)"/>
-      </svg>
-      <div>
-        <h3>PuLID for FLUX</h3>
-        <p>I provided a <a href="https://github.com/ToTheBeginning/PuLID/blob/1aa2fc7df4bf51080df39f355f9abdc1cbfefbaa/README.md#L97">hosted demo</a>. <a href="https://github.com/AIProxyTeam/AIProxySwift/commit/553c5b14f96dc294b907eb3b67f197d00826240d">AIProxySwift</a> adopted its API schema and version.</p>
-      </div>
-    </article>
-    <div class="links"><a href="/#open-source">More open-source work →</a></div>
-  </div>
+<section aria-labelledby="open-source">
+  <h2 id="open-source">Selected open-source contributions</h2>
+  <ul class="entries">
+    <li><span>Video and audio</span><div>I built the <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">MMAudio predictor</a> that <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> integrated for sound effects, and wrote <a href="https://github.com/zsxkib/cog-create-video-dataset/blob/cafb75d6d7425d9233825670767aabd6f66ac062/create-video-dataset.py">video preparation software</a> that <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ImpactFrames</a> built on.</div></li>
+    <li><span>Computer vision</span><div>The teams behind <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a>, <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a> and <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> merged my integrations. The <a href="https://github.com/ToTheBeginning/PuLID/blob/1aa2fc7df4bf51080df39f355f9abdc1cbfefbaa/README.md#L97">PuLID authors</a> credit my demos for portrait generation.</div></li>
+  </ul>
 </section>
 <section aria-labelledby="articles">
-  <h2 id="articles">Writing</h2>
-  <article>
-    <h3>Experiments at Replicate</h3>
-    <p>I tested how <a href="https://replicate.com/blog/wan-21-parameter-sweep">guidance and shift affect Wan2.1</a> and benchmarked <a href="https://replicate.com/blog/run-stable-diffusion-3-on-apple-silicon-mac">Stable Diffusion 3 on Apple Silicon</a>.</p>
-    <div class="links"><a href="/#articles">All seven articles →</a></div>
-  </article>
+  <h2 id="articles">Technical writing and talks</h2>
+  <p>My engineering articles include a <a href="https://replicate.com/blog/wan-21-parameter-sweep">Wan2.1 parameter sweep</a> and a <a href="https://replicate.com/blog/run-stable-diffusion-3-on-apple-silicon-mac">benchmark of Stable Diffusion 3 on Apple Silicon</a>. I spoke at <a href="https://luma.com/us75jzoq">Brave AI’s Toronto hackathon</a> in 2025.</p>
+  <div class="links">
+        <a href="/#articles">all seven articles</a>
+        <span aria-hidden="true">/</span> <a href="/#speaking">talks and videos</a>
+        <span aria-hidden="true">/</span> <a href="/#projects">project archive</a>
+      </div>
 </section>
-<footer><a href="/">Sakib Ahamed</a><a href="#top">Back to top ↑</a></footer>
+</div>
+<footer><a href="/">← Full portfolio</a><a href="#contact">Contact</a></footer>
 </main>
 </body>
 </html>

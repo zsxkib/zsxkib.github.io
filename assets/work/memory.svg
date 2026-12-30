@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>Swap the 3B and 7B checkpoints on one GPU.</title>
+<rect width="352" height="236" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<text x="176" y="29" font-size="18" font-weight="700" text-anchor="middle" fill="#152d4a">Model cache</text>
+<rect x="22" y="44" width="139" height="55" rx="5" fill="#e0edfd" stroke="#1369bb" stroke-width="1.6"/><text x="91" y="78" font-size="18" font-weight="700" text-anchor="middle" fill="#1369bb">3B weights</text>
+<rect x="191" y="44" width="139" height="55" rx="5" fill="#dff4ec" stroke="#048679" stroke-width="1.6"/><text x="260" y="78" font-size="18" font-weight="700" text-anchor="middle" fill="#048679">7B weights</text>
+<g fill="none" stroke="#246bb3" stroke-width="3">
+ <path d="M92 100v27h48v29m-8-9 8 9 8-9"/>
+ <path d="M214 157v-30h47v-25m-8 9 8-9 8 9" stroke="#048679"/>
+</g>
+<rect x="88" y="160" width="178" height="52" rx="5" fill="#223957"/>
+<circle cx="116" cy="186" r="19" fill="none" stroke="#94b7df" stroke-width="1.5"/><path transform="rotate(0.00 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><path transform="rotate(51.43 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><path transform="rotate(102.86 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><path transform="rotate(154.29 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><path transform="rotate(205.71 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><path transform="rotate(257.14 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><path transform="rotate(308.57 116 186)" fill="#94b7df" d="M116 185l-4-14q8-4 8 4Z"/><text x="199" y="193" font-size="18" font-weight="700" text-anchor="middle" fill="white">One GPU</text>
+
+</g>
+</svg>

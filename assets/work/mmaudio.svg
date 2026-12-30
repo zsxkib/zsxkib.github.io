@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>A diving cat. The soundtrack lines up with the splash. Illustration.</title>
+<rect width="352" height="236" fill="#fafcff"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7dbef0"/><stop offset="1" stop-color="#e5f7ff"/></linearGradient>
+ <linearGradient id="aqua" x2="0" y2="1"><stop stop-color="#18b3ce"/><stop offset="1" stop-color="#08709d"/></linearGradient>
+ <g id="frame">
+  <rect x="0" y="0" width="102" height="112" rx="3" fill="url(#sky)"/>
+  <path fill="#ffffff" opacity=".7" d="M0 19Q9 6 15 16Q33 10 36 23H0ZM76 40Q81 29 87 33Q97 20 102 34V41Z"/>
+  <path fill="#9ab9c4" d="M0 72h102v8H0z"/>
+  <path stroke="#fff" stroke-width="4" d="M0 78h102"/>
+  <path fill="url(#aqua)" d="M0 80h102v32H0z"/>
+  <path stroke="#cffbff" stroke-linecap="round" opacity=".8" stroke-width="2.5" d="M0 88h21m7-2h25m11 8h24m-76 5h37m6 7h14m5-22h16"/>
+ </g>
+ <g id="cat" fill="#19283b">
+  <path d="M14 1l5 6 6-3 1 8a8 8 0 0 1-13 5L7 20 1 18 6 9l8-1z"/>
+  <ellipse cx="1" cy="15" rx="13" ry="7"/>
+  <path stroke="#19283b" fill="none" stroke-width="3.7" stroke-linecap="round" d="M9 17l11 8 11-1m-21-9 21 3m-41-5-11 4-8-9m20 4-11-4-7-6m19 8C-30 3-20-9-37-6"/>
+  <circle cx="22" cy="10" r="1.25" fill="#ffe9b2"/>
+ </g>
+</defs>
+<use href="#frame" x="14" y="18"/><use href="#frame" x="125" y="18"/><use href="#frame" x="236" y="18"/>
+<path d="M14 68h36v5H14z" fill="#275781"/><path d="M14 65h36v3H14z" fill="#fff"/>
+<use href="#cat" transform="translate(64 37) rotate(-6) scale(.92)"/>
+<use href="#cat" transform="translate(182 55) rotate(42)"/>
+<g fill="#fff">
+ <path d="M246 98q15-4 21-1l-12-22q16 8 23 18l1-32 9 26 12-18-2 22 18-10-11 15 20 3q-37 13-79-1Z"/>
+ <ellipse cx="281" cy="102" rx="24" ry="3"/><circle cx="268" cy="64" r="3"/><circle cx="290" cy="56" r="2.4"/><circle cx="311" cy="73" r="3.5"/><circle cx="253" cy="66" r="2"/><circle cx="301" cy="56" r="2"/>
+</g>
+<path d="M14 175H338" stroke="#b0c1d2" stroke-width="1.7"/>
+<path d="M281 130V213" stroke="#da673d" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path stroke="#1369bb" stroke-width="2" stroke-linecap="round" d="M15 174.2v1.7M18 173.2v3.5M21 174.1v1.7M24 173.2v3.6M27 173.9v2.2M30 173.2v3.5M33 170.3v9.3M36 171.7v6.5M39 167.8v14.4M42 166.7v16.5M45 164.6v20.7M48 162.5v25.0M51 165.6v18.9M54 158.0v34.1M57 167.8v14.3M60 167.4v15.1M63 170.3v9.3M66 169.2v11.5M69 168.8v12.3M72 166.0v18.1M75 169.2v11.7M78 170.7v8.6M81 169.6v10.8M84 164.4v21.2M87 170.7v8.7M90 166.6v16.8M93 168.2v13.5M96 166.2v17.7M99 168.5v13.0M102 166.1v17.9M105 167.6v14.8M108 166.8v16.5M111 165.4v19.3M114 167.8v14.4M117 170.8v8.4M120 171.5v7.1M123 166.9v16.1M126 169.8v10.5M129 171.5v7.0M132 168.6v12.9M135 170.5v8.9M138 170.4v9.2M141 170.3v9.4M144 172.5v5.0M147 172.6v4.9M150 171.5v7.0M153 173.5v3.1M156 172.3v5.4M159 173.7v2.5M162 172.6v4.7M165 172.6v4.8M168 171.9v6.1M171 171.9v6.2M174 172.4v5.3M177 172.9v4.3M180 172.8v4.5M183 171.2v7.5M186 171.1v7.8M189 172.6v4.7M192 169.6v10.8M195 171.3v7.5M198 171.0v8.1M201 172.8v4.4M204 173.1v3.9M207 173.9v2.3M210 173.5v3.0M213 173.9v2.3M216 173.8v2.3M219 174.0v1.9M222 173.7v2.6M225 173.7v2.5M228 174.4v1.2M231 174.2v1.6M234 174.4v1.3M237 173.8v2.3M240 173.4v3.2M243 174.1v1.9M246 172.9v4.1M249 173.3v3.5M252 173.4v3.1M255 170.1v9.9M258 170.4v9.2M261 170.0v10.0M264 166.0v17.9M267 165.9v18.3M270 161.0v28.0M273 157.4v35.1M276 155.0v40.0M279 148.4v53.3M282 153.4v43.2M285 157.3v35.4M288 157.0v36.0M291 156.4v37.3M294 145.4v59.2M297 151.0v47.9M300 141.7v66.5M303 151.3v47.5M306 149.4v51.3M309 146.9v56.1M312 164.8v20.3M315 166.5v16.9M318 165.7v18.6M321 163.6v22.8M324 162.6v24.9M327 162.0v26.1M330 166.7v16.5M333 162.5v25.0M336 170.9v8.2"/>
+<text x="18" y="218" font-size="16" font-weight="400" text-anchor="start" fill="#152d4a">Takeoff</text>
+<text x="177" y="218" font-size="16" font-weight="400" text-anchor="middle" fill="#152d4a">Dive</text>
+<text x="282" y="218" font-size="16" font-weight="400" text-anchor="middle" fill="#b45119">Splash</text>
+
+</g>
+</svg>

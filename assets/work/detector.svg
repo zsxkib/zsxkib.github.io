@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="236" viewBox="0 0 352 236" role="img">
+<title>Video AUC by test dataset using a ViT trained with random frames from Celeb-DF v2.</title>
+<rect width="352" height="236" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#152d4a">
+<text x="17" y="28" font-size="18" font-weight="700" text-anchor="start" fill="#152d4a">Vision Transformer</text>
+<text x="334" y="28" font-size="16" font-weight="400" text-anchor="end" fill="#5f6e7b">AUC</text>
+<text x="15" y="59" font-size="15" font-weight="400" text-anchor="start" fill="#152d4a">Celeb-DF v2</text>
+<path d="M111 54h164" stroke="#e4edf6" stroke-width="10"/><path d="M111 54h119.39" stroke="#1369bb" stroke-width="10"/><text x="335" y="59" font-size="16" font-weight="600" text-anchor="end" fill="#152d4a">0.864</text>
+<text x="15" y="87" font-size="15" font-weight="400" text-anchor="start" fill="#152d4a">DeepFakes</text>
+<path d="M111 82h164" stroke="#e4edf6" stroke-width="10"/><path d="M111 82h78.06" stroke="#048679" stroke-width="10"/><text x="335" y="87" font-size="16" font-weight="600" text-anchor="end" fill="#152d4a">0.738</text>
+<text x="15" y="115" font-size="15" font-weight="400" text-anchor="start" fill="#152d4a">Face2Face</text>
+<path d="M111 110h164" stroke="#e4edf6" stroke-width="10"/><path d="M111 110h47.89" stroke="#048679" stroke-width="10"/><text x="335" y="115" font-size="16" font-weight="600" text-anchor="end" fill="#152d4a">0.646</text>
+<text x="15" y="143" font-size="15" font-weight="400" text-anchor="start" fill="#152d4a">NeuralTex.</text>
+<path d="M111 138h164" stroke="#e4edf6" stroke-width="10"/><path d="M111 138h47.56" stroke="#048679" stroke-width="10"/><text x="335" y="143" font-size="16" font-weight="600" text-anchor="end" fill="#152d4a">0.645</text>
+<text x="15" y="171" font-size="15" font-weight="400" text-anchor="start" fill="#152d4a">FaceShifter</text>
+<path d="M111 166h164" stroke="#e4edf6" stroke-width="10"/><path d="M111 166h38.38" stroke="#048679" stroke-width="10"/><text x="335" y="171" font-size="16" font-weight="600" text-anchor="end" fill="#152d4a">0.617</text>
+<text x="15" y="199" font-size="15" font-weight="400" text-anchor="start" fill="#152d4a">FaceSwap</text>
+<path d="M111 194h164" stroke="#e4edf6" stroke-width="10"/><path d="M111 194h28.21" stroke="#048679" stroke-width="10"/><text x="335" y="199" font-size="16" font-weight="600" text-anchor="end" fill="#152d4a">0.586</text>
+<text x="111" y="221" font-size="15" font-weight="400" text-anchor="middle" fill="#5f6e7b">0.5</text>
+<text x="275" y="221" font-size="15" font-weight="400" text-anchor="middle" fill="#5f6e7b">1.0</text>
+
+</g>
+</svg>
