@@ -141,3 +141,37 @@ footer {display:flex;justify-content:space-between;align-items:baseline;gap:1rem
   section {margin-top:1.6rem}
   article {grid-template-columns:9rem 1fr}
 }
+.notes-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1rem}
+.notes-grid img {border-radius:.26rem;outline:1px solid #19345a12;outline-offset:-1px}
+.notes-grid a {display:block;line-height:1.37}
+.notes-grid strong {display:block;margin:.68rem 0 .3rem;font-size:1.065rem;line-height:1.24;text-wrap:balance}
+.notes-grid a span span {display:block;font-size:.94rem;color:#444e5d;text-wrap:pretty}
+.notes-grid a:is(:hover,:focus-visible) {text-decoration:none}
+.notes-grid a:is(:hover,:focus-visible) strong {text-decoration:underline}
+#extended {display:inline-block;padding:.37rem 0;font-size:.94rem}
+.collection {font-size:.94rem;color:var(--quiet)}
+.bio .personal:has(a[href="/archive/"]) {gap:.1rem .47rem}
+@media(max-width:49rem) {
+  .bio .personal:has(a[href="/archive/"]) span {display:none}
+  .bio .personal:has(a[href="/archive/"]) {column-gap:1rem}
+}
+@media(max-width:42.5rem) {
+  .notes-grid {grid-template-columns:1fr;gap:1.3rem}
+  .notes-grid a {display:grid;grid-template-columns:minmax(0,32%) minmax(0,1fr);align-items:center;column-gap:1rem}
+  .notes-grid strong {margin-top:0}
+  .notes-grid a span span {font-size:.965rem}
+  .bio.home {display:grid;grid-template-columns:auto 1fr;gap:.9rem 1.15rem;align-items:center}
+  .bio.home>div {display:contents}
+  .bio.home .portrait {width:clamp(4.8rem,21vw,6rem);grid-row:1;grid-column:1}
+  .bio.home h1 {grid-column:2;grid-row:1;font-size:clamp(1.65rem,7.9vw,2.1rem);text-align:left;margin:0}
+  .bio.home :is(p,nav) {grid-column:1/-1;margin:0}
+  .bio.home+div>section:first-child {margin-top:1.55rem}
+  .bio .personal:has(a[href="/archive/"]) {display:grid;grid-template-columns:repeat(4,auto);justify-content:space-around;column-gap:.65rem}
+  .bio .personal:has(a[href="/archive/"]) a {text-align:center}
+  .collection {line-height:1.8}
+}
+@media(max-width:33rem) {
+  .notes-grid a {align-items:start;column-gap:.85rem}
+  .notes-grid img {margin-top:.18rem}
+}
+@media print {.notes-grid li{break-inside:avoid}}

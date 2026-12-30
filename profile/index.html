@@ -72,6 +72,15 @@
 <section aria-labelledby="research">
   <h2 id="research">Research</h2>
   <article class="feature">
+    <a class="figure" href="/flight-times/" tabindex="-1"><img width="640" height="354" src="/assets/work/night-flight.svg" alt="An overnight flight from Helsinki to Edinburgh"></a>
+    <div>
+      <h3><a href="/flight-times/">Flight Time Bench</a></h3>
+      <p class="credit">Language model evaluation · December 2026</p>
+      <p>I tested 11 models on 18 flights between Helsinki and Edinburgh. I varied the direction, date, spelling and reasoning settings. Without tools, the models answered 1,784 of 1,944 questions correctly. Of the 160 errors, 114 were exactly one hour off.</p>
+      <div class="links"><a href="/flight-times/">try a question</a><a href="/flight-times/#results">explore the results</a><a href="https://github.com/zsxkib/flight-time-bench">code and responses</a></div>
+    </div>
+  </article>
+  <article class="feature">
     <a class="figure" href="/deepfake-detection/" tabindex="-1"><img width="352" height="236" src="/assets/work/detector.svg" alt="Plot of deepfake detection results"></a>
     <div>
       <h3><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">A.I. Vision for Social Good: Deepfake Video Detection</a></h3>
@@ -114,6 +123,7 @@
 <section aria-labelledby="open-source">
   <h2 id="open-source">Selected open-source contributions</h2>
   <ul class="entries">
+    <li><span>Video generation</span><div>I <a href="/wan-frames/">traced a frame geometry bug</a> in a Wan2.2 pipeline and <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/pull/1">contributed the fix</a>. I also built tools for <a href="/#video-datasets">preparing video datasets</a> and <a href="/#video-training">fine-tuning HunyuanVideo and Wan2.1</a>.</div></li>
     <li><span>Language and vision</span><div>I wrote interfaces for <a href="https://github.com/zsxkib/cog-google-embeddinggemma-300m/blob/06c8cca6054bde710eb77c09cd6578dbbc0b1397/predict.py">EmbeddingGemma</a> and <a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py">Jina CLIP v2</a> for retrieval and for <a href="https://github.com/zsxkib/cog-molmo-7b-d/blob/802194826fd8b11baab36d5bdd014acca14b3a06/predict.py">Molmo</a> and <a href="https://github.com/zsxkib/cog-blip-3/blob/89665bc0ee244494b54ca3d326bcb7c7926be166/predict.py">BLIP-3</a> for answering questions about images.</div></li>
     <li><span>Creative tools</span><div>I added <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/290e81afabc3a1d8126e355379603b6c52dd584b">inpainting</a> and <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/a889701951aae1ff882ccf4ff2532ad067945698">image-to-image generation</a> to the FLUX trainer’s prediction code. I also built the <a href="/#mmaudio">MMAudio interface</a> that <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> uses for sound effects.</div></li>
     <li><span>Computer vision</span><div>The teams behind <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a>, <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a> and <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> merged my integrations. The <a href="https://github.com/ToTheBeginning/PuLID/blob/1aa2fc7df4bf51080df39f355f9abdc1cbfefbaa/README.md#L97">PuLID authors</a> credit my demos for portrait generation.</div></li>
@@ -125,7 +135,7 @@
   <div class="links">
         <a href="/#articles">all seven articles</a>
         <span aria-hidden="true">/</span> <a href="/#speaking">talks and videos</a>
-        <span aria-hidden="true">/</span> <a href="/#projects">project archive</a>
+        <span aria-hidden="true">/</span> <a href="/archive/">software archive</a>
       </div>
 </section>
 </div>

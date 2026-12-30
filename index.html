@@ -52,14 +52,13 @@
 <body>
 <a class="skip" href="#content">Skip to main content</a>
 <main id="top">
-<header class="bio">
+<header class="bio home">
   <div>
     <h1>Sakib Ahamed</h1>
-    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. Previously at <a href="https://www.hedra.com/">Hedra</a>, I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">brought language, image and video models together</a> into a creative workflow for people trying Hedra for the first time.</p>
-    <p>At <a href="https://replicate.com/">Replicate</a> I chose research I thought developers would find useful, built tools to train and run the models, then wrote <a href="#articles">guides</a> and recorded <a href="#speaking">walkthroughs</a>.</p>
-    <p>Say you want to teach a video model a particular camera move. I built a tool to <a href="#video-datasets">turn your footage into a training set</a> and <a href="#video-training">trainers for HunyuanVideo and Wan2.1</a>. ImpactFrames used my dataset tool as the basis for a <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ComfyUI extension</a>.</p>
-    <p>I’ve also worked on <a href="#embeddings">multimodal search</a>, <a href="#flux-editing">image editing</a> and <a href="#seedvr2">GPU memory management</a>. At Lenz Labs I led work to <a href="#early">predict where trains might lose grip</a>.</p>
-    <p>I graduated with First Class Honours in Informatics from the <a href="https://informatics.ed.ac.uk/">University of Edinburgh</a>, where my <a href="/deepfake-detection/">deepfake detection thesis</a> was one of the School’s <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">40 outstanding projects</a> in 2022.</p>
+    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. At <a href="https://www.hedra.com/">Hedra</a>, I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">connected language, image and video models</a> to help people make their first video.</p>
+    <p>At <a href="https://replicate.com/">Replicate</a>, I chose which research to turn into APIs, built <a href="#video-training">training tools</a> and wrote <a href="#articles">guides</a>. <a href="/archive/?view=million">Eight of my deployments</a> have each run more than a million times, including tools for <a href="#embeddings">multimodal search</a>, <a href="#ic-light">relighting photos</a> and <a href="#visual-questions">answering questions about images</a>.</p>
+    <p>Want to teach a model a camera move? I built a tool that turns <a href="#video-datasets">one video into a training set</a>. ImpactFrames built a <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ComfyUI extension</a> on top of it.</p>
+    <p>Earlier, I led machine learning at Lenz Labs, <a href="#early">predicting where trains might lose grip</a>. I earned a first-class Master of Informatics at <a href="https://informatics.ed.ac.uk/">the University of Edinburgh</a>, where my <a href="/deepfake-detection/">deepfake detection thesis</a> was one of <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">40 outstanding projects</a> in 2022.</p>
     <nav class="links personal" aria-label="Contact, profiles and links">
         <a href="/profile/#contact">Email</a>
         <span aria-hidden="true">/</span> <a href="/Sakib.Ahamed.CV.pdf">CV</a>
@@ -68,14 +67,36 @@
         <span aria-hidden="true">/</span> <a href="https://x.com/zsakib_">X</a>
         <span aria-hidden="true">/</span> <a href="#speaking">Talks</a>
         <span aria-hidden="true">/</span> <a href="#articles">Writing</a>
+        <span aria-hidden="true">/</span> <a href="/archive/">Archive</a>
       </nav>
   </div>
   <img class="portrait" src="/images/sakib-ahamed.jpg" width="400" height="400" alt="Sakib Ahamed" fetchpriority="high">
 </header>
 <div id="content">
+<section aria-labelledby="notes" class="notes">
+  <h2 id="notes">Interactive notes</h2>
+  <ul class="notes-grid">
+    <li><a href="/flight-times/">
+      <img width="640" height="354" src="/assets/work/night-flight.svg" alt="">
+      <span><strong>How long was the flight?</strong>
+      <span>Try a time zone puzzle I gave 11 language models. Then change how the answers are graded.</span></span>
+    </a></li>
+    <li><a href="/wan-frames/">
+      <img width="640" height="354" src="/assets/work/paper-swan.svg" alt="">
+      <span><strong>Debugging a ghost in Wan2.2</strong>
+      <span>A swan came out with two outlines. Recreate the resizing bug I fixed in the video pipeline.</span></span>
+    </a></li>
+    <li><a href="/deepfake-detection/">
+      <img width="640" height="354" src="/assets/work/detector-bars.svg" alt="">
+      <span><strong>Can a detector spot a new fake?</strong>
+      <span>Change the training data and see which detectors hold up across 225 measurements.</span></span>
+    </a></li>
+  </ul>
+</section>
 <section class="catalogue" aria-labelledby="projects">
   <h2 id="projects">Selected work</h2>
   <p>I publish code as <a href="https://github.com/zsxkib">zsxkib</a>. The teams behind <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a>, <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> and <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a> merged my code into their research repositories.</p>
+  <p class="collection"><a href="/archive/">Full archive</a> &nbsp;·&nbsp; <a href="/archive/#replicate">101 Replicate listings</a> &nbsp;·&nbsp; <a href="/archive/#pulls">11 merged changes</a> &nbsp;·&nbsp; <a href="/archive/#repos">169 repositories including forks</a></p>
   <form id="tools" role="search" aria-label="Find a project" hidden>
     <div class="topics" role="group" aria-label="Filter by subject">
       <button type="button" value="all" aria-pressed="true">All work</button>
@@ -100,6 +121,7 @@
       </label>
     </div>
     <div class="status"><output id="count" aria-live="polite"></output><button type="reset" hidden>Clear filters</button></div>
+    <a id="extended" href="/archive/" hidden>Search the full archive for this term →</a>
   </form>
   <div id="work">
     <article id="video-datasets" data-topics="video systems vision language" data-date="2025-01">
@@ -200,7 +222,7 @@
       <div>
         <h3><a href="https://github.com/zsxkib/TTDS-G35-CW3">A question-answering search engine for English Wikipedia</a></h3>
         <p class="credit">University of Edinburgh, 2022</p>
-        <p>With Kenza Amira, Dan Buxton, Wini Lau and Mansoor Ahmad, I built a search engine with keyword and vector indexes. For questions, we used the top three results to generate an answer. Our team won the <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">Best Project Award</a> in Text Technologies for Data Science.</p>
+        <p>With Kenza Amira, Dan Buxton, Wini Lau and Mansoor Ahmad, I built a Wikipedia search engine. We ranked keywords with TF-IDF and clustered document vectors with Faiss so a query could skip most of the index. For questions, we used the top three results to generate an answer. Our team won the <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">Best Project Award</a> in Text Technologies for Data Science.</p>
         <div class="links">
         <a href="https://github.com/zsxkib/TTDS-G35-CW3">project code</a>
         <span aria-hidden="true">/</span> <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">team announcement</a>
@@ -293,6 +315,8 @@
 <section aria-labelledby="open-source">
   <h2 id="open-source">More open-source work</h2>
   <ul class="entries">
+    <li id="flight-bench" data-topics="research language" data-date="2026-12"><span>Flight Time Bench</span><div>I wrote a <a href="https://github.com/zsxkib/flight-time-bench">benchmark and grader</a> for flight durations across clock changes. Of the 160 wrong answers in the December run, 114 missed by exactly one hour. <a href="/flight-times/#results">Inspect the answers</a> or <a href="/flight-times/#grading">change the grader</a> to see why 29 scores flip.</div></li>
+    <li id="wan-frames" data-topics="video systems vision" data-date="2025-09"><span>Wan2.2</span><div>I tracked a mismatch between the first and last frames to the order of resizing and cropping. My <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/pull/1">merged patch</a> also fused two adapters. You can <a href="/wan-frames/">compare both preprocessing paths</a> on the same image.</div></li>
     <li id="visual-questions" data-topics="vision language" data-date="2024-09"><span>Visual question answering</span><div>I built interfaces for <a href="https://github.com/zsxkib/cog-molmo-7b-d/blob/802194826fd8b11baab36d5bdd014acca14b3a06/predict.py#L77-L140">Molmo 7B</a> and <a href="https://github.com/zsxkib/cog-blip-3/blob/89665bc0ee244494b54ca3d326bcb7c7926be166/predict.py#L117-L180">BLIP-3</a>. The Australian National University’s <a href="https://cybernetics.anu.edu.au/projects/panic/">PANIC!</a> installation turns pictures into captions and back again. Its <a href="https://github.com/ANUcybernetics/panic/blob/109cc75ff25b6ea3c53f46e4f92e90d902059dfa/lib/panic/model.ex#L222-L233">code</a> connects to my <a href="https://replicate.com/zsxkib/molmo-7b">Molmo deployment</a> for the captioning step. The Uploadista SDK lists my <a href="https://github.com/uploadista/uploadista-sdk/blob/e14be235dd4efacb544af334d4fed7295e2bbe47/packages/flow/images/replicate/src/image-ai-plugin.ts#L77-L79">BLIP-3 release</a> as its default for image descriptions.</div></li>
     <li id="ic-light" data-topics="vision" data-date="2024-05"><span>IC-Light</span><div>I built a <a href="https://github.com/zsxkib/IC-Light/blob/8bc2600c3ed308dca62109a62946ea847d629a0b/predict.py#L539-L618">relighting tool</a> that lets you pick a direction for the light and describe the scene in words. <a href="https://github.com/Synchro-Agent/synchro/blob/d008417fcdbd490ecf8c0f970f38cf48c7946c68/server/ai/replicate.ts#L280-L289">Synchro’s product relighting code</a> calls <a href="https://github.com/Synchro-Agent/synchro/blob/d008417fcdbd490ecf8c0f970f38cf48c7946c68/server/ai/replicate.ts#L17-L22">my deployment</a>. Replicate reports <a href="https://replicate.com/zsxkib/ic-light/versions">1.8 million runs</a> across versions.</div></li>
     <li id="qwen2" data-topics="language systems" data-date="2024-06"><span>Qwen2</span><div>My <a href="https://github.com/zsxkib/cog-qwen-2/blob/ea0eeaf7e579fcdfe872ee7b7f5acc61602d0a23/predict.py#L115-L261">text generation server</a> loads models on demand, keeps them in memory for later requests and streams the answer as the <a href="https://replicate.com/zsxkib/qwen2-1.5b-instruct/versions">Qwen2 model</a> generates it.</div></li>
@@ -304,6 +328,8 @@
     <li id="flashface" data-topics="vision" data-date="2024-05"><span>FlashFace</span><div>I built a hosted demo for generating portraits from reference photos. The <a href="https://jshilong.github.io/flashface-page/">research team’s project page</a> links the demo and recommends settings.</div></li>
     <li id="editing" data-topics="vision" data-date="2025-05"><span>Detection &amp; editing</span><div>The <a href="https://github.com/AILab-CVC/YOLO-World/pull/48">YOLO-World team</a> linked my <a href="https://replicate.com/zsxkib/yolo-world">object detector demo</a>. The <a href="https://github.com/stepfun-ai/Step1X-Edit/pull/33">Step1X-Edit team</a> did the same for my <a href="https://replicate.com/zsxkib/step1x-edit">image editing demo</a>.</div></li>
     <li id="st-mfnet" data-topics="video vision" data-date="2023-10"><span>ST-MFNet</span><div>The authors <a href="https://github.com/danier97/ST-MFNet/pull/17">merged my code</a> for filling gaps between video frames. Julian Bilcke used my container as the starting point for a <a href="https://huggingface.co/spaces/jbilcke-hf/ST-MFNet/blob/776f44b347db1e3a156f0ea2d77a8770efd50cc6/Dockerfile">Hugging Face Space</a>.</div></li>
+    <li id="safe-push" data-topics="systems" data-date="2024-09"><span>Cog Safe Push</span><div>A clean-up step could crash a prediction test after a file download. I <a href="https://github.com/replicate/cog-safe-push/pull/3">fixed the temporary file handling</a> in Replicate’s model testing tool.</div></li>
+    <li id="kandinsky" data-topics="vision systems" data-date="2024-04"><span>Kandinsky 2.2</span><div>I changed how this image generator <a href="https://github.com/chenxwh/Kandinsky-2/pull/4">loads its weights</a>. It fetches the prior and decoder with pget, then loads them from local files in half precision.</div></li>
     <li id="recycling" data-topics="vision systems" data-date="2020-03"><span>Robotic waste sorting</span><div>At Edinburgh, my team built a <a href="https://github.com/zsxkib/SDP-Project">sorting attachment for a bin</a>. We used cameras to identify the material and a motor to direct each item to the right compartment.</div></li>
   </ul>
 </section>
@@ -354,7 +380,7 @@
 </section>
 </div>
 <footer>
-  <p><a href="#top">Sakib Ahamed ↑</a> &nbsp;·&nbsp; December 2026</p>
+  <p><a href="#top">Sakib Ahamed ↑</a> &nbsp;·&nbsp; <a href="/profile/">Research profile</a> &nbsp;·&nbsp; December 2026</p>
   <p>Design inspired by <a href="https://jeffdean.info/">Jeff Dean</a> and <a href="https://jonbarron.info/">Jon Barron</a>.</p>
 </footer>
 </main>

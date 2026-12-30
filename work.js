@@ -3,6 +3,7 @@
   const list = document.getElementById('work');
   const topics = Array.from(form.querySelectorAll('.topics button'));
   const search = form.querySelector('#query');
+  const extended = document.getElementById('extended');
   const order = form.querySelector('#order');
   const count = form.querySelector('output');
   const clear = form.querySelector('[type=reset]');
@@ -48,6 +49,10 @@
     count.textContent = visible
       ? 'Showing ' + visible + ' of ' + items.length + ' entries'
       : 'No matching projects.';
+    if (extended) {
+      extended.hidden = !search.value.trim();
+      extended.href = '/archive/?' + new URLSearchParams({q:search.value.trim()});
+    }
     clear.hidden = category === 'all' && !search.value && sorted === 'featured';
   }
   form.addEventListener('submit', event => event.preventDefault());

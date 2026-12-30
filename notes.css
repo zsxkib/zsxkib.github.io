@@ -1,0 +1,28 @@
+[hidden]{display:none!important}
+:root{--deep:#153552;--teal:#056d62;--orange:#984311;font-variant-numeric:tabular-nums}
+main{max-width:100%;width:min(89%,47rem);padding-bottom:3rem}
+.mast,.menu{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.mast{justify-content:space-between;margin-bottom:2.1rem;font-size:.94rem}
+.mast a,.menu a{display:inline-flex;align-items:center;min-height:2.5rem}
+h1{font-size:clamp(2.1rem,5vw,2.86rem);letter-spacing:-.032em;line-height:1.12}
+h2{font-size:1.68rem;margin-bottom:.68rem}
+h3{margin:0 0 .4rem}
+section{margin-top:2.2rem;padding-top:1.85rem}
+p+p{margin-top:.75rem}
+figcaption,.muted{color:var(--soft);font-size:.94rem;line-height:1.48}
+figcaption{margin-top:.7rem}
+figure{margin:1.5rem 0}
+code{font: .86em var(--mono);overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit;background:white;border:1px solid #bfccd9;min-height:2.63rem;border-radius:.36rem;padding:.44rem .7rem;font-size:.965rem;max-width:100%}
+select,button,summary{cursor:pointer}
+button:hover,select:hover{border-color:var(--wave);color:var(--link)}
+button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:white}
+.source-links{display:flex;align-items:center;gap:.28rem 1.28rem;flex-wrap:wrap;margin-top:1rem;font-size:.98rem}
+.source-links a{display:inline-block;padding:.33rem 0}
+.kicker{font-size:.95rem;color:#50637a;font-weight:400;margin:0 0 .6rem}
+figure img{width:100%;display:block}
+details{border-top:1px solid var(--rule);margin-top:1.4rem;padding-top:.8rem}
+summary{color:var(--link);font-weight:bold}
+details[open] summary{margin-bottom:.75rem}
+@media(max-width:38rem){main{width:100%;padding:1rem 1.15rem 2rem}body{font-size:1rem}.mast{margin-bottom:1.2rem;gap:.3rem}.mast,.menu{font-size:.917rem}.menu{gap:.95rem}.intro{font-size:1.1rem}.kicker{font-size:.9rem}section{margin-top:2rem;padding-top:1.6rem}.source-links{gap:0 1rem}h2{font-size:1.56rem}}
+@media print{main{width:auto;padding:0}.mast,footer{display:none}a{color:inherit}section{break-inside:avoid}figure{break-inside:avoid}}

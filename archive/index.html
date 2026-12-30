@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Software archive · Sakib Ahamed</title>
+  <meta name="description" content="Search my public model listings, GitHub repositories and contributions to other projects. A snapshot from 31 December 2026.">
+  <link rel="canonical" href="https://zsxkib.github.io/archive/">
+  <meta property="og:url" content="https://zsxkib.github.io/archive/">
+  <meta property="og:title" content="Software archive · Sakib Ahamed">
+  <meta property="og:description" content="Search my public model listings, GitHub repositories and contributions to other projects. A snapshot from 31 December 2026.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
+  <link rel="icon" href="/assets/sa.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/lato/regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/lato/bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio.css">
+  <link rel="stylesheet" href="/notes.css">
+  <link rel="stylesheet" href="archive.css">
+</head>
+<body>
+<main id="top">
+  <nav class="mast" aria-label="Page links"><a href="/">← Sakib Ahamed</a><span class="menu"><a href="https://github.com/zsxkib">GitHub ↗</a><a href="https://replicate.com/zsxkib">Replicate ↗</a></span></nav>
+<header>
+ <p class="kicker">Sakib Ahamed &nbsp; / &nbsp; 31 December 2026</p>
+ <h1>Software archive</h1>
+ <p class="intro">I’ve collected my <a href="#replicate">101 Replicate listings</a>, <a href="#pulls">11 changes merged into other projects</a> and <a href="#repos">169 public GitHub repositories</a> here. The same work can appear in several places. My <a href="#forks">74 forks</a> are listed separately within the GitHub collection.</p>
+</header>
+<form id="archive-tools" role="search" aria-label="Search the software archive" hidden>
+ <div class="find">
+   <label>Search the archive<input id="term" type="search" autocomplete="off" placeholder="Try Wan, search or video…"></label>
+   <label>Collection<select id="view"><option value="all">All collections</option><option value="million">Over a million runs</option><option value="replicate">Replicate</option><option value="pulls">Merged changes</option><option value="repos">GitHub excluding forks</option><option value="forks">GitHub forks</option></select></label>
+   <button type="reset">Reset</button>
+ </div>
+ <div class="jump"><output id="found" aria-live="polite"></output><button id="million" type="button" aria-pressed="false">Over a million runs</button></div>
+</form>
+<noscript><p>Use Find on Page to search, or choose a collection above. Every record is listed below.</p></noscript>
+<div id="collections">
+<section id="replicate">
+  <h2>Replicate</h2>
+  <p>Ordered by the rounded run counts shown on <a href="https://replicate.com/zsxkib">my public profile</a> on 31 December 2026. These are calls across versions. A single person or app can make many calls. The list includes training tools, fine-tunes and hardware variants. Select a run count to see the release history. Across the full list, eight projects appear as text only because their pages were unavailable.</p>
+  <ul><li data-topic="video audio" data-large="1"><a href="https://replicate.com/zsxkib/mmaudio">mmaudio</a><span>Synchronise sound to a silent video</span><a href="https://replicate.com/zsxkib/mmaudio/versions" aria-label="mmaudio, 5.8M runs. View versions" class="runs">5.8M <span>runs</span></a></li>
+<li data-topic="audio" data-large="1"><a href="https://replicate.com/zsxkib/realistic-voice-cloning">realistic-voice-cloning</a><span>Voice conversion with RVC</span><a href="https://replicate.com/zsxkib/realistic-voice-cloning/versions" aria-label="realistic-voice-cloning, 2.4M runs. View versions" class="runs">2.4M <span>runs</span></a></li>
+<li data-topic="language" data-large="1"><a href="https://replicate.com/zsxkib/embedding-gemma-300m">embedding-gemma-300m</a><span>EmbeddingGemma for document search and classification</span><a href="https://replicate.com/zsxkib/embedding-gemma-300m/versions" aria-label="embedding-gemma-300m, 1.8M runs. View versions" class="runs">1.8M <span>runs</span></a></li>
+<li data-topic="image" data-large="1"><a href="https://replicate.com/zsxkib/ic-light">ic-light</a><span>Control the lighting of a photo using text</span><a href="https://replicate.com/zsxkib/ic-light/versions" aria-label="ic-light, 1.8M runs. View versions" class="runs">1.8M <span>runs</span></a></li>
+<li data-topic="vision language" data-large="1"><a href="https://replicate.com/zsxkib/jina-clip-v2">jina-clip-v2</a><span>Jina CLIP text and image embeddings for search</span><a href="https://replicate.com/zsxkib/jina-clip-v2/versions" aria-label="jina-clip-v2, 1.6M runs. View versions" class="runs">1.6M <span>runs</span></a></li>
+<li data-topic="vision language" data-large="1"><a href="https://replicate.com/zsxkib/molmo-7b">molmo-7b</a><span>Molmo visual question answering and captioning</span><a href="https://replicate.com/zsxkib/molmo-7b/versions" aria-label="molmo-7b, 1.4M runs. View versions" class="runs">1.4M <span>runs</span></a></li>
+<li data-topic="vision language" data-large="1"><a href="https://replicate.com/zsxkib/blip-3">blip-3</a><span>BLIP-3 visual question answering</span><a href="https://replicate.com/zsxkib/blip-3/versions" aria-label="blip-3, 1.3M runs. View versions" class="runs">1.3M <span>runs</span></a></li>
+<li data-topic="image" data-large="1"><a href="https://replicate.com/zsxkib/instant-id">instant-id</a><span>InstantID portraits from a single reference</span><a href="https://replicate.com/zsxkib/instant-id/versions" aria-label="instant-id, 1.1M runs. View versions" class="runs">1.1M <span>runs</span></a></li>
+<li data-topic="language" data-large="0"><a href="https://replicate.com/zsxkib/qwen2-1.5b-instruct">qwen2-1.5b-instruct</a><span>Qwen2 1.5B instruction following</span><a href="https://replicate.com/zsxkib/qwen2-1.5b-instruct/versions" aria-label="qwen2-1.5b-instruct, 452.2K runs. View versions" class="runs">452.2K <span>runs</span></a></li>
+<li data-topic="video restoration" data-large="0"><a href="https://replicate.com/zsxkib/seedvr2">seedvr2</a><span>SeedVR2 image and video restoration</span><a href="https://replicate.com/zsxkib/seedvr2/versions" aria-label="seedvr2, 433.9K runs. View versions" class="runs">433.9K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/flux-dev-inpainting">flux-dev-inpainting</a><span>Fill a masked area with FLUX.1 dev</span><a href="https://replicate.com/zsxkib/flux-dev-inpainting/versions" aria-label="flux-dev-inpainting, 414.2K runs. View versions" class="runs">414.2K <span>runs</span></a></li>
+<li data-topic="vision" data-large="0"><a href="https://replicate.com/zsxkib/clip-age-predictor">clip-age-predictor</a><span>CLIP age estimation</span><a href="https://replicate.com/zsxkib/clip-age-predictor/versions" aria-label="clip-age-predictor, 234.3K runs. View versions" class="runs">234.3K <span>runs</span></a></li>
+<li data-topic="video audio vision" data-large="0"><a href="https://replicate.com/zsxkib/talknet-asd">talknet-asd</a><span>Active speaker detection</span><a href="https://replicate.com/zsxkib/talknet-asd/versions" aria-label="talknet-asd, 180.1K runs. View versions" class="runs">180.1K <span>runs</span></a></li>
+<li data-topic="restoration image" data-large="0"><a href="https://replicate.com/zsxkib/diffbir">diffbir</a><span>DiffBIR blind image restoration</span><a href="https://replicate.com/zsxkib/diffbir/versions" aria-label="diffbir, 139.5K runs. View versions" class="runs">139.5K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/tool-merge-images">tool-merge-images</a><span>Assemble images into strips</span><a href="https://replicate.com/zsxkib/tool-merge-images/versions" aria-label="tool-merge-images, 115.4K runs. View versions" class="runs">115.4K <span>runs</span></a></li>
+<li data-topic="audio language" data-large="0"><a href="https://replicate.com/zsxkib/audio-flamingo-3">audio-flamingo-3</a><span>Audio Flamingo 3 for questions about sound</span><a href="https://replicate.com/zsxkib/audio-flamingo-3/versions" aria-label="audio-flamingo-3, 87.4K runs. View versions" class="runs">87.4K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><span>outpainter<small>Profile listing only</small></span><span>Extend an image in any direction</span><span class="runs">65.7K <span>runs</span></span></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/animate-diff">animate-diff</a><span>AnimateDiff with camera motion controls</span><a href="https://replicate.com/zsxkib/animate-diff/versions" aria-label="animate-diff, 59.8K runs. View versions" class="runs">59.8K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/film-frame-interpolation-for-large-motion">film-frame-interpolation-for-large-motion</a><span>FILM frame interpolation for large motion</span><a href="https://replicate.com/zsxkib/film-frame-interpolation-for-large-motion/versions" aria-label="film-frame-interpolation-for-large-motion, 57.8K runs. View versions" class="runs">57.8K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/st-mfnet">st-mfnet</a><span>ST-MFNet frame interpolation</span><a href="https://replicate.com/zsxkib/st-mfnet/versions" aria-label="st-mfnet, 57.3K runs. View versions" class="runs">57.3K <span>runs</span></a></li>
+<li data-topic="vision" data-large="0"><a href="https://replicate.com/zsxkib/easyocr">easyocr</a><span>Extract text and its coordinates with EasyOCR</span><a href="https://replicate.com/zsxkib/easyocr/versions" aria-label="easyocr, 56.8K runs. View versions" class="runs">56.8K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/ic-light-background">ic-light-background</a><span>Relight a subject against a background</span><a href="https://replicate.com/zsxkib/ic-light-background/versions" aria-label="ic-light-background, 56.6K runs. View versions" class="runs">56.6K <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/hunyuan-video-lora">hunyuan-video-lora</a><span>HunyuanVideo LoRA trainer and explorer</span><a href="https://replicate.com/zsxkib/hunyuan-video-lora/versions" aria-label="hunyuan-video-lora, 43K runs. View versions" class="runs">43K <span>runs</span></a></li>
+<li data-topic="audio training" data-large="0"><a href="https://replicate.com/zsxkib/create-rvc-dataset">create-rvc-dataset</a><span>Build a voice conversion dataset for RVC</span><a href="https://replicate.com/zsxkib/create-rvc-dataset/versions" aria-label="create-rvc-dataset, 29.7K runs. View versions" class="runs">29.7K <span>runs</span></a></li>
+<li data-topic="audio" data-large="0"><a href="https://replicate.com/zsxkib/dia">dia</a><span>Generate dialogue from a script</span><a href="https://replicate.com/zsxkib/dia/versions" aria-label="dia, 25.9K runs. View versions" class="runs">25.9K <span>runs</span></a></li>
+<li data-topic="audio language" data-large="0"><a href="https://replicate.com/zsxkib/kimi-audio-7b-instruct">kimi-audio-7b-instruct</a><span>Kimi Audio transcription, captioning and reasoning</span><a href="https://replicate.com/zsxkib/kimi-audio-7b-instruct/versions" aria-label="kimi-audio-7b-instruct, 24.3K runs. View versions" class="runs">24.3K <span>runs</span></a></li>
+<li data-topic="restoration image" data-large="0"><a href="https://replicate.com/zsxkib/aura-sr-v2">aura-sr-v2</a><span>AuraSR v2 image super-resolution</span><a href="https://replicate.com/zsxkib/aura-sr-v2/versions" aria-label="aura-sr-v2, 22.9K runs. View versions" class="runs">22.9K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/step1x-edit">step1x-edit</a><span>Edit an image with a text instruction</span><a href="https://replicate.com/zsxkib/step1x-edit/versions" aria-label="step1x-edit, 16.5K runs. View versions" class="runs">16.5K <span>runs</span></a></li>
+<li data-topic="vision" data-large="0"><a href="https://replicate.com/zsxkib/yolo-world">yolo-world</a><span>Open-vocabulary object detection with YOLO-World</span><a href="https://replicate.com/zsxkib/yolo-world/versions" aria-label="yolo-world, 14.4K runs. View versions" class="runs">14.4K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/infinite-you">infinite-you</a><span>Portrait generation from a reference</span><a href="https://replicate.com/zsxkib/infinite-you/versions" aria-label="infinite-you, 12.4K runs. View versions" class="runs">12.4K <span>runs</span></a></li>
+<li data-topic="vision" data-large="0"><a href="https://replicate.com/zsxkib/wd-image-tagger">wd-image-tagger</a><span>Tag images with WD models</span><a href="https://replicate.com/zsxkib/wd-image-tagger/versions" aria-label="wd-image-tagger, 11K runs. View versions" class="runs">11K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/animatediff-illusions">animatediff-illusions</a><span>AnimateDiff with ControlNet patterns</span><a href="https://replicate.com/zsxkib/animatediff-illusions/versions" aria-label="animatediff-illusions, 10.6K runs. View versions" class="runs">10.6K <span>runs</span></a></li>
+<li data-topic="language" data-large="0"><a href="https://replicate.com/zsxkib/qwen2-7b-instruct">qwen2-7b-instruct</a><span>Qwen2 7B instruction following</span><a href="https://replicate.com/zsxkib/qwen2-7b-instruct/versions" aria-label="qwen2-7b-instruct, 10.5K runs. View versions" class="runs">10.5K <span>runs</span></a></li>
+<li data-topic="audio" data-large="0"><a href="https://replicate.com/zsxkib/flux-music">flux-music</a><span>Generate music from text with FluxMusic</span><a href="https://replicate.com/zsxkib/flux-music/versions" aria-label="flux-music, 10K runs. View versions" class="runs">10K <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><a href="https://replicate.com/zsxkib/thinksound">thinksound</a><span>Add contextual sound to a video</span><a href="https://replicate.com/zsxkib/thinksound/versions" aria-label="thinksound, 9.6K runs. View versions" class="runs">9.6K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/pyramid-flow">pyramid-flow</a><span>Pyramid Flow video from text or an image</span><a href="https://replicate.com/zsxkib/pyramid-flow/versions" aria-label="pyramid-flow, 9.4K runs. View versions" class="runs">9.4K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/instant-id-ipadapter-plus-face">instant-id-ipadapter-plus-face</a><span>InstantID with IP-Adapter</span><a href="https://replicate.com/zsxkib/instant-id-ipadapter-plus-face/versions" aria-label="instant-id-ipadapter-plus-face, 9K runs. View versions" class="runs">9K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/flux-dev-inpainting-controlnet">flux-dev-inpainting-controlnet</a><span>FLUX inpainting with ControlNet</span><a href="https://replicate.com/zsxkib/flux-dev-inpainting-controlnet/versions" aria-label="flux-dev-inpainting-controlnet, 8K runs. View versions" class="runs">8K <span>runs</span></a></li>
+<li data-topic="video restoration" data-large="0"><a href="https://replicate.com/zsxkib/bsrgan">bsrgan</a><span>BSRGAN image and video upscaling</span><a href="https://replicate.com/zsxkib/bsrgan/versions" aria-label="bsrgan, 7.8K runs. View versions" class="runs">7.8K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/flux-schnell-inpainting">flux-schnell-inpainting</a><span>Fill a masked area with FLUX.1 schnell</span><a href="https://replicate.com/zsxkib/flux-schnell-inpainting/versions" aria-label="flux-schnell-inpainting, 6.8K runs. View versions" class="runs">6.8K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/animatediff-prompt-travel">animatediff-prompt-travel</a><span>AnimateDiff prompt transitions</span><a href="https://replicate.com/zsxkib/animatediff-prompt-travel/versions" aria-label="animatediff-prompt-travel, 5.7K runs. View versions" class="runs">5.7K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/flash-face">flash-face</a><span>FlashFace portrait personalisation</span><a href="https://replicate.com/zsxkib/flash-face/versions" aria-label="flash-face, 5.3K runs. View versions" class="runs">5.3K <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><a href="https://replicate.com/zsxkib/multitalk">multitalk</a><span>MultiTalk conversations with multiple speakers</span><a href="https://replicate.com/zsxkib/multitalk/versions" aria-label="multitalk, 4.6K runs. View versions" class="runs">4.6K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/mimic-motion">mimic-motion</a><span>Pose-guided motion with MimicMotion</span><a href="https://replicate.com/zsxkib/mimic-motion/versions" aria-label="mimic-motion, 3.8K runs. View versions" class="runs">3.8K <span>runs</span></a></li>
+<li data-topic="restoration image" data-large="0"><a href="https://replicate.com/zsxkib/aura-sr">aura-sr</a><span>AuraSR image super-resolution</span><a href="https://replicate.com/zsxkib/aura-sr/versions" aria-label="aura-sr, 3.6K runs. View versions" class="runs">3.6K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/illuminati-diffusion">illuminati-diffusion</a><span>Diffusion with textual inversion embeddings</span><a href="https://replicate.com/zsxkib/illuminati-diffusion/versions" aria-label="illuminati-diffusion, 3.5K runs. View versions" class="runs">3.5K <span>runs</span></a></li>
+<li data-topic="audio language" data-large="0"><a href="https://replicate.com/zsxkib/whisper-lazyloading">whisper-lazyloading</a><span>Whisper speech recognition with lazy loading</span><a href="https://replicate.com/zsxkib/whisper-lazyloading/versions" aria-label="whisper-lazyloading, 3.5K runs. View versions" class="runs">3.5K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/hunyuan-video2video">hunyuan-video2video</a><span>HunyuanVideo video-to-video generation</span><a href="https://replicate.com/zsxkib/hunyuan-video2video/versions" aria-label="hunyuan-video2video, 3.2K runs. View versions" class="runs">3.2K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/sd3-controlnet">sd3-controlnet</a><span>Stable Diffusion 3 with edge, pose and tile controls</span><a href="https://replicate.com/zsxkib/sd3-controlnet/versions" aria-label="sd3-controlnet, 3K runs. View versions" class="runs">3K <span>runs</span></a></li>
+<li data-topic="vision language" data-large="0"><a href="https://replicate.com/zsxkib/idefics3">idefics3</a><span>Idefics3 image captioning and question answering</span><a href="https://replicate.com/zsxkib/idefics3/versions" aria-label="idefics3, 2.7K runs. View versions" class="runs">2.7K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/framepack">framepack</a><span>FramePack video generation</span><a href="https://replicate.com/zsxkib/framepack/versions" aria-label="framepack, 2.6K runs. View versions" class="runs">2.6K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/instant-id-basic">instant-id-basic</a><span>Basic InstantID ComfyUI workflow</span><a href="https://replicate.com/zsxkib/instant-id-basic/versions" aria-label="instant-id-basic, 2.4K runs. View versions" class="runs">2.4K <span>runs</span></a></li>
+<li data-topic="vision language" data-large="0"><a href="https://replicate.com/zsxkib/uform-gen">uform-gen</a><span>UForm image descriptions and answers</span><a href="https://replicate.com/zsxkib/uform-gen/versions" aria-label="uform-gen, 2.4K runs. View versions" class="runs">2.4K <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><a href="https://replicate.com/zsxkib/mmaudio-t4">mmaudio-t4</a><span>MMAudio on a T4 GPU</span><a href="https://replicate.com/zsxkib/mmaudio-t4/versions" aria-label="mmaudio-t4, 2.1K runs. View versions" class="runs">2.1K <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><a href="https://replicate.com/zsxkib/memo">memo</a><span>Generate talking video from audio</span><a href="https://replicate.com/zsxkib/memo/versions" aria-label="memo, 1.6K runs. View versions" class="runs">1.6K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/dream-o">dream-o</a><span>DreamO image customisation and virtual try-on</span><a href="https://replicate.com/zsxkib/dream-o/versions" aria-label="dream-o, 1.5K runs. View versions" class="runs">1.5K <span>runs</span></a></li>
+<li data-topic="audio language" data-large="0"><a href="https://replicate.com/zsxkib/voxtral">voxtral</a><span>Transcription and audio understanding with Voxtral</span><a href="https://replicate.com/zsxkib/voxtral/versions" aria-label="voxtral, 1.3K runs. View versions" class="runs">1.3K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/flux-abstract-beings">flux-abstract-beings</a><span>FLUX abstract figures</span><a href="https://replicate.com/zsxkib/flux-abstract-beings/versions" aria-label="flux-abstract-beings, 1.2K runs. View versions" class="runs">1.2K <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/flux-caricature">flux-caricature</a><span>FLUX caricatures</span><a href="https://replicate.com/zsxkib/flux-caricature/versions" aria-label="flux-caricature, 1.2K runs. View versions" class="runs">1.2K <span>runs</span></a></li>
+<li data-topic="video restoration" data-large="0"><a href="https://replicate.com/zsxkib/stable-video-face-restoration">stable-video-face-restoration</a><span>SVFR video face restoration</span><a href="https://replicate.com/zsxkib/stable-video-face-restoration/versions" aria-label="stable-video-face-restoration, 1.2K runs. View versions" class="runs">1.2K <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><a href="https://replicate.com/zsxkib/v-express">v-express</a><span>V-Express audio-driven facial motion</span><a href="https://replicate.com/zsxkib/v-express/versions" aria-label="v-express, 1.2K runs. View versions" class="runs">1.2K <span>runs</span></a></li>
+<li data-topic="vision language" data-large="0"><a href="https://replicate.com/zsxkib/kimi-vl-a3b-thinking">kimi-vl-a3b-thinking</a><span>Kimi visual reasoning</span><a href="https://replicate.com/zsxkib/kimi-vl-a3b-thinking/versions" aria-label="kimi-vl-a3b-thinking, 1.1K runs. View versions" class="runs">1.1K <span>runs</span></a></li>
+<li data-topic="vision video" data-large="0"><a href="https://replicate.com/zsxkib/samurai">samurai</a><span>Track an object across a video with SAMURAI</span><a href="https://replicate.com/zsxkib/samurai/versions" aria-label="samurai, 1.1K runs. View versions" class="runs">1.1K <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/moore-animateanyone">moore-animateanyone</a><span>Pose-driven character motion</span><a href="https://replicate.com/zsxkib/moore-animateanyone/versions" aria-label="moore-animateanyone, 987 runs. View versions" class="runs">987 <span>runs</span></a></li>
+<li data-topic="audio language" data-large="0"><a href="https://replicate.com/zsxkib/hololive-style-bert-vits2">hololive-style-bert-vits2</a><span>Japanese speech synthesis and voice conversion</span><a href="https://replicate.com/zsxkib/hololive-style-bert-vits2/versions" aria-label="hololive-style-bert-vits2, 901 runs. View versions" class="runs">901 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/create-video-dataset">create-video-dataset</a><span>Split and caption video for training</span><a href="https://replicate.com/zsxkib/create-video-dataset/versions" aria-label="create-video-dataset, 710 runs. View versions" class="runs">710 <span>runs</span></a></li>
+<li data-topic="video restoration" data-large="0"><a href="https://replicate.com/zsxkib/star">star</a><span>STAR video upscaling</span><a href="https://replicate.com/zsxkib/star/versions" aria-label="star, 702 runs. View versions" class="runs">702 <span>runs</span></a></li>
+<li data-topic="vision" data-large="0"><a href="https://replicate.com/zsxkib/patch-fusion">patch-fusion</a><span>PatchFusion depth estimation</span><a href="https://replicate.com/zsxkib/patch-fusion/versions" aria-label="patch-fusion, 695 runs. View versions" class="runs">695 <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><span>smart-thinksound<small>Profile listing only</small></span><span>Generate ThinkSound prompts from a video</span><span class="runs">641 <span>runs</span></span></li>
+<li data-topic="vision" data-large="0"><a href="https://replicate.com/zsxkib/stable-diffusion-safety-checker">stable-diffusion-safety-checker</a><span>Stable Diffusion image safety classification</span><a href="https://replicate.com/zsxkib/stable-diffusion-safety-checker/versions" aria-label="stable-diffusion-safety-checker, 593 runs. View versions" class="runs">593 <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><a href="https://replicate.com/zsxkib/draggan">draggan</a><span>Adjust an image by dragging points</span><a href="https://replicate.com/zsxkib/draggan/versions" aria-label="draggan, 583 runs. View versions" class="runs">583 <span>runs</span></a></li>
+<li data-topic="language" data-large="0"><a href="https://replicate.com/zsxkib/qwen2-0.5b-instruct">qwen2-0.5b-instruct</a><span>Qwen2 0.5B instruction following</span><a href="https://replicate.com/zsxkib/qwen2-0.5b-instruct/versions" aria-label="qwen2-0.5b-instruct, 522 runs. View versions" class="runs">522 <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/step-video-t2v">step-video-t2v</a><span>Step Video text-to-video generation</span><a href="https://replicate.com/zsxkib/step-video-t2v/versions" aria-label="step-video-t2v, 461 runs. View versions" class="runs">461 <span>runs</span></a></li>
+<li data-topic="language image" data-large="0"><a href="https://replicate.com/zsxkib/emotion2color">emotion2color</a><span>Map the emotion in text to a colour gradient</span><a href="https://replicate.com/zsxkib/emotion2color/versions" aria-label="emotion2color, 450 runs. View versions" class="runs">450 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-lora-trainer">wan-lora-trainer</a><span>Fine-tune Wan2.1 on video clips</span><a href="https://replicate.com/zsxkib/wan-lora-trainer/versions" aria-label="wan-lora-trainer, 424 runs. View versions" class="runs">424 <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/animate-diff-scene-assembler">animate-diff-scene-assembler</a><span>AnimateDiff scene assembly</span><a href="https://replicate.com/zsxkib/animate-diff-scene-assembler/versions" aria-label="animate-diff-scene-assembler, 343 runs. View versions" class="runs">343 <span>runs</span></a></li>
+<li data-topic="language" data-large="0"><a href="https://replicate.com/zsxkib/aya-101">aya-101</a><span>Aya multilingual text generation</span><a href="https://replicate.com/zsxkib/aya-101/versions" aria-label="aya-101, 300 runs. View versions" class="runs">300 <span>runs</span></a></li>
+<li data-topic="vision language" data-large="0"><a href="https://replicate.com/zsxkib/trocr-base-handwritten">trocr-base-handwritten</a><span>Read handwritten text with TrOCR</span><a href="https://replicate.com/zsxkib/trocr-base-handwritten/versions" aria-label="trocr-base-handwritten, 263 runs. View versions" class="runs">263 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan2.1-with-lora-h100">wan2.1-with-lora-h100</a><span>Wan2.1 with LoRA on H100</span><a href="https://replicate.com/zsxkib/wan2.1-with-lora-h100/versions" aria-label="wan2.1-with-lora-h100, 220 runs. View versions" class="runs">220 <span>runs</span></a></li>
+<li data-topic="video restoration" data-large="0"><a href="https://replicate.com/zsxkib/keep">keep</a><span>Restore faces across video frames</span><a href="https://replicate.com/zsxkib/keep/versions" aria-label="keep, 163 runs. View versions" class="runs">163 <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/allegro">allegro</a><span>Allegro text-to-video generation</span><a href="https://replicate.com/zsxkib/allegro/versions" aria-label="allegro, 144 runs. View versions" class="runs">144 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-cakeify">wan-cakeify</a><span>Wan cake effect</span><a href="https://replicate.com/zsxkib/wan-cakeify/versions" aria-label="wan-cakeify, 129 runs. View versions" class="runs">129 <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><a href="https://replicate.com/zsxkib/humo">humo</a><span>Human motion synthesis with HuMo</span><a href="https://replicate.com/zsxkib/humo/versions" aria-label="humo, 127 runs. View versions" class="runs">127 <span>runs</span></a></li>
+<li data-topic="video audio" data-large="0"><span>seedance-1-with-sound<small>Profile listing only</small></span><span>Seedance video with sound</span><span class="runs">86 <span>runs</span></span></li>
+<li data-topic="video" data-large="0"><span>outpainter-to-video<small>Profile listing only</small></span><span>Extend the framing of a video</span><span class="runs">53 <span>runs</span></span></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/hunyuan-video-lora-rose-number-one-girl">hunyuan-video-lora-rose-number-one-girl</a><span>HunyuanVideo LoRA example</span><a href="https://replicate.com/zsxkib/hunyuan-video-lora-rose-number-one-girl/versions" aria-label="hunyuan-video-lora-rose-number-one-girl, 50 runs. View versions" class="runs">50 <span>runs</span></a></li>
+<li data-topic="tools" data-large="0"><a href="https://replicate.com/zsxkib/hello-world">hello-world</a><span>My first Cog example</span><a href="https://replicate.com/zsxkib/hello-world/versions" aria-label="hello-world, 48 runs. View versions" class="runs">48 <span>runs</span></a></li>
+<li data-topic="language" data-large="0"><a href="https://replicate.com/zsxkib/lil-flan-bias-logits-warper">lil-flan-bias-logits-warper</a><span>Apply biases to FLAN-T5 token scores</span><a href="https://replicate.com/zsxkib/lil-flan-bias-logits-warper/versions" aria-label="lil-flan-bias-logits-warper, 48 runs. View versions" class="runs">48 <span>runs</span></a></li>
+<li data-topic="image" data-large="0"><span>compare-image-editing-models<small>Profile listing only</small></span><span>Compare image editing models</span><span class="runs">38 <span>runs</span></span></li>
+<li data-topic="video audio" data-large="0"><span>wan-2.2-with-sound<small>Profile listing only</small></span><span>Wan2.2 generation, upscaling and sound</span><span class="runs">35 <span>runs</span></span></li>
+<li data-topic="video audio" data-large="0"><span>hailuo-02-with-sound<small>Profile listing only</small></span><span>Hailuo video with sound</span><span class="runs">31 <span>runs</span></span></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan2.1-with-lora-l40s">wan2.1-with-lora-l40s</a><span>Wan2.1 with LoRA on L40S</span><a href="https://replicate.com/zsxkib/wan2.1-with-lora-l40s/versions" aria-label="wan2.1-with-lora-l40s, 29 runs. View versions" class="runs">29 <span>runs</span></a></li>
+<li data-topic="video" data-large="0"><span>wan-2.2-unified<small>Profile listing only</small></span><span>A common interface for Wan2.2 variants</span><span class="runs">27 <span>runs</span></span></li>
+<li data-topic="audio language" data-large="0"><a href="https://replicate.com/zsxkib/hibiki">hibiki</a><span>Simultaneous speech translation</span><a href="https://replicate.com/zsxkib/hibiki/versions" aria-label="hibiki, 24 runs. View versions" class="runs">24 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-squish">wan-squish</a><span>Wan squish effect</span><a href="https://replicate.com/zsxkib/wan-squish/versions" aria-label="wan-squish, 24 runs. View versions" class="runs">24 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-squish-1000steps">wan-squish-1000steps</a><span>Wan squish effect at 1,000 training steps</span><a href="https://replicate.com/zsxkib/wan-squish-1000steps/versions" aria-label="wan-squish-1000steps, 23 runs. View versions" class="runs">23 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-squish-500steps">wan-squish-500steps</a><span>Wan squish effect at 500 training steps</span><a href="https://replicate.com/zsxkib/wan-squish-500steps/versions" aria-label="wan-squish-500steps, 13 runs. View versions" class="runs">13 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-squish-250steps">wan-squish-250steps</a><span>Wan squish effect at 250 training steps</span><a href="https://replicate.com/zsxkib/wan-squish-250steps/versions" aria-label="wan-squish-250steps, 11 runs. View versions" class="runs">11 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan2.1-with-lora-t4">wan2.1-with-lora-t4</a><span>Wan2.1 with LoRA on T4</span><a href="https://replicate.com/zsxkib/wan2.1-with-lora-t4/versions" aria-label="wan2.1-with-lora-t4, 11 runs. View versions" class="runs">11 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan2.1-with-lora-a100">wan2.1-with-lora-a100</a><span>Wan2.1 with LoRA on A100</span><a href="https://replicate.com/zsxkib/wan2.1-with-lora-a100/versions" aria-label="wan2.1-with-lora-a100, 4 runs. View versions" class="runs">4 <span>runs</span></a></li>
+<li data-topic="training video" data-large="0"><a href="https://replicate.com/zsxkib/wan-dissolve">wan-dissolve</a><span>Wan dissolve effect</span><a href="https://replicate.com/zsxkib/wan-dissolve/versions" aria-label="wan-dissolve, 3 runs. View versions" class="runs">3 <span>runs</span></a></li></ul>
+</section>
+<section id="pulls">
+  <h2>Merged changes</h2>
+  <p>Eight pull requests changed code or configuration. Three added links to hosted demos. Each link opens the original discussion and diff.</p>
+  <ul><li><a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/pull/1">lucataco/cog-wan-2.2-first-last-frame #1</a><span>Corrected frame preprocessing and fused two LoRA adapters<small>Code · Merged 4 Sep 2025</small></span></li>
+<li><a href="https://github.com/stepfun-ai/Step1X-Edit/pull/33">stepfun-ai/Step1X-Edit #33</a><span>Linked the hosted image editing demo in the project README<small>Documentation · Merged 1 May 2025</small></span></li>
+<li><a href="https://github.com/ToTheBeginning/PuLID/pull/71">ToTheBeginning/PuLID #71</a><span>Added links to the two portrait demos in the project README<small>Documentation · Merged 20 Sep 2024</small></span></li>
+<li><a href="https://github.com/SociallyIneptWeeb/AICoverGen/pull/86">SociallyIneptWeeb/AICoverGen #86</a><span>Added a Cog interface for running the voice conversion workflow<small>Code · Merged 19 Sep 2024</small></span></li>
+<li><a href="https://github.com/replicate/cog-safe-push/pull/3">replicate/cog-safe-push #3</a><span>Fixed temporary file cleanup during prediction tests<small>Code · Merged 9 Sep 2024</small></span></li>
+<li><a href="https://github.com/Tencent/MimicMotion/pull/49">Tencent/MimicMotion #49</a><span>Added a new checkpoint and half-precision inference<small>Code · Merged 17 Jul 2024</small></span></li>
+<li><a href="https://github.com/Tencent/MimicMotion/pull/23">Tencent/MimicMotion #23</a><span>Added the Cog configuration and video prediction code<small>Code · Merged 5 Jul 2024</small></span></li>
+<li><a href="https://github.com/chenxwh/Kandinsky-2/pull/4">chenxwh/Kandinsky-2 #4</a><span>Changed weight downloads, local loading and precision<small>Code · Merged 12 Apr 2024</small></span></li>
+<li><a href="https://github.com/AILab-CVC/YOLO-World/pull/48">AILab-CVC/YOLO-World #48</a><span>Linked the hosted object detector in the project README<small>Documentation · Merged 15 Feb 2024</small></span></li>
+<li><a href="https://github.com/instantX-research/InstantID/pull/23">instantX-research/InstantID #23</a><span>Added an inference entry point, setup and Cog instructions<small>Code · Merged 23 Jan 2024</small></span></li>
+<li><a href="https://github.com/danier97/ST-MFNet/pull/17">danier97/ST-MFNet #17</a><span>Added the Cog configuration and frame interpolation code<small>Code · Merged 10 Oct 2023</small></span></li></ul>
+</section>
+<section id="repos">
+ <h2>GitHub repositories</h2>
+ <p>95 repositories under <a href="https://github.com/zsxkib?tab=repositories">zsxkib</a>, excluding forks. The year is when I created the repository. Many build on models and libraries created by other researchers.</p>
+ <ul><li><a href="https://github.com/zsxkib/flight-time-bench">flight-time-bench</a><span>Evaluating time zone reasoning on 18 itineraries</span><span class="lang">Python · 2026</span></li>
+<li><a href="https://github.com/zsxkib/cog-qwen-edit-2509-lora">cog-qwen-edit-2509-lora</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-ByteDance-Seed-SeedVR2">cog-ByteDance-Seed-SeedVR2</a><span>Image and video restoration on one GPU</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-ByteDance-Phantom-HuMo">cog-ByteDance-Phantom-HuMo</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/qwen-image-macos">qwen-image-macos</a><span>Generating images on Apple Silicon</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2">cog-jinaai-jina-clip-v2</a><span>Embedding photos and text for multimodal search</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-google-embeddinggemma-300m">cog-google-embeddinggemma-300m</a><span>Building a search index with text embeddings</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-ResembleAI-Chatterbox-Multilingual-TTS">cog-ResembleAI-Chatterbox-Multilingual-TTS</a><span>Multilingual speech generation</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-MeiGenAI-InfiniteTalk">cog-MeiGenAI-InfiniteTalk</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/v0-compare-video-models">v0-compare-video-models</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-mistralai-Voxtral">cog-mistralai-Voxtral</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-nvidia-canary-qwen-2.5b">cog-nvidia-canary-qwen-2.5b</a><span>Timestamped transcription and language model analysis</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-nvidia-audio-flamingo-3">cog-nvidia-audio-flamingo-3</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-thinksound">cog-thinksound</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-XVerse">cog-XVerse</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-MultiTalk">cog-MultiTalk</a><span>Conversations with multiple speakers in a video</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-comfyui-MultiTalk">cog-comfyui-MultiTalk</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-handy-image-tools">cog-handy-image-tools</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-Hunyuan-Avatar">cog-Hunyuan-Avatar</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-dolphin">cog-dolphin</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-bagel">cog-bagel</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-KEEP">cog-KEEP</a><span>Restoring faces across video frames</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-Framepack">cog-Framepack</a><span>Video generation with FramePack</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-DreamO">cog-DreamO</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-Kimi-Audio-7B-Instruct">cog-Kimi-Audio-7B-Instruct</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-Step1X-Edit">cog-Step1X-Edit</a><span>Editing images with language instructions</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-minimal-example-of-pyenv-python-version-bug">cog-minimal-example-of-pyenv-python-version-bug</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-dia">cog-dia</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-kimi-vl-a3b-thinking">cog-kimi-vl-a3b-thinking</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-mask-gct">cog-mask-gct</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-sonic">cog-sonic</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-mmaudio">cog-mmaudio</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-infiniteyou">cog-infiniteyou</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-minimal-example-of-secrets-not-working-with-train">cog-minimal-example-of-secrets-not-working-with-train</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/test-sd15">test-sd15</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-comfyui-wan-lora-trainer">cog-comfyui-wan-lora-trainer</a><span>Fine-tuning Wan video models</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/blog-wan-2.1-param-sweep">blog-wan-2.1-param-sweep</a><span>Reproduce the Wan2.1 guidance and shift experiment</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-paligemma2-10b-mix">cog-paligemma2-10b-mix</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-step-video-t2v">cog-step-video-t2v</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-template">cog-template</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-hibiki">cog-hibiki</a><span>Speech-to-speech translation</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-create-video-dataset">cog-create-video-dataset</a><span>Cutting footage into clips and writing captions</span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-comfyui-hunyuan-video">cog-comfyui-hunyuan-video</a><span>Fine-tuning HunyuanVideo with LoRA</span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-bria-rmbg-2.0">cog-bria-rmbg-2.0</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-fluxtapoz">cog-fluxtapoz</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-tango">cog-tango</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-pyramid-flow">cog-pyramid-flow</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-molmo-7b-d">cog-molmo-7b-d</a><span>Captioning and visual question answering</span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-flux-schnell-inpainting">cog-flux-schnell-inpainting</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-flux-dev-inpainting">cog-flux-dev-inpainting</a><span>FLUX inpainting for masked image edits</span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-idefics3">cog-idefics3</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-aura-sr-v2">cog-aura-sr-v2</a><span>Image super-resolution with AuraSR</span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-aura-sr">cog-aura-sr</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-qwen-2">cog-qwen-2</a><span>Serving and streaming Qwen2 language models</span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/animate-diff-scene-assembler">animate-diff-scene-assembler</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-stable-diffusion-3-with-instantx-controlnets">cog-stable-diffusion-3-with-instantx-controlnets</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/sd3-on-apple-silicon">sd3-on-apple-silicon</a><span>Benchmarking Stable Diffusion 3 on a Mac</span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/hololive-style-bert-vits2">hololive-style-bert-vits2</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-wd-tagger">cog-wd-tagger</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-blip-3">cog-blip-3</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/conda-envs-in-cog">conda-envs-in-cog</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-aya-101">cog-aya-101</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-yolo-world">cog-yolo-world</a><span>Object detection with a text vocabulary</span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-uform-gen">cog-uform-gen</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/trocr-base-handwritten">trocr-base-handwritten</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-parakeet-rnnt-1.1b">cog-parakeet-rnnt-1.1b</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/playground-v2-1024px-aesthetic">playground-v2-1024px-aesthetic</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/smoothee">smoothee</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/voice-cloning-create-dataset">voice-cloning-create-dataset</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/voice-cloning">voice-cloning</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/Cog-in-Colab-Notebook-Examples">Cog-in-Colab-Notebook-Examples</a><span>Examples of running Cog containers in Google Colab</span><span class="lang">Jupyter Notebook · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-emotion2colour">replicate-emotion2colour</a><span></span><span class="lang">Jupyter Notebook · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-hello-world">replicate-hello-world</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/MInf-2.0-DeepFake-Detection">MInf-2.0-DeepFake-Detection</a><span>Deepfake detection on unfamiliar data</span><span class="lang">Jupyter Notebook · 2022</span></li>
+<li><a href="https://github.com/zsxkib/TTDS-G35-CW3">TTDS-G35-CW3</a><span>Wikipedia search, vector retrieval and question answering</span><span class="lang">Python · 2022</span></li>
+<li><a href="https://github.com/zsxkib/Most-Under-and-Over-Priced-Cars">Most-Under-and-Over-Priced-Cars</a><span>Studying the factors behind car prices</span><span class="lang">Jupyter Notebook · 2021</span></li>
+<li><a href="https://github.com/zsxkib/MInf-DeepfakeDetection-FrameDifferencing">MInf-DeepfakeDetection-FrameDifferencing</a><span>Detecting manipulated video with frame differences</span><span class="lang">Jupyter Notebook · 2021</span></li>
+<li><a href="https://github.com/zsxkib/MLP-DeepfakeDetection-VariationalAutoencoder">MLP-DeepfakeDetection-VariationalAutoencoder</a><span>Using a variational autoencoder to detect deepfakes</span><span class="lang">Jupyter Notebook · 2021</span></li>
+<li><a href="https://github.com/zsxkib/Machine-Learning-Practical-CW2">Machine-Learning-Practical-CW2</a><span>Training deep convolutional networks on CIFAR-100</span><span class="lang">Jupyter Notebook · 2020</span></li>
+<li><a href="https://github.com/zsxkib/NAT-CW2">NAT-CW2</a><span>Particle swarms and evolutionary optimisation</span><span class="lang">Jupyter Notebook · 2020</span></li>
+<li><a href="https://github.com/zsxkib/EczaNet">EczaNet</a><span></span><span class="lang">Jupyter Notebook · 2020</span></li>
+<li><a href="https://github.com/zsxkib/Mood-Board">Mood-Board</a><span></span><span class="lang">Jupyter Notebook · 2020</span></li>
+<li><a href="https://github.com/zsxkib/SDP-Project">SDP-Project</a><span>Sorting waste with computer vision and robotics</span><span class="lang">Jupyter Notebook · 2020</span></li>
+<li><a href="https://github.com/zsxkib/PowerGrab">PowerGrab</a><span></span><span class="lang">Java · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Heart-Disease-Detection">Heart-Disease-Detection</a><span></span><span class="lang">Python · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Breast-Cancer-Detection">Breast-Cancer-Detection</a><span></span><span class="lang">Python · 2019</span></li>
+<li><a href="https://github.com/zsxkib/EcoBlocker">EcoBlocker</a><span></span><span class="lang">JavaScript · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Single-Layer-Neural-Network">Single-Layer-Neural-Network</a><span></span><span class="lang">Python · 2019</span></li>
+<li><a href="https://github.com/zsxkib/zsxkib.github.io">zsxkib.github.io</a><span>This site</span><span class="lang">HTML · 2019</span></li>
+<li><a href="https://github.com/zsxkib/S5-Higher-Computing-Project">S5-Higher-Computing-Project</a><span></span><span class="lang">Python · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Query-Chatbot">Query-Chatbot</a><span></span><span class="lang">Python · 2019</span></li>
+<li><a href="https://github.com/zsxkib/MNIST-Classifiers">MNIST-Classifiers</a><span></span><span class="lang">MATLAB · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Multi-Layer-Neural-Network">Multi-Layer-Neural-Network</a><span>Building a neural network from scratch</span><span class="lang">Python · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Pong">Pong</a><span></span><span class="lang">Processing · 2019</span></li>
+<li><a href="https://github.com/zsxkib/Project-Euler">Project-Euler</a><span></span><span class="lang">Python · 2019</span></li></ul>
+</section>
+<section id="forks">
+  <h2>Forks</h2>
+  <p>These are copies of other projects that I’ve kept for experiments, reference or contributions. Each repository links to its upstream authors.</p>
+  <ul><li><a href="https://github.com/zsxkib/opencode">opencode</a><span></span><span class="lang">GitHub · 2026</span></li>
+<li><a href="https://github.com/zsxkib/codex">codex</a><span></span><span class="lang">Rust · 2026</span></li>
+<li><a href="https://github.com/zsxkib/slack-mcp-server">slack-mcp-server</a><span></span><span class="lang">TypeScript · 2026</span></li>
+<li><a href="https://github.com/zsxkib/EasyOCR">EasyOCR</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/wavetrainer">wavetrainer</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/sportsball">sportsball</a><span></span><span class="lang">HTML · 2025</span></li>
+<li><a href="https://github.com/zsxkib/Bagel">Bagel</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/DreamO">DreamO</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/Step1X-Edit">Step1X-Edit</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/dia">dia</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/Sonic">Sonic</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/cog-comfyui-wan-with-lora">cog-comfyui-wan-with-lora</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/diffusion-pipe">diffusion-pipe</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/finetrainers">finetrainers</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/Step-Video-T2V">Step-Video-T2V</a><span></span><span class="lang">Python · 2025</span></li>
+<li><a href="https://github.com/zsxkib/STAR">STAR</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/BSRGAN">BSRGAN</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/SVFR">SVFR</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/musubi-tuner">musubi-tuner</a><span></span><span class="lang">GitHub · 2025</span></li>
+<li><a href="https://github.com/zsxkib/next-meme">next-meme</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/MMAudio">MMAudio</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/memo">memo</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/HunyuanVideo">HunyuanVideo</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/samurai">samurai</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-mochi-1-preview">cog-mochi-1-preview</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/Allegro">Allegro</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/grounded-segmentation">grounded-segmentation</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/FLUX-Controlnet-Inpainting">FLUX-Controlnet-Inpainting</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/FluxMusic">FluxMusic</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/segment-anything-2">segment-anything-2</a><span></span><span class="lang">Jupyter Notebook · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-whisperx">cog-whisperx</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-comfyui">cog-comfyui</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/EvTexture">EvTexture</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/MimicMotion">MimicMotion</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/V-Express">V-Express</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/ToonCrafter">ToonCrafter</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/IC-Light">IC-Light</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/PuLID">PuLID</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/Arc2Face">Arc2Face</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/Arc2Face-replicate">Arc2Face-replicate</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/FlashFace">FlashFace</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/Kandinsky-2">Kandinsky-2</a><span></span><span class="lang">Jupyter Notebook · 2024</span></li>
+<li><a href="https://github.com/zsxkib/cog-lcm">cog-lcm</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/Open-Sora">Open-Sora</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/TalkNet-ASD">TalkNet-ASD</a><span></span><span class="lang">Jupyter Notebook · 2024</span></li>
+<li><a href="https://github.com/zsxkib/graphcast">graphcast</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/GeneFacePlusPlus">GeneFacePlusPlus</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/metavoice-replicate">metavoice-replicate</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/YOLO-World">YOLO-World</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/uform">uform</a><span></span><span class="lang">GitHub · 2024</span></li>
+<li><a href="https://github.com/zsxkib/InstantID">InstantID</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/Moore-AnimateAnyone">Moore-AnimateAnyone</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/HandRefiner">HandRefiner</a><span></span><span class="lang">Python · 2024</span></li>
+<li><a href="https://github.com/zsxkib/PatchFusion">PatchFusion</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/voice-cloning-training">voice-cloning-training</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/tortoise-tts">tortoise-tts</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/AICoverGen">AICoverGen</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/frame-interpolation">frame-interpolation</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/animatediff-cli-prompt-travel">animatediff-cli-prompt-travel</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/AnimateDiff">AnimateDiff</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/cog-animatediff">cog-animatediff</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/DiffBIR">DiffBIR</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/ST-MFNet">ST-MFNet</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/DBVI">DBVI</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/DragGAN">DragGAN</a><span></span><span class="lang">Jupyter Notebook · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-rerender">replicate-rerender</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-pano-head">replicate-pano-head</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-illuminati-diffusion">replicate-illuminati-diffusion</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-lil-flan">replicate-lil-flan</a><span></span><span class="lang">Jupyter Notebook · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-face-recognition">replicate-face-recognition</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/replicate-clip-age-predictor">replicate-clip-age-predictor</a><span></span><span class="lang">GitHub · 2023</span></li>
+<li><a href="https://github.com/zsxkib/stable-diffusion-webui">stable-diffusion-webui</a><span></span><span class="lang">Python · 2023</span></li>
+<li><a href="https://github.com/zsxkib/Wikipedia-Search-Engine">Wikipedia-Search-Engine</a><span></span><span class="lang">GitHub · 2022</span></li>
+<li><a href="https://github.com/zsxkib/MesoNet">MesoNet</a><span></span><span class="lang">GitHub · 2022</span></li></ul>
+</section>
+</div>
+<a id="back" href="#top">Back to top ↑</a>
+<footer><a href="/#notes">All interactive notes</a><a href="/#projects">Selected work →</a></footer>
+</main>
+<script src="archive.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Debugging the first and last frames of Wan2.2 · Sakib Ahamed</title>
+  <meta name="description" content="How a change in the order of resizing and cropping affected a Wan2.2 deployment. Try both image pipelines on the same illustration.">
+  <link rel="canonical" href="https://zsxkib.github.io/wan-frames/">
+  <meta property="og:url" content="https://zsxkib.github.io/wan-frames/">
+  <meta property="og:title" content="Debugging the first and last frames of Wan2.2 · Sakib Ahamed">
+  <meta property="og:description" content="How a change in the order of resizing and cropping affected a Wan2.2 deployment. Try both image pipelines on the same illustration.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
+  <link rel="icon" href="/assets/sa.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/lato/regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/lato/bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio.css">
+  <link rel="stylesheet" href="/notes.css">
+  <link rel="stylesheet" href="wan-frames.css">
+</head>
+<body>
+<main id="top">
+  <nav class="mast" aria-label="Page links"><a href="/#notes">← Sakib Ahamed</a><span class="menu"><a href="#example">Demo</a><a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/pull/1">Pull request ↗</a></span></nav>
+<header>
+  <p class="kicker">Video generation &nbsp; / &nbsp; Code merged 4 September 2025</p>
+  <h1>The bug was there before the first frame</h1>
+  <p class="intro">I gave two implementations of Wan2.2 the same pair of images. One produced a crisp origami swan. The other gave the swan a double outline.</p>
+  <p>Wan can take a starting image and an ending image and fill in the movement between them. I tried matching the sampling settings. The ghosting stayed. Then I compared what each program actually handed to the model.</p>
+</header>
+<section id="example">
+  <h2>Look at the moon</h2>
+  <p>In this illustration the moon is a circle. Watch what happens to it when the first frame is much wider than the last.</p>
+  <form id="wide" hidden>
+   <fieldset>
+    <legend>First frame</legend>
+    <div id="shapes">
+     <button type="button" data-size="2160,900" aria-pressed="true">Cinema</button>
+     <button type="button" data-size="1920,1080" aria-pressed="false">Widescreen</button>
+     <button type="button" data-size="640,640" aria-pressed="false">Square</button>
+     <button type="button" data-size="1080,1920" aria-pressed="false">Portrait</button>
+    </div>
+    <label for="ratio">Adjust the width <output id="dims" for="ratio">2160 × 900</output></label>
+    <input id="ratio" type="range" min="450" max="2430" value="2160" step="1">
+   </fieldset>
+  </form>
+  <figure class="frames">
+    <div class="compare">
+      <div>
+        <h3>Crop, then resize</h3>
+        <div class="stage">
+          <svg id="before-image" role="img" aria-label="Old pipeline, swan with a distorted moon" viewBox="0 0 832 480" preserveAspectRatio="xMidYMid meet" width="832" height="480">
+            <image href="/assets/work/paper-swan.svg" x="0" y="-78.4" width="832" height="637.33" preserveAspectRatio="none"/>
+          </svg>
+        </div>
+        <p id="before-size">832 × 480</p>
+      </div>
+      <div>
+        <h3>Fit to the final canvas</h3>
+        <div class="stage">
+          <svg id="after-image" role="img" aria-label="New pipeline, swan fitted to the final canvas" viewBox="0 0 1152 480" preserveAspectRatio="xMidYMid meet" width="1152" height="480">
+            <image href="/assets/work/paper-swan.svg" x="0" y="-78" width="1152" height="637" preserveAspectRatio="none"/>
+          </svg>
+        </div>
+        <p id="after-size">1152 × 480</p>
+      </div>
+    </div>
+    <p id="summary" role="status">The old path squeezes a circle to about 72% of its intended width. The updated path keeps the proportions of the end image.</p>
+    <figcaption>Illustration of the preprocessing geometry. The <a href="/assets/work/paper-swan.svg">end image</a> is always 640 × 354. The dimensions are from the two implementations. The browser draws the illustration, so this shows the crop and scale, independently of pixel filtering or video generation.</figcaption>
+  </figure>
+</section>
+<section>
+  <h2>Two different meanings of “match”</h2>
+  <p>In the <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/3f06a12c76ce9270fdf3931d4e4d379e0039b772/predict.py#L158-L166">original code</a>, the last image was resized and cropped to match the first image at its original size. <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/3f06a12c76ce9270fdf3931d4e4d379e0039b772/predict.py#L89-L119">Another function</a> calculated the output size, rounded its dimensions to multiples of 16 and capped each side at 832 pixels. Both images were then stretched to fit.</p>
+  <p>For a 2160 × 900 start, the crop assumed a 2.4∶1 frame. The final canvas was 832 × 480, about 1.73∶1. The files came out the same size, but a circle in the last image had become an oval.</p>
+  <p>I adapted the order used in the reference implementation. <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/1e81f0ae3f4edb7080c3e9917364314be2da3398/predict.py#L84-L121">Prepare the first image</a> and use the result as the canvas. Then <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/1e81f0ae3f4edb7080c3e9917364314be2da3398/predict.py#L123-L141">scale the last image to cover it and crop from the centre</a>. The new rules can exceed 832 pixels on the long side when the short side needs to reach 480.</p>
+  <pre aria-label="Simplified processing order"><code>first = process_image_for_video(start)
+last = resize_and_crop_to_match(end, first)</code></pre>
+  <p>Try the square preset. Both paths produce a 480 × 480 canvas. That’s a useful reminder of how easy it is to miss a geometry bug with a single test image.</p>
+</section>
+<section>
+  <h2>What changed in the patch</h2>
+  <p><a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/pull/1">The maintainer merged my patch</a> into the Cog implementation. The change also <a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/1e81f0ae3f4edb7080c3e9917364314be2da3398/predict.py#L61-L71">fused Lightning LoRA adapters</a> into the two transformers and changed sampling settings. I saw a sharper result in the swan test. I didn’t isolate the contribution of each change, so the comparison above deals only with the geometry.</p>
+  <p class="muted">This interactive illustration was built with AI assistance from the two versions of the preprocessing code.</p>
+  <div class="source-links"><a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/3f06a12c76ce9270fdf3931d4e4d379e0039b772/predict.py#L158-L166">Original code</a><a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/blob/1e81f0ae3f4edb7080c3e9917364314be2da3398/predict.py#L206-L217">Merged code</a><a href="https://github.com/lucataco/cog-wan-2.2-first-last-frame/pull/1/files">Full diff</a><a href="https://replicate.com/blog/wan-21-parameter-sweep">My Wan2.1 parameter sweep</a></div>
+</section>
+<footer><a href="/#notes">All interactive notes</a><a href="/deepfake-detection/">Evaluating deepfake detectors →</a></footer>
+</main>
+<script src="wan-frames.js"></script>
+</body>
+</html>
