@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>What people built · Sakib Ahamed</title>
+  <meta name="description" content="An art installation in Denmark, a study of industrial controls in Valencia, video training and open-source tools that use my software.">
+  <link rel="canonical" href="https://zsxkib.github.io/in-use/">
+  <meta property="og:url" content="https://zsxkib.github.io/in-use/">
+  <meta property="og:title" content="What people built · Sakib Ahamed">
+  <meta property="og:description" content="An art installation in Denmark, a study of industrial controls in Valencia, video training and open-source tools that use my software.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
+  <link rel="icon" href="/assets/sa.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/lato/regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/lato/bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portfolio.css">
+  <link rel="stylesheet" href="/notes.css">
+  <link rel="stylesheet" href="in-use.css">
+</head>
+<body>
+<main id="top">
+  <nav class="mast" aria-label="Page links"><a href="/">← Sakib Ahamed</a><span class="menu"><a href="/profile/">Research profile</a><a href="/archive/">Archive</a></span></nav>
+  <header>
+    <h1>What people built</h1>
+    <p class="intro">I put Molmo on Replicate so anyone could ask questions about an image. A team in Valencia used it to read dials. At the Australian National University, it became part of an art installation.</p>
+    <nav class="contents" aria-label="On this page"><a href="#installations">Art</a><a href="#controls">Research</a><a href="#training">Video training</a><a href="#software">Software</a><a href="#credits">Credits</a></nav>
+  </header>
+  <section id="installations">
+    <figure>
+      <img src="/assets/work/kolding.svg" width="960" height="386" alt="Illustration of a warmly lit portrait above a crowd at a power station at night">
+      <figcaption>Illustration inspired by <a href="https://andreasrefsgaard.dk/projects/photo-booth-of-the-past/">Photo Booth of the Past</a>. <a href="https://x.com/AndreasRef/status/1866910329890017281">Watch the installation ↗</a></figcaption>
+    </figure>
+    <h2 id="kolding">A photo booth in Kolding</h2>
+    <p class="by">Andreas Refsgaard and collaborators · Kolding Light Festival, Denmark · 2024</p>
+    <p>Visitors stepped into a booth and took a selfie. The installation turned those selfies into old-fashioned studio portraits and projected them at a former power station. Andreas Refsgaard <a href="https://x.com/AndreasRef/status/1866910329890017281">reports that 800 people tried it in three days</a>.</p>
+    <p>Refsgaard <a href="https://x.com/AndreasRef/status/1866974057809207430">credits my Replicate deployment</a> of <a href="https://replicate.com/bytedance/flux-pulid/versions">PuLID for FLUX</a>, which takes a face as a reference when it generates an image.</p>
+    <h3 id="kawamura">Meeting your future self</h3>
+    <p>In <a href="https://derivative.ca/community-post/fluctuation-time-boundary-%E5%88%BB%E9%99%90%E7%95%8C%E3%81%AE%E3%82%86%E3%82%89%E3%81%8E/68284"><cite>The Fluctuation of the Time Boundary</cite></a>, artist Ken-ichi Kawamura asks visitors to imagine themselves 40 years from now. His installation used <a href="https://replicate.com/zsxkib/clip-age-predictor/versions">my CLIP age predictor</a> to estimate age and <a href="https://replicate.com/yuval-alaluf/sam">Yuval Alaluf’s SAM</a> to transform the face. Kawamura describes a practical problem for a live show. To keep visitors from waiting for the models to start, he called the API every five minutes.</p>
+    <h3 id="panic">An image that describes itself</h3>
+    <p>The School of Cybernetics at the Australian National University built <a href="https://cybernetics.anu.edu.au/projects/panic/">PANIC!</a>, an installation where a model describes an image and another model draws what it reads. Its <a href="https://github.com/ANUcybernetics/panic/blob/65616482b286efab1532a2680fb45eac5fcabe8d/lib/panic/model.ex#L173-L189">captioning code</a> calls my Molmo API. In <a href="https://github.com/ANUcybernetics/panic/blob/412d78897863854372b14a0ff8eb93f5b59d3d7a/lib/panic/model.ex#L196-L217">a later version</a>, Ben Swift strips quotation marks from the caption before passing it on.</p>
+  </section>
+  <section id="controls">
+    <p class="kicker">Computer vision · Universitat Politècnica de València · 2025</p>
+    <h2>Can a model read a control panel?</h2>
+    <p>Juan Izquierdo-Domenech and colleagues <a href="https://www.mdpi.com/2075-1702/13/9/759">tested vision–language models on industrial controls</a>. One of the models was Ai2’s Molmo 7B. I wrote <a href="https://github.com/zsxkib/cog-molmo-7b-d/blob/802194826fd8b11baab36d5bdd014acca14b3a06/predict.py#L77-L140">the Replicate interface</a> that took a photo and a question, ran the model and returned the answer.</p>
+    <p>How close did the model get? In one experiment, the researchers asked Molmo to reason through each reading in steps.</p>
+    <figure class="results">
+      <div><strong>Numeric readings within tolerance</strong><span>112 of 122</span></div>
+      <div class="track" aria-hidden="true"><span style="width:91.8033%"></span></div>
+      <div><strong>Switch and selector states read correctly</strong><span>52 of 127</span></div>
+      <div class="track" aria-hidden="true"><span style="width:40.9449%"></span></div>
+      <figcaption>The researchers graded numeric readings with a margin of error. Switches had to match a specific state. Counts calculated from their <a href="https://github.com/JuanIzquierdoDomenech/vlm_industrial_controls_evaluation/blob/39099b135a7e3259361e892f8475838e4f44bbfa/metrics/cot/metrics_zsxkib_molmo-7b_76ebd700864218a4ca97ac1ccff068be7222272859f9ea2ae1dd4ac073fa8de8_cot_20250306_115140.json">saved results</a>. See <a href="https://www.mdpi.com/2075-1702/13/9/759">Tables 3 and 4</a> for the two measures.</figcaption>
+    </figure>
+    <details id="trace"><summary>How to trace the experiment to my code</summary>
+      <p>The paper calls the model Molmo 7B. The team’s <a href="https://github.com/JuanIzquierdoDomenech/vlm_industrial_controls_evaluation/blob/39099b135a7e3259361e892f8475838e4f44bbfa/vlm_industrial_controls_evaluation/model_config.py#L49-L54">configuration</a> and both saved runs (<a href="https://github.com/JuanIzquierdoDomenech/vlm_industrial_controls_evaluation/blob/39099b135a7e3259361e892f8475838e4f44bbfa/metrics/mega/metrics_zsxkib_molmo-7b_76ebd700864218a4ca97ac1ccff068be7222272859f9ea2ae1dd4ac073fa8de8_mega_20250305_094728.json">5 March</a>, <a href="https://github.com/JuanIzquierdoDomenech/vlm_industrial_controls_evaluation/blob/39099b135a7e3259361e892f8475838e4f44bbfa/metrics/cot/metrics_zsxkib_molmo-7b_76ebd700864218a4ca97ac1ccff068be7222272859f9ea2ae1dd4ac073fa8de8_cot_20250306_115140.json">6 March</a>) give the same full release ID. It starts with <code>76ebd700</code>. The <a href="https://replicate.com/zsxkib/molmo-7b/versions">release history</a> connects that ID to my source commit <code>80219482</code>.</p>
+      <p>The researchers’ <a href="https://github.com/JuanIzquierdoDomenech/vlm_industrial_controls_evaluation/blob/39099b135a7e3259361e892f8475838e4f44bbfa/vlm_industrial_controls_evaluation/replicate_api.py#L18-L28">API call</a> sends both the photograph and the question to the version they selected.</p>
+    </details>
+    <h3 id="upscaling">How large can the output get?</h3>
+    <p>Clarity AI, which makes an image upscaler, published <a href="https://clarityai.co/benchmarks/fastest-image-upscaling-api">timed tests</a> of my AuraSR, AuraSR v2 and DiffBIR deployments. In a <a href="https://clarityai.co/benchmarks/image-upscaling-api-max-resolution">separate resolution test</a>, the team took an 8,936 × 11,264 image up to 35,744 × 45,056 with <a href="https://replicate.com/zsxkib/aura-sr-v2/versions">AuraSR v2</a>. That’s more than 1.6 billion output pixels. Clarity also reports an encoding failure on a smaller input.</p>
+  </section>
+  <section id="training">
+    <p class="kicker">Video generation · 2025</p>
+    <h2>From a folder of clips to a video model</h2>
+    <p>I built <a href="/#video-datasets">a tool that cuts footage into clips and captions them</a> and a <a href="https://replicate.com/zsxkib/hunyuan-video-lora/train">trainer for HunyuanVideo</a>. The trainer saves a small set of weights called a LoRA. You can share what the model learned without sending someone the whole model.</p>
+    <p>In a <a href="https://civitai.com/articles/11293/training-hunyuan-video-loras-guide-check-for-updates">guide to video training</a>, driftjohnson describes cutting footage into segments in ComfyUI and using my trainer on those segments. <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ImpactFrames</a> took another route and built a ComfyUI extension around the dataset tool itself.</p>
+    <p>I found <strong>83 public model repositories across 20 Hugging Face accounts</strong> that link to my HunyuanVideo trainer and include weights. Examples include <a href="https://huggingface.co/pablerdo/hunyuan-lora-f50cleat/blob/0c38669fe955660933c478d4c6c5fa57fbe16c1e/README.md#L23">pablerdo’s F50 cleat</a>, <a href="https://huggingface.co/StoyanG/lora-video-DrThompsonVet/blob/0558fdb2f9640e597da77f3aab14fb509b0d4926/README.md#L28">StoyanG’s DrThompsonVet</a> and <a href="https://huggingface.co/JoshuaMKerr/joshvideo/blob/163b8af6904ab3e4d803e0e9cbdb80d2a877727d/README.md#L28">JoshuaMKerr’s joshvideo</a>.</p>
+    <details id="count"><summary>How I counted the releases</summary>
+      <p>On 31 December 2026, I checked public model cards for a training credit linking to <code>zsxkib/hunyuan-video-lora/train</code>. I checked the file metadata at the same revision and counted each repository once if it included a nonempty <code>.safetensors</code> weights file. One card pointed to an empty file, so I left it out.</p>
+      <p>Some accounts belong to Replicate colleagues, and the credit can be generated automatically. The count describes published repositories. A person can publish several models or share an account.</p>
+    </details>
+    <h3 id="examples">Training in public</h3>
+    <p>At Replicate, <a href="https://x.com/deepfates/status/1884740857456451978">@deepfates showed how he made the clips</a> and <a href="https://x.com/deepfates/status/1884740859150950668">fed them into the trainer</a>. For Wan2.1, <a href="https://x.com/fofrAI/status/1903508855000379736">@fofrAI posted the result</a> of a 5,000-step run with my <a href="https://replicate.com/zsxkib/wan-lora-trainer/train">Wan trainer</a> using 26 three-second clips.</p>
+    <p class="related"><a href="https://x.com/zsakib_/status/1876677682856943719">My walkthrough</a> <a href="https://www.youtube.com/watch?v=6fLp23kWpgM">Using a trained LoRA</a> <a href="/#video-training">Training code</a></p>
+  </section>
+  <section id="software">
+    <h2>Inside other people’s software</h2>
+    <p>These links go to the code that selects a model, calls a release or offers it as an option.</p>
+    <dl>
+      <div id="extrapolate"><dt>Extrapolate</dt><dd>Steven Tey’s app includes an <a href="https://github.com/steven-tey/extrapolate/blob/90031932a6492e15ee92ae16a9d9e9271440f2c3/components/age-predict-modal.tsx#L134-L136">age prediction form</a>. The <a href="https://github.com/steven-tey/extrapolate/blob/90031932a6492e15ee92ae16a9d9e9271440f2c3/app/actions/uploadAgePredict.ts#L49-L55">server request</a> uses a 64-character version ID. It matches <a href="https://replicate.com/zsxkib/clip-age-predictor/versions">my CLIP age predictor</a>, the same tool Kawamura used in his installation.</dd></div>
+      <div id="nodetool"><dt>NodeTool</dt><dd>I found <strong>17 of my deployments</strong> in the <a href="https://unpkg.com/@nodetool-ai/replicate-nodes@0.8.32/dist/replicate-manifest.json">shipped list of nodes</a> for version 0.8.32. They include <a href="https://github.com/nodetool-ai/nodetool/blob/1d20b244ac06750ebbd9427102dc1b79e0a26a1e/packages/runtime/src/providers/replicate-provider.ts#L978-L988">Jina CLIP v2</a> for representing images and text in the same search space, <a href="https://github.com/nodetool-ai/nodetool/blob/1d20b244ac06750ebbd9427102dc1b79e0a26a1e/packages/replicate-codegen/src/configs/image-upscale.ts#L133-L152">four upscalers</a> and tools for <a href="https://github.com/nodetool-ai/nodetool/blob/1d20b244ac06750ebbd9427102dc1b79e0a26a1e/packages/replicate-codegen/src/configs/image-generate.ts#L607-L617">relighting and editing</a>.</dd></div>
+      <div id="clapper"><dt>Clapper</dt><dd>Julian Bilcke’s video editor offers a <a href="https://github.com/jbilcke-hf/clapper/blob/5efef3dea30e84a8ebeeac86f1d70baa3804a6f1/packages/app/src/services/editors/workflow-editor/workflows/replicate/defaultWorkflows.ts#L45-L57">FLUX PuLID workflow</a> credited to <code>@zsxkib</code>. Its <a href="https://github.com/jbilcke-hf/clapper/blob/5efef3dea30e84a8ebeeac86f1d70baa3804a6f1/packages/app/src/app/api/resolve/providers/replicate/index.ts#L71-L137">Replicate integration</a> handles the request. It uses the same model as the Kolding photo booth.</dd></div>
+      <div id="aiproxy"><dt>AIProxySwift</dt><dd>The Swift library’s <a href="https://github.com/AIProxyTeam/AIProxySwift/blob/99624f90106ad072bdddc4c35af3029d5e59ab19/Sources/AIProxy/Replicate/ReplicateService+Convenience.swift#L160-L178">image generation method</a> defaults to the same <a href="https://replicate.com/bytedance/flux-pulid/versions">PuLID for FLUX release</a> as Clapper, <code>8baa7ef2</code>. Developers can override it.</dd></div>
+      <div id="framers"><dt>AgentOS</dt><dd>When a developer gives the Replicate provider a reference image, requests strict character consistency and leaves the model open, <a href="https://github.com/framerslab/agentos/blob/432635c483abfe0f8941485e54000b6d715dd194/src/io/media/images/providers/ReplicateImageProvider.ts#L216-L224">AgentOS selects</a> a <a href="https://github.com/framerslab/agentos/blob/432635c483abfe0f8941485e54000b6d715dd194/src/io/media/images/providers/ReplicateImageProvider.ts#L59-L67">specific release</a> of my <a href="https://replicate.com/bytedance/pulid/versions">PuLID deployment</a>.</dd></div>
+      <div id="flowrabbit"><dt>Flowrabbit Studio</dt><dd>Its <a href="https://github.com/FlowrabbitStudio/flowrabbit-studio/blob/60267e38010b308e5650c02c5a96ac9e291235ac/studio/src/util/aimodels/image.js#L3813-L3818">image inpainting tool</a> fills in a selected area of a picture. Its <a href="https://github.com/FlowrabbitStudio/flowrabbit-studio/blob/60267e38010b308e5650c02c5a96ac9e291235ac/studio/src/util/aimodels/image.js#L3892-L3898">request template</a> specifies <a href="https://replicate.com/zsxkib/flux-dev-inpainting/versions/11cca3274341de7aef06f04e4dab3d651ea8ac04eff003f23603d4fdf5b56ff0">my FLUX release</a> by its full version ID.</dd></div>
+      <div id="hackclub"><dt>Hack Club AI</dt><dd>Its Replicate configuration includes <a href="https://github.com/hackclub/ai/blob/fc356432ca22d85085d04d038a0b7c6471372cca/src/config/replicate-models.ts#L56-L61">IC-Light Background</a> for relighting and <a href="https://github.com/hackclub/ai/blob/fc356432ca22d85085d04d038a0b7c6471372cca/src/config/replicate-models.ts#L16-L21">Dia</a> for dialogue. The <a href="https://github.com/hackclub/ai/blob/fc356432ca22d85085d04d038a0b7c6471372cca/src/config/allowed-replicate-model-versions.json#L2-L31">list of permitted versions</a> includes five of my releases across the two tools.</dd></div>
+      <div id="interpolation"><dt>Video interpolation</dt><dd>A <a href="https://huggingface.co/spaces/najimino/video/blob/c631eaaf1a8d0945844131fbde9059dda905ae5f/app.py#L135-L195">Hugging Face Space by najimino</a> chained two of my APIs together in 2023. AnimateDiff generated the clip, then ST-MFNet filled in the motion between frames.</dd></div>
+      <div id="foley"><dt>ClipForge</dt><dd>For product videos, the editor offers a <a href="https://github.com/xixihhhh/clipforge/blob/69854e82af245b91d3230b620ba9ab030c538ff8/docs/releases/v0.13.0.md#L54">sound effects option</a> that calls <a href="https://github.com/xixihhhh/clipforge/blob/69854e82af245b91d3230b620ba9ab030c538ff8/src/lib/providers/foley-sfx.ts#L701-L743">my MMAudio deployment</a>. One example is the sound of a drink being poured in sync with the picture.</dd></div>
+    </dl>
+  </section>
+  <section id="credits">
+    <h2>Project credits and citations</h2>
+    <ul>
+      <li>The <a href="https://github.com/MeiGen-AI/MultiTalk/blob/c1ad84009b99ed36c97ab18e4517ca5f98692438/README.md#L94">MultiTalk project</a> credits me for putting its multi-speaker video model on Replicate and links to <a href="https://github.com/zsxkib/cog-MultiTalk">my implementation</a>.</li>
+      <li>Tencent’s HunyuanVideo team <a href="https://github.com/Tencent-Hunyuan/HunyuanVideo/pull/25">merged the documentation change</a> that linked to my hosted demo. I <a href="https://github.com/Tencent-Hunyuan/HunyuanVideo/commit/73e943b3efd965a37e8e05f62c67c9ad2b62c905">added the link</a> and Luis Catacora opened the pull request.</li>
+      <li>Rowan Bradbury and Dazhi Zhong cite <a href="https://replicate.com/zsxkib/flux-dev-inpainting-controlnet/versions">my FLUX inpainting ControlNet deployment</a> in the related work of <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Bradbury_Your_Latent_Mask_is_Wrong_Pixel-Equivalent_Latent_Compositing_for_Diffusion_CVPR_2026_paper.pdf#page=9"><cite>Your Latent Mask is Wrong</cite></a> (CVPR 2026, reference 3). See also the <a href="https://arxiv.org/pdf/2512.05198#page=9">preprint</a>.</li>
+    </ul>
+    <p>For more on image search, speech evaluation and video, see <a href="/profile/#use">my research profile</a>.</p>
+  </section>
+  <footer><a href="/#work">← Selected work</a><a href="/archive/">Software archive →</a></footer>
+</main>
+</body>
+</html>

@@ -57,7 +57,7 @@
     <h1>Sakib Ahamed</h1>
     <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. At <a href="https://www.hedra.com/">Hedra</a>, I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">connected language, image and video models</a> to help people make their first video.</p>
     <p>At <a href="https://replicate.com/">Replicate</a>, I chose which research to turn into APIs, built <a href="#video-training">training tools</a> and wrote <a href="#articles">guides</a>. <a href="/archive/?view=million">Eight of my deployments</a> have each run more than a million times, including tools for <a href="#embeddings">multimodal search</a>, <a href="#ic-light">relighting photos</a> and <a href="#visual-questions">answering questions about images</a>.</p>
-    <p>Want to teach a model a camera move? I built a tool that turns <a href="#video-datasets">one video into a training set</a>. ImpactFrames built a <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ComfyUI extension</a> on top of it.</p>
+    <p>Researchers in Valencia used my Molmo API to <a href="/in-use/#controls">read industrial controls</a>. In Denmark, artist Andreas Refsgaard used my PuLID deployment for a <a href="/in-use/#kolding">photo booth at Kolding Light Festival</a>. He says 800 people tried it in three days.</p>
     <p>Earlier, I led machine learning at Lenz Labs, <a href="#early">predicting where trains might lose grip</a>. I earned a first-class Master of Informatics at <a href="https://informatics.ed.ac.uk/">the University of Edinburgh</a>, where my <a href="/deepfake-detection/">deepfake detection thesis</a> was one of <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">40 outstanding projects</a> in 2022.</p>
     <nav class="links personal" aria-label="Contact, profiles and links">
         <a href="/profile/#contact">Email</a>
@@ -65,6 +65,7 @@
         <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib">GitHub</a>
         <span aria-hidden="true">/</span> <a href="https://replicate.com/zsxkib">Replicate</a>
         <span aria-hidden="true">/</span> <a href="https://x.com/zsakib_">X</a>
+        <span aria-hidden="true">/</span> <a href="/in-use/">In use</a>
         <span aria-hidden="true">/</span> <a href="#speaking">Talks</a>
         <span aria-hidden="true">/</span> <a href="#articles">Writing</a>
         <span aria-hidden="true">/</span> <a href="/archive/">Archive</a>
@@ -96,7 +97,7 @@
 <section class="catalogue" aria-labelledby="projects">
   <h2 id="projects">Selected work</h2>
   <p>I publish code as <a href="https://github.com/zsxkib">zsxkib</a>. The teams behind <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a>, <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> and <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a> merged my code into their research repositories.</p>
-  <p class="collection"><a href="/archive/">Full archive</a> &nbsp;·&nbsp; <a href="/archive/#replicate">101 Replicate listings</a> &nbsp;·&nbsp; <a href="/archive/#pulls">11 merged changes</a> &nbsp;·&nbsp; <a href="/archive/#repos">169 repositories including forks</a></p>
+  <p class="collection"><a href="/archive/">Full archive</a> &nbsp;·&nbsp; <a href="/archive/#replicate">101 Replicate listings</a> &nbsp;·&nbsp; <a href="/archive/#pulls">12 merged changes</a> &nbsp;·&nbsp; <a href="/archive/#repos">169 repositories including forks</a></p>
   <form id="tools" role="search" aria-label="Find a project" hidden>
     <div class="topics" role="group" aria-label="Filter by subject">
       <button type="button" value="all" aria-pressed="true">All work</button>
@@ -333,11 +334,25 @@
     <li id="recycling" data-topics="vision systems" data-date="2020-03"><span>Robotic waste sorting</span><div>At Edinburgh, my team built a <a href="https://github.com/zsxkib/SDP-Project">sorting attachment for a bin</a>. We used cameras to identify the material and a motor to direct each item to the right compartment.</div></li>
   </ul>
 </section>
+<section aria-labelledby="uses">
+  <h2 id="uses"><a href="/in-use/">What people built</a></h2>
+  <div class="use-lead">
+    <a class="use-photo" href="/in-use/#installations" aria-label="See the festival installation and other creative projects"><img width="960" height="386" src="/assets/work/kolding.svg" alt=""></a>
+    <div>
+      <p>The same portrait model turned up in a <a href="/in-use/#kolding">Danish light festival</a>, a <a href="/in-use/#clapper">video editor</a> and a <a href="/in-use/#aiproxy">Swift library</a>. I traced other releases to <a href="/in-use/#nodetool">17 NodeTool integrations</a> and <a href="/in-use/#training">83 public video model repositories</a>.</p>
+      <p><a href="/in-use/">Explore the projects and their source code →</a></p>
+    </div>
+  </div>
+</section>
 <section aria-labelledby="speaking">
   <h2 id="speaking">Talks and videos</h2>
   <p><strong><a href="https://luma.com/us75jzoq">Building amazing projects on Replicate</a></strong><br>
     Brave AI hackathon, Toronto, 21 September 2025. Co-host and featured speaker.</p>
   <ul class="movies">
+    <li>
+      <a href="https://www.youtube.com/watch?v=6fLp23kWpgM"><span class="still"><img width="320" height="180" alt="" src="/assets/work/using-loras.jpg"></span>Styling video with LoRAs</a>
+      <span class="byline">Replicate, 2025</span>
+    </li>
     <li>
       <a href="https://www.youtube.com/watch?v=xzXeb9b3nIk"><span class="still"><img width="320" height="180" alt="" src="/assets/work/hunyuan.jpg"></span>Fine-tuning a video model</a>
       <span class="byline">Replicate, 2025</span>
