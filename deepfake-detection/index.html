@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deepfake detection across datasets · Sakib Ahamed</title>
+  <meta name="description" content="Explore the 225 test results from Sakib Ahamed’s 2022 University of Edinburgh thesis. Change the detector, frame sampling and scoring method, then check each result in the original report.">
+  <link rel="canonical" href="https://zsxkib.github.io/deepfake-detection/">
+  <link rel="stylesheet" href="/portfolio.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="study.js"></script>
+</head>
+<body>
+<main id="top">
+  <header>
+    <nav class="mast"><a href="/#research">← Sakib Ahamed</a><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">Thesis (PDF)</a></nav>
+    <p class="meta">University of Edinburgh · MInf · 2022</p>
+    <h1>Can a detector spot a new kind of deepfake?</h1>
+    <p class="intro">I trained a Vision Transformer on Celeb-DF v2, separating people in the training and test sets. It scored <strong>0.864</strong> on Celeb-DF v2. With the same settings, it scored <strong>0.586</strong> on FaceSwap.</p>
+    <p class="subtle">This interactive edition shows the original measurements from my thesis. Each numbered link opens the corresponding page of Table 8.1.</p>
+  </header>
+
+  <form id="settings" hidden>
+    <label for="detector">Detector and training data</label>
+    <select id="detector" name="detector">
+      <option value="ViT,CDFv2,random" data-label="Vision Transformer · Celeb-DF v2 · random frames">ViT · CDFv2 · random</option>
+      <option value="ViT,CDFv2,average" data-label="Vision Transformer · Celeb-DF v2 · averaged frames">ViT · CDFv2 · averaged</option>
+      <option value="OC-FakeDect1,CDFv2,random" data-label="OC-FakeDect1 · Celeb-DF v2 · random frames">OC · CDFv2 · random</option>
+      <option value="OC-FakeDect1,CDFv2,average" data-label="OC-FakeDect1 · Celeb-DF v2 · averaged frames">OC · CDFv2 · averaged</option>
+      <option value="OC-FakeDect1,DFDB,na" data-label="OC-FakeDect1 · DeepFake Database">OC · DFDB</option>
+      <option value="Meso4,DF*,na" data-label="Meso4 · DeepFakes · pretrained">Meso4 · DeepFakes</option>
+      <option value="Meso4,F2F*,na" data-label="Meso4 · Face2Face · pretrained">Meso4 · Face2Face</option>
+      <option value="MesoInception,DF*,na" data-label="MesoInception · DeepFakes · pretrained">MesoInception · DeepFakes</option>
+      <option value="MesoInception,F2F*,na" data-label="MesoInception · Face2Face · pretrained">MesoInception · Face2Face</option>
+    </select>
+    <div class="switches">
+      <fieldset>
+        <legend>Test frames</legend>
+        <div class="choices">
+          <label><input type="radio" name="frame" value="random" checked><span>Random</span></label>
+          <label><input type="radio" name="frame" value="average"><span>Averaged</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Score each</legend>
+        <div class="choices">
+          <label><input type="radio" name="unit" value="image"><span>Image</span></label>
+          <label><input type="radio" name="unit" value="video" checked><span>Video</span></label>
+        </div>
+      </fieldset>
+    </div>
+    <button type="reset">Reset to the example</button>
+  </form>
+
+  <figure aria-labelledby="caption">
+    <figcaption id="caption">
+      <h2>Detection across six video sets</h2>
+      <p class="subtle">AUC measures how well the detector separates real from fake. On this scale, 0.50 is chance and 1.00 is perfect separation.</p>
+    </figcaption>
+    <p id="status" role="status" class="meta">Vision Transformer · Celeb-DF v2 · random training and test frames · video scores</p>
+    <table>
+      <thead><tr><th scope="col">Test set</th><th scope="col"><div class="scale" aria-hidden="true"><span>0.50</span><span>0.75</span><span>1.00</span></div><span class="visually-hidden">Plot</span></th><th scope="col">AUC</th><th scope="col">Row</th></tr></thead>
+      <tbody>
+        <tr data-test="CDFv2"><th scope="row">Celeb-DF v2</th><td><div aria-hidden="true" class="track" style="--point:72.8%"></div></td><td class="score">0.864</td><td><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">#5</a></td></tr>
+        <tr data-test="DF"><th scope="row">DeepFakes</th><td><div aria-hidden="true" class="track" style="--point:47.6%"></div></td><td class="score">0.738</td><td><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">#25</a></td></tr>
+        <tr data-test="F2F"><th scope="row">Face2Face</th><td><div aria-hidden="true" class="track" style="--point:29.2%"></div></td><td class="score">0.646</td><td><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">#54</a></td></tr>
+        <tr data-test="NT"><th scope="row">NeuralTextures</th><td><div aria-hidden="true" class="track" style="--point:29.0%"></div></td><td class="score">0.645</td><td><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=51">#57</a></td></tr>
+        <tr data-test="FSHFT"><th scope="row">FaceShifter</th><td><div aria-hidden="true" class="track" style="--point:23.4%"></div></td><td class="score">0.617</td><td><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=51">#84</a></td></tr>
+        <tr data-test="FS"><th scope="row">FaceSwap</th><td><div aria-hidden="true" class="track" style="--point:17.2%"></div></td><td class="score">0.586</td><td><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=51">#106</a></td></tr>
+      </tbody>
+    </table>
+    <p class="subtle" id="still">The DeepFake Database contains still images, so it has one fixed score per detector. <span>0.757 AUC</span> <a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">#23</a></p>
+    <div class="links"><a href="table-8-1.csv" download>All 225 rows (CSV) ↓</a><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">Original table (PDF)</a></div>
+  </figure>
+
+  <article>
+    <h2>What changed between tests?</h2>
+    <p>For Celeb-DF v2, I separated the actors in training from those in testing. That made it harder for a detector to rely on recognizing a person. I then tested the models on five manipulation methods from FaceForensics++.</p>
+    <p>I grouped video frames in blocks of 15. For each block I either sampled a random frame or averaged the frames into one image. I could score each resulting image separately or average the predictions for each video before scoring.</p>
+    <p>Try switching from video to image scores in the opening example. The Celeb-DF v2 score falls to 0.831, while FaceSwap barely changes. A choice that helps on one test set can have little effect on another.</p>
+    <p class="subtle">Several things change between datasets, including the source footage and how the fakes were made. These results alone can’t isolate the cause of the gap.</p>
+  </article>
+  <article>
+    <h2>Reading the data</h2>
+    <p>I evaluated nine detector configurations. Each has 24 video tests across six datasets, two frame choices and two scoring methods, plus one still-image test. That gives 225 results.</p>
+    <p>The two MesoNet architectures use pretrained weights from the original authors. The Vision Transformer and OC-FakeDect1 entries distinguish how I prepared their training data. The asterisk in the CSV marks the original MesoNet training sets. A frame setting of “na” means it did not apply.</p>
+    <p><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">A.I. Vision for Social Good: Deepfake Video Detection</a>, Sakib Ahamed, University of Edinburgh, 2022. See chapters 3–6 and the appendix, printed pages 49–52. I used the original measurements for this chart.</p>
+  </article>
+  <footer><a href="/">More of my work</a><a href="#top">Back to top ↑</a></footer>
+</main>
+</body>
+</html>
