@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sakib Ahamed · Research profile</title>
   <link rel="canonical" href="https://zsxkib.github.io/profile/">
-  <meta name="description" content="Sakib Ahamed, AI engineer at Statecraft. Research interests, University of Edinburgh thesis, software used in research, open-source work and contact details.">
+  <meta name="description" content="Sakib Ahamed, AI engineer at Statecraft. Machine learning systems, video training, multimodal search, deepfake evaluation and software used in research.">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Sakib Ahamed · Research profile">
   <meta property="og:url" content="https://zsxkib.github.io/profile/">
-  <meta property="og:description" content="Sakib Ahamed, AI engineer at Statecraft. Research interests, University of Edinburgh thesis, software used in research, open-source work and contact details.">
+  <meta property="og:description" content="Sakib Ahamed, AI engineer at Statecraft. Machine learning systems, video training, multimodal search, deepfake evaluation and software used in research.">
   <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
   <meta property="og:image:alt" content="Sakib Ahamed">
   <meta name="twitter:card" content="summary">
@@ -54,8 +54,9 @@
 <header class="bio">
   <div>
     <h1>Sakib Ahamed</h1>
-    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. I work on machine learning systems, with a particular interest in generative video, speech synthesis and how we evaluate models on unfamiliar data.</p>
-    <p>Previously I worked at Hedra, Replicate and Lenz Labs. I earned my MInf with First Class Honours at the University of Edinburgh, where I studied deepfake detection.</p>
+    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. I build machine learning systems for creative work and study how well models perform on unfamiliar data.</p>
+    <p>At Hedra I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">combined language, image and video models</a> in a single workflow. At Replicate I worked on <a href="/#video-training">training video models</a>, <a href="/#flux-editing">image editing</a>, <a href="/#embeddings">multimodal search</a> and <a href="/#seedvr2">model serving</a>.</p>
+    <p>Before that I led machine learning work at Lenz Labs. I hold an MInf with First Class Honours from the University of Edinburgh, where I studied deepfake detection.</p>
     <address id="contact">zsakib.ahamed@gmail.com</address>
     <nav class="links personal" aria-label="Profiles">
         <a href="/">Homepage</a>
@@ -99,8 +100,10 @@
   </article>
 </section>
 <section aria-labelledby="use">
-  <h2 id="use">Research using my software</h2>
+  <h2 id="use">Projects and research using my software</h2>
   <ul class="entries">
+    <li><span>Video training</span><div>ImpactFrames credits my <a href="/#video-datasets">dataset tool</a> as the basis for its <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ComfyUI extension</a>. Eyal Rabinovich included the tool in a <a href="https://github.com/eyalRR/genai-course/blob/01b1110cef97d547b7928e60f560d534e3c9b274/lessons/section5/exercises/exercise_3_video_generation.ipynb">course exercise on video generation</a>.</div></li>
+    <li><span>Video interpolation</span><div>The authors of <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> merged my integration. Julian Bilcke built a <a href="https://huggingface.co/spaces/jbilcke-hf/ST-MFNet/blob/776f44b347db1e3a156f0ea2d77a8770efd50cc6/Dockerfile">Hugging Face Space</a> on my container.</div></li>
     <li><span>Dograh Research, 2026</span><div>The <a href="https://dograh.com/hub/experiments/tts-verbalization-benchmark">TTS verbalization benchmark</a> tested seven speech models on 1,080 English sentences. Its <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/results/manifests/chatterbox-multilingual.json#L39-L46">run manifest</a> identifies my <a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">Chatterbox Multilingual deployment</a>.</div></li>
     <li><span>Hume AI, 2026</span><div>The authors of <a href="https://arxiv.org/abs/2607.14846">RW-Voice-EQ Bench</a> used my <a href="https://replicate.com/zsxkib/dia">Dia deployment</a> in their evaluation. See <a href="https://arxiv.org/pdf/2607.14846#page=29">Table 4</a> in the preprint.</div></li>
     <li><span>Universitat Ramon Llull, 2024</span><div>Jesús Vaquerizo-Serrano and Marc Arnela describe their <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=3">voice reconstruction workflow</a> in DemetrIA. References 21 and 22 cite <a href="/#voice">my RVC tools</a> under my GitHub handle, zsxkib.</div></li>
@@ -109,7 +112,8 @@
 <section aria-labelledby="open-source">
   <h2 id="open-source">Selected open-source contributions</h2>
   <ul class="entries">
-    <li><span>Video and audio</span><div>I built the <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">MMAudio predictor</a> that <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> integrated for sound effects, and wrote <a href="https://github.com/zsxkib/cog-create-video-dataset/blob/cafb75d6d7425d9233825670767aabd6f66ac062/create-video-dataset.py">video preparation software</a> that <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ImpactFrames</a> built on.</div></li>
+    <li><span>Language and vision</span><div>I wrote interfaces for <a href="https://github.com/zsxkib/cog-google-embeddinggemma-300m/blob/06c8cca6054bde710eb77c09cd6578dbbc0b1397/predict.py">EmbeddingGemma</a> and <a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py">Jina CLIP v2</a> for retrieval and for <a href="https://github.com/zsxkib/cog-molmo-7b-d/blob/802194826fd8b11baab36d5bdd014acca14b3a06/predict.py">Molmo</a> and <a href="https://github.com/zsxkib/cog-blip-3/blob/89665bc0ee244494b54ca3d326bcb7c7926be166/predict.py">BLIP-3</a> for answering questions about images.</div></li>
+    <li><span>Creative tools</span><div>I added <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/290e81afabc3a1d8126e355379603b6c52dd584b">inpainting</a> and <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/a889701951aae1ff882ccf4ff2532ad067945698">image-to-image generation</a> to the FLUX trainer’s prediction code. I also built the <a href="/#mmaudio">MMAudio interface</a> that <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> uses for sound effects.</div></li>
     <li><span>Computer vision</span><div>The teams behind <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a>, <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a> and <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> merged my integrations. The <a href="https://github.com/ToTheBeginning/PuLID/blob/1aa2fc7df4bf51080df39f355f9abdc1cbfefbaa/README.md#L97">PuLID authors</a> credit my demos for portrait generation.</div></li>
   </ul>
 </section>

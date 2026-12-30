@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sakib Ahamed · Machine learning engineer</title>
   <link rel="canonical" href="https://zsxkib.github.io/">
-  <meta name="description" content="Sakib Ahamed, AI engineer at Statecraft. Open-source machine learning, generative video, speech, computer vision and research at the University of Edinburgh.">
+  <meta name="description" content="Sakib Ahamed, AI engineer at Statecraft. Training video models, building creative tools, searching across images and text, and evaluating machine learning systems.">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Sakib Ahamed · Machine learning engineer">
   <meta property="og:url" content="https://zsxkib.github.io/">
-  <meta property="og:description" content="Sakib Ahamed, AI engineer at Statecraft. Open-source machine learning, generative video, speech, computer vision and research at the University of Edinburgh.">
+  <meta property="og:description" content="Sakib Ahamed, AI engineer at Statecraft. Training video models, building creative tools, searching across images and text, and evaluating machine learning systems.">
   <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
   <meta property="og:image:alt" content="Sakib Ahamed">
   <meta name="twitter:card" content="summary">
@@ -55,10 +55,11 @@
 <header class="bio">
   <div>
     <h1>Sakib Ahamed</h1>
-    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. Previously I worked at <a href="https://www.hedra.com/">Hedra</a> and <a href="https://replicate.com/">Replicate</a>. Before that I was lead machine learning engineer at Lenz Labs.</p>
-    <p>At Replicate I built tools for training video models, restoring footage and synthesising speech. Replicate reports <a href="https://replicate.com/zsxkib/mmaudio/versions">5.8 million runs</a> of my <a href="#mmaudio">MMAudio</a> deployment for sound generation and <a href="https://replicate.com/zsxkib/instant-id/versions">1.1 million</a> of my <a href="#instantid">InstantID</a> deployment for portraits.</p>
-    <p>Researchers at Universitat Ramon Llull in Barcelona used <a href="#voice">my voice training tools</a> to <a href="https://dau.url.edu/handle/20.500.14342/6071">recreate a grandfather’s voice</a> from an old cassette tape.</p>
-    <p>I graduated with First Class Honours in Informatics from the <a href="https://informatics.ed.ac.uk/">University of Edinburgh</a>. My <a href="/deepfake-detection/">master’s thesis</a> on deepfake detection was one of the School of Informatics’ <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">40 outstanding projects</a> in 2022.</p>
+    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. Previously at <a href="https://www.hedra.com/">Hedra</a>, I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">brought language, image and video models together</a> into a creative workflow for people trying Hedra for the first time.</p>
+    <p>At <a href="https://replicate.com/">Replicate</a> I chose research I thought developers would find useful, built tools to train and run the models, then wrote <a href="#articles">guides</a> and recorded <a href="#speaking">walkthroughs</a>.</p>
+    <p>Say you want to teach a video model a particular camera move. I built a tool to <a href="#video-datasets">turn your footage into a training set</a> and <a href="#video-training">trainers for HunyuanVideo and Wan2.1</a>. ImpactFrames used my dataset tool as the basis for a <a href="https://github.com/if-ai/ComfyUI-IF_DatasetMkr/blob/ed90a624edc3f552ed67e29936d6cee6a10b8548/README.md#L5-L6">ComfyUI extension</a>.</p>
+    <p>I’ve also worked on <a href="#embeddings">multimodal search</a>, <a href="#flux-editing">image editing</a> and <a href="#seedvr2">GPU memory management</a>. At Lenz Labs I led work to <a href="#early">predict where trains might lose grip</a>.</p>
+    <p>I graduated with First Class Honours in Informatics from the <a href="https://informatics.ed.ac.uk/">University of Edinburgh</a>, where my <a href="/deepfake-detection/">deepfake detection thesis</a> was one of the School’s <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">40 outstanding projects</a> in 2022.</p>
     <nav class="links personal" aria-label="Contact, profiles and links">
         <a href="/profile/#contact">Email</a>
         <span aria-hidden="true">/</span> <a href="/Sakib.Ahamed.CV.pdf">CV</a>
@@ -74,14 +75,15 @@
 <div id="content">
 <section class="catalogue" aria-labelledby="projects">
   <h2 id="projects">Selected work</h2>
-  <p>I publish code as <a href="https://github.com/zsxkib">zsxkib</a>. The <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a>, <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a> and <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> teams have merged my code into their research repositories.</p>
+  <p>I publish code as <a href="https://github.com/zsxkib">zsxkib</a>. The teams behind <a href="https://github.com/Tencent/MimicMotion/pull/23">MimicMotion</a>, <a href="https://github.com/danier97/ST-MFNet/pull/17">ST-MFNet</a> and <a href="https://github.com/instantX-research/InstantID/pull/23">InstantID</a> merged my code into their research repositories.</p>
   <form id="tools" role="search" aria-label="Find a project" hidden>
     <div class="topics" role="group" aria-label="Filter by subject">
       <button type="button" value="all" aria-pressed="true">All work</button>
       <button type="button" value="video" aria-pressed="false">Video</button>
-      <button type="button" value="audio" aria-pressed="false">Speech &amp; audio</button>
+      <button type="button" value="language" aria-pressed="false">Language &amp; search</button>
       <button type="button" value="vision" aria-pressed="false">Computer vision</button>
       <button type="button" value="systems" aria-pressed="false">ML systems</button>
+      <button type="button" value="audio" aria-pressed="false">Speech &amp; audio</button>
       <button type="button" value="research" aria-pressed="false">Research</button>
     </div>
     <div class="controls">
@@ -100,35 +102,7 @@
     <div class="status"><output id="count" aria-live="polite"></output><button type="reset" hidden>Clear filters</button></div>
   </form>
   <div id="work">
-    <article id="mmaudio" data-topics="video audio systems" data-date="2024-12">
-      <a class="figure" href="https://replicate.com/zsxkib/mmaudio" tabindex="-1"><img width="352" height="236" src="/assets/work/mmaudio.svg" alt="A diving cat, a splash and the corresponding audio waveform"></a>
-      <div>
-        <h3><a href="https://replicate.com/zsxkib/mmaudio">MMAudio · Sound for silent video</a></h3>
-        <p class="credit">Replicate, 2024–2025</p>
-        <p>I built the <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">Replicate integration</a> for MMAudio. Give it a silent clip and it returns the video with a synchronised soundtrack. <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> made it the default for sound effects. A developer tested it with a <a href="https://github.com/receptron/mulmocast-cli/commit/5ed5ea97f5ee28383cd4432cdd971d4fdfbdf81b">cat diving into a pool</a>.</p>
-        <div class="links">
-        <a href="https://replicate.com/zsxkib/mmaudio">demo</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">code</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/hkchengrex/MMAudio/blob/974010a026c731054592d8f777218bd9d85a6c24/README.md#L4">MMAudio project</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/edenartlab/eve/blob/2df2754484a3b5530f7d75e398073cd24e491f24/eve/tools/mmaudio/api.yaml#L1-L11">Eden integration</a>
-      </div>
-      </div>
-    </article>
-    <article id="voice" data-topics="audio systems" data-date="2023-12">
-      <a class="figure" href="https://dau.url.edu/handle/20.500.14342/6071" tabindex="-1"><img width="352" height="236" src="/assets/work/cassette.svg" alt="A cassette recording split into speech samples"></a>
-      <div>
-        <h3><a href="https://dau.url.edu/handle/20.500.14342/6071">Voice conversion from a family recording</a></h3>
-        <p class="credit">Replicate, 2023 &nbsp;·&nbsp; DemetrIA, 2024</p>
-        <p>I adapted the data preparation and training stages of RVC for Replicate. Jesús Vaquerizo-Serrano and Marc Arnela used both tools in <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=3">DemetrIA</a>, a study of the technical and ethical questions raised by recreating a relative’s voice.</p>
-        <div class="links">
-        <a href="https://github.com/zsxkib/voice-cloning-create-dataset/commit/08cce93821c9de80de06f7bbcb0feee165228449">dataset code</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/voice-cloning-training/commit/e9eefc42a566b91469c372747c2752255ecc120d">training code</a>
-        <span aria-hidden="true">/</span> <a href="https://replicate.com/blog/how-to-tune-a-realistic-voice-clone">guide</a>
-        <span aria-hidden="true">/</span> <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=9">paper, refs. 21–22</a>
-      </div>
-      </div>
-    </article>
-    <article id="video-datasets" data-topics="video systems vision" data-date="2025-01">
+    <article id="video-datasets" data-topics="video systems vision language" data-date="2025-01">
       <a class="figure" href="https://github.com/zsxkib/cog-create-video-dataset/blob/cafb75d6d7425d9233825670767aabd6f66ac062/create-video-dataset.py" tabindex="-1"><img width="352" height="236" src="/assets/work/dataset.svg" alt="An input video cut into clips, each with a matching caption"></a>
       <div>
         <h3><a href="https://github.com/zsxkib/cog-create-video-dataset/blob/cafb75d6d7425d9233825670767aabd6f66ac062/create-video-dataset.py">Turning one video into a training set</a></h3>
@@ -141,17 +115,42 @@
       </div>
       </div>
     </article>
-    <article id="instantid" data-topics="vision systems" data-date="2024-01">
-      <a class="figure" href="https://replicate.com/zsxkib/instant-id" tabindex="-1"><img width="352" height="236" src="/assets/work/identity.svg" alt="Face keypoints transferred from a reference to a portrait"></a>
+    <article id="embeddings" data-topics="systems language vision" data-date="2025-09">
+      <a class="figure" href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py" tabindex="-1"><img width="352" height="236" src="/assets/work/embeddings.svg" alt="An image and a phrase encoded as vectors for comparison"></a>
       <div>
-        <h3><a href="https://replicate.com/zsxkib/instant-id">InstantID · Portraits from one reference image</a></h3>
-        <p class="credit">InstantX, 2024</p>
-        <p>I packaged InstantID so you can run it locally with one Cog command. My integration downloads the model weights, prepares the input face and returns the generated images. The <a href="https://github.com/instantX-research/InstantID/pull/23">InstantX team</a> reviewed and merged it.</p>
+        <h3><a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py">Searching images with words</a></h3>
+        <p class="credit">Jina CLIP v2 and EmbeddingGemma, 2024–2025</p>
+        <p>How do you find a photo if nobody has tagged it? I built a Jina CLIP v2 interface that turns pictures and descriptions into vectors you can compare directly. For document search, I wrote an <a href="https://github.com/zsxkib/cog-google-embeddinggemma-300m/blob/06c8cca6054bde710eb77c09cd6578dbbc0b1397/predict.py#L106-L189">EmbeddingGemma API</a> that encodes the question differently from the passages it searches. Replicate reports <a href="https://replicate.com/zsxkib/embedding-gemma-300m/versions">1.8 million runs</a> of my EmbeddingGemma deployment.</p>
         <div class="links">
-        <a href="https://replicate.com/zsxkib/instant-id">demo</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/instantX-research/InstantID/tree/main/cog">implementation</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/instantX-research/InstantID/pull/23">code review</a>
-        <span aria-hidden="true">/</span> <a href="https://replicate.com/zsxkib/instant-id/versions">versions</a>
+          <a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py#L109-L187">Jina CLIP code</a>
+          <span aria-hidden="true">/</span> <a href="https://replicate.com/zsxkib/jina-clip-v2/versions">Jina CLIP releases</a>
+          <span aria-hidden="true">/</span> <a href="https://replicate.com/zsxkib/embedding-gemma-300m/versions">EmbeddingGemma releases</a>
+        </div>
+      </div>
+    </article>
+    <article id="flux-editing" data-topics="vision systems" data-date="2024-09">
+      <a class="figure" href="https://replicate.com/ostris/flux-dev-lora-trainer/versions" tabindex="-1"><img width="352" height="236" src="/assets/work/flux-editing.svg" alt="A mask selects a small part of a landscape for editing, while a second path changes the entire image"></a>
+      <div>
+        <h3><a href="https://replicate.com/ostris/flux-dev-lora-trainer/versions">Editing images with a fine-tuned FLUX model</a></h3>
+        <p class="credit">Replicate, 2024</p>
+        <p>I added two ways to edit an existing image with a fine-tuned FLUX model on Replicate. With <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/290e81afabc3a1d8126e355379603b6c52dd584b">inpainting</a>, you supply a mask to pick the area to redraw. With <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/a889701951aae1ff882ccf4ff2532ad067945698">image-to-image generation</a>, you can change the entire picture and control how closely the result follows the original.</p>
+        <div class="links">
+          <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/290e81afabc3a1d8126e355379603b6c52dd584b">inpainting code</a>
+          <span aria-hidden="true">/</span> <a href="https://github.com/firemoon-studio/flux-fine-tuner/commit/a889701951aae1ff882ccf4ff2532ad067945698">image-to-image code</a>
+          <span aria-hidden="true">/</span> <a href="https://replicate.com/ostris/flux-dev-lora-trainer/versions">trainer releases</a>
+        </div>
+      </div>
+    </article>
+    <article id="video-training" data-topics="video systems" data-date="2025-03">
+      <a class="figure" href="https://replicate.com/blog/fine-tune-video" tabindex="-1"><img width="352" height="236" src="/assets/work/hunyuan.jpg" alt="A still from my Replicate fine-tuning walkthrough"></a>
+      <div>
+        <h3><a href="https://replicate.com/blog/fine-tune-video">Fine-tuning HunyuanVideo and Wan2.1</a></h3>
+        <p class="credit">Replicate, 2024–2025</p>
+        <p>I built hosted LoRA trainers for <a href="https://replicate.com/zsxkib/hunyuan-video-lora">HunyuanVideo</a> and <a href="https://replicate.com/zsxkib/wan-lora-trainer">Wan2.1</a>. My Wan trainer takes video clips so the examples can show a camera move or an effect unfolding over time. For HunyuanVideo I automated feature caching, training and conversion to a file you can load in ComfyUI.</p>
+        <div class="links">
+        <a href="https://github.com/zsxkib/cog-comfyui-hunyuan-video/blob/6ddc1d470c37f72e240900ff04bb45f8eccad178/train.py">Hunyuan code</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/diffusion-pipe/blob/09a089abbc466a27cea8a13312e75e4a9ae5d4be/cog_train.py">Wan code</a>
+        <span aria-hidden="true">/</span> <a href="https://www.youtube.com/watch?v=xzXeb9b3nIk">watch demo</a>
       </div>
       </div>
     </article>
@@ -182,45 +181,6 @@
       </div>
       </div>
     </article>
-    <article id="video-training" data-topics="video systems" data-date="2025-03">
-      <a class="figure" href="https://replicate.com/blog/fine-tune-video" tabindex="-1"><img width="352" height="236" src="/assets/work/hunyuan.jpg" alt="A still from my Replicate fine-tuning walkthrough"></a>
-      <div>
-        <h3><a href="https://replicate.com/blog/fine-tune-video">Fine-tuning HunyuanVideo and Wan2.1</a></h3>
-        <p class="credit">Replicate, 2024–2025</p>
-        <p>I built hosted LoRA trainers for <a href="https://replicate.com/zsxkib/hunyuan-video-lora">HunyuanVideo</a> and <a href="https://replicate.com/zsxkib/wan-lora-trainer">Wan2.1</a>. For HunyuanVideo I automated caching the latents and text embeddings, running training and converting the result into a file you can load in ComfyUI.</p>
-        <div class="links">
-        <a href="https://github.com/zsxkib/cog-comfyui-hunyuan-video/blob/6ddc1d470c37f72e240900ff04bb45f8eccad178/train.py">Hunyuan code</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/diffusion-pipe/blob/09a089abbc466a27cea8a13312e75e4a9ae5d4be/cog_train.py">Wan code</a>
-        <span aria-hidden="true">/</span> <a href="https://www.youtube.com/watch?v=xzXeb9b3nIk">watch demo</a>
-      </div>
-      </div>
-    </article>
-    <article id="rankings" data-topics="research vision video" data-date="2026-12">
-      <a class="figure" href="/deepfake-detection/rankings/" tabindex="-1"><img width="352" height="236" src="/assets/work/ranking.svg" alt="Two detector rankings with a different winner under each sampling method"></a>
-      <div>
-        <h3><a href="/deepfake-detection/rankings/">When the runner-up is the safer choice</a></h3>
-        <p class="credit">Interactive research note, 2026</p>
-        <p>I revisited my thesis results. In 8 of 12 comparisons, no detector came first under both ways of preparing the frames. On FaceShifter, the runner-up stayed within 0.013 AUC of both winners. Try changing the margin yourself.</p>
-        <div class="links">
-        <a href="/deepfake-detection/rankings/">interactive note</a>
-        <span aria-hidden="true">/</span> <a href="/deepfake-detection/rankings/compare.py">analysis code</a>
-        <span aria-hidden="true">/</span> <a href="/deepfake-detection/rankings/comparisons.csv">comparisons</a>
-      </div>
-      </div>
-    </article>
-    <article id="chatterbox" data-topics="audio systems" data-date="2025-09">
-      <a class="figure" href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions" tabindex="-1"><img width="352" height="236" src="/assets/work/speech.svg" alt="Speech from one model transcribed by two recognisers"></a>
-      <div>
-        <h3><a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">Chatterbox Multilingual · 23 languages behind one API</a></h3>
-        <p class="credit">Replicate, 2025 &nbsp;·&nbsp; Dograh Research benchmark, 2026</p>
-        <p>I built the Replicate interface for Resemble AI’s model, with a language selector and optional reference audio. <a href="https://dograh.com/hub/experiments/tts-verbalization-benchmark">Dograh Research</a> compared seven speech models on 1,080 English sentences. Its <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/results/manifests/chatterbox-multilingual.json#L39-L46">run record</a> identifies my deployment.</p>
-        <div class="links">
-        <a href="https://github.com/zsxkib/cog-ResembleAI-Chatterbox-Multilingual-TTS/blob/bee82c46ee1f18f546a66277802af4caaec5b915/predict.py#L132-L215">code</a>
-        <span aria-hidden="true">/</span> <a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">version</a>
-        <span aria-hidden="true">/</span> <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/configs/synthetic_en.yaml#L79-L85">benchmark setup</a>
-      </div>
-      </div>
-    </article>
     <article id="wan" data-topics="research video" data-date="2025-03">
       <a class="figure" href="https://replicate.com/blog/wan-21-parameter-sweep" tabindex="-1"><img width="352" height="236" src="/assets/work/wan.jpg" alt="A frame from the Wan2.1 shift experiment"></a>
       <div>
@@ -232,6 +192,32 @@
         <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/blog-wan-2.1-param-sweep">experiment code</a>
         <span aria-hidden="true">/</span> <a href="https://www.youtube.com/watch?v=-neHXRZJKMg">guidance video</a>
         <span aria-hidden="true">/</span> <a href="https://www.youtube.com/watch?v=yBDz6oUMt34">shift video</a>
+      </div>
+      </div>
+    </article>
+    <article id="wikipedia" data-topics="research systems language" data-date="2022-06">
+      <a class="figure" href="https://github.com/zsxkib/TTDS-G35-CW3" tabindex="-1"><img width="352" height="236" src="/assets/work/retrieval.svg" alt="Keyword and vector retrieval feeding a question answering system"></a>
+      <div>
+        <h3><a href="https://github.com/zsxkib/TTDS-G35-CW3">A question-answering search engine for English Wikipedia</a></h3>
+        <p class="credit">University of Edinburgh, 2022</p>
+        <p>With Kenza Amira, Dan Buxton, Wini Lau and Mansoor Ahmad, I built a search engine with keyword and vector indexes. For questions, we used the top three results to generate an answer. Our team won the <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">Best Project Award</a> in Text Technologies for Data Science.</p>
+        <div class="links">
+        <a href="https://github.com/zsxkib/TTDS-G35-CW3">project code</a>
+        <span aria-hidden="true">/</span> <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">team announcement</a>
+      </div>
+      </div>
+    </article>
+    <article id="mmaudio" data-topics="video audio systems" data-date="2024-12">
+      <a class="figure" href="https://replicate.com/zsxkib/mmaudio" tabindex="-1"><img width="352" height="236" src="/assets/work/mmaudio.svg" alt="A diving cat, a splash and the corresponding audio waveform"></a>
+      <div>
+        <h3><a href="https://replicate.com/zsxkib/mmaudio">MMAudio · Sound for silent video</a></h3>
+        <p class="credit">Replicate, 2024–2025</p>
+        <p>I built the <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">Replicate integration</a> for MMAudio. Give it a silent clip and it returns the video with a synchronised soundtrack. <a href="https://github.com/receptron/mulmocast-cli/releases/tag/1.1.0">MulmoCast</a> made it the default for sound effects. Replicate reports <a href="https://replicate.com/zsxkib/mmaudio/versions">5.8 million runs</a> across versions. One developer tested it with a <a href="https://github.com/receptron/mulmocast-cli/commit/5ed5ea97f5ee28383cd4432cdd971d4fdfbdf81b">cat diving into a pool</a>.</p>
+        <div class="links">
+        <a href="https://replicate.com/zsxkib/mmaudio">demo</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/cog-mmaudio/blob/f4f95eea8ef7ec5fc981b32040b74df50be7d1d4/predict.py">code</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/hkchengrex/MMAudio/blob/974010a026c731054592d8f777218bd9d85a6c24/README.md#L4">MMAudio project</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/edenartlab/eve/blob/2df2754484a3b5530f7d75e398073cd24e491f24/eve/tools/mmaudio/api.yaml#L1-L11">Eden integration</a>
       </div>
       </div>
     </article>
@@ -248,15 +234,57 @@
       </div>
       </div>
     </article>
-    <article id="wikipedia" data-topics="research systems" data-date="2022-06">
-      <a class="figure" href="https://github.com/zsxkib/TTDS-G35-CW3" tabindex="-1"><img width="352" height="236" src="/assets/work/retrieval.svg" alt="Keyword and vector retrieval feeding a question answering system"></a>
+    <article id="rankings" data-topics="research vision video" data-date="2026-12">
+      <a class="figure" href="/deepfake-detection/rankings/" tabindex="-1"><img width="352" height="236" src="/assets/work/ranking.svg" alt="Two detector rankings with a different winner under each sampling method"></a>
       <div>
-        <h3><a href="https://github.com/zsxkib/TTDS-G35-CW3">A question-answering search engine for English Wikipedia</a></h3>
-        <p class="credit">University of Edinburgh, 2022</p>
-        <p>With Kenza Amira, Dan Buxton, Wini Lau and Mansoor Ahmad, I built a search engine with keyword and vector indexes. For questions, we used the top three results to generate an answer. Our team won the <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">Best Project Award</a> in Text Technologies for Data Science.</p>
+        <h3><a href="/deepfake-detection/rankings/">When the runner-up is the safer choice</a></h3>
+        <p class="credit">Interactive research note, 2026</p>
+        <p>I revisited my thesis results. In 8 of 12 comparisons, no detector came first under both ways of preparing the frames. On FaceShifter, the runner-up stayed within 0.013 AUC of both winners. Try changing the margin yourself.</p>
         <div class="links">
-        <a href="https://github.com/zsxkib/TTDS-G35-CW3">project code</a>
-        <span aria-hidden="true">/</span> <a href="https://www.linkedin.com/posts/zsakib_teamwork-searchengine-similaritysearch-activity-6944938635905425408-oYfP">team announcement</a>
+        <a href="/deepfake-detection/rankings/">interactive note</a>
+        <span aria-hidden="true">/</span> <a href="/deepfake-detection/rankings/compare.py">analysis code</a>
+        <span aria-hidden="true">/</span> <a href="/deepfake-detection/rankings/comparisons.csv">comparisons</a>
+      </div>
+      </div>
+    </article>
+    <article id="instantid" data-topics="vision systems" data-date="2024-01">
+      <a class="figure" href="https://replicate.com/zsxkib/instant-id" tabindex="-1"><img width="352" height="236" src="/assets/work/identity.svg" alt="Face keypoints transferred from a reference to a portrait"></a>
+      <div>
+        <h3><a href="https://replicate.com/zsxkib/instant-id">InstantID · Portraits from one reference image</a></h3>
+        <p class="credit">Open-source contribution to InstantX, 2024</p>
+        <p>I packaged InstantID so you can run it locally with one Cog command. My integration downloads the model weights, prepares the input face and returns the generated images. The <a href="https://github.com/instantX-research/InstantID/pull/23">InstantX team</a> reviewed and merged it. My <a href="https://replicate.com/zsxkib/instant-id/versions">Replicate deployment</a> has run 1.1 million times across versions.</p>
+        <div class="links">
+        <a href="https://replicate.com/zsxkib/instant-id">demo</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/instantX-research/InstantID/tree/main/cog">implementation</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/instantX-research/InstantID/pull/23">code review</a>
+        <span aria-hidden="true">/</span> <a href="https://replicate.com/zsxkib/instant-id/versions">versions</a>
+      </div>
+      </div>
+    </article>
+    <article id="voice" data-topics="audio systems" data-date="2023-12">
+      <a class="figure" href="https://dau.url.edu/handle/20.500.14342/6071" tabindex="-1"><img width="352" height="236" src="/assets/work/cassette.svg" alt="A cassette recording split into speech samples"></a>
+      <div>
+        <h3><a href="https://dau.url.edu/handle/20.500.14342/6071">Voice conversion from a family recording</a></h3>
+        <p class="credit">Replicate, 2023 &nbsp;·&nbsp; DemetrIA, 2024</p>
+        <p>I adapted the data preparation and training stages of RVC for Replicate. Jesús Vaquerizo-Serrano and Marc Arnela used them to recreate a grandfather’s voice from a cassette tape in <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=3">DemetrIA</a>, a study of the technical and ethical questions raised by recreating a relative’s voice.</p>
+        <div class="links">
+        <a href="https://github.com/zsxkib/voice-cloning-create-dataset/commit/08cce93821c9de80de06f7bbcb0feee165228449">dataset code</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/zsxkib/voice-cloning-training/commit/e9eefc42a566b91469c372747c2752255ecc120d">training code</a>
+        <span aria-hidden="true">/</span> <a href="https://replicate.com/blog/how-to-tune-a-realistic-voice-clone">guide</a>
+        <span aria-hidden="true">/</span> <a href="https://dau.url.edu/bitstream/20.500.14342/6071/1/FAIA-390-FAIA240430.pdf#page=9">paper, refs. 21–22</a>
+      </div>
+      </div>
+    </article>
+    <article id="chatterbox" data-topics="audio systems" data-date="2025-09">
+      <a class="figure" href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions" tabindex="-1"><img width="352" height="236" src="/assets/work/speech.svg" alt="Speech from one model transcribed by two recognisers"></a>
+      <div>
+        <h3><a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">Chatterbox Multilingual · 23 languages behind one API</a></h3>
+        <p class="credit">Replicate, 2025 &nbsp;·&nbsp; Dograh Research benchmark, 2026</p>
+        <p>I built the Replicate interface for Resemble AI’s model, with a language selector and optional reference audio. <a href="https://dograh.com/hub/experiments/tts-verbalization-benchmark">Dograh Research</a> compared seven speech models on 1,080 English sentences. Its <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/results/manifests/chatterbox-multilingual.json#L39-L46">run record</a> identifies my deployment.</p>
+        <div class="links">
+        <a href="https://github.com/zsxkib/cog-ResembleAI-Chatterbox-Multilingual-TTS/blob/bee82c46ee1f18f546a66277802af4caaec5b915/predict.py#L132-L215">code</a>
+        <span aria-hidden="true">/</span> <a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">version</a>
+        <span aria-hidden="true">/</span> <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/configs/synthetic_en.yaml#L79-L85">benchmark setup</a>
       </div>
       </div>
     </article>
@@ -265,8 +293,11 @@
 <section aria-labelledby="open-source">
   <h2 id="open-source">More open-source work</h2>
   <ul class="entries">
+    <li id="visual-questions" data-topics="vision language" data-date="2024-09"><span>Visual question answering</span><div>I built interfaces for <a href="https://github.com/zsxkib/cog-molmo-7b-d/blob/802194826fd8b11baab36d5bdd014acca14b3a06/predict.py#L77-L140">Molmo 7B</a> and <a href="https://github.com/zsxkib/cog-blip-3/blob/89665bc0ee244494b54ca3d326bcb7c7926be166/predict.py#L117-L180">BLIP-3</a>. Both take an image and a question and return a written answer. Try the deployments on Replicate for <a href="https://replicate.com/zsxkib/molmo-7b">Molmo</a> and <a href="https://replicate.com/zsxkib/blip-3">BLIP-3</a>.</div></li>
+    <li id="ic-light" data-topics="vision" data-date="2024-05"><span>IC-Light</span><div>I built a <a href="https://github.com/zsxkib/IC-Light/blob/8bc2600c3ed308dca62109a62946ea847d629a0b/predict.py#L539-L618">relighting tool</a> that lets you pick a direction for the light and describe the scene in words. Replicate reports <a href="https://replicate.com/zsxkib/ic-light/versions">1.8 million runs</a> across versions.</div></li>
+    <li id="qwen2" data-topics="language systems" data-date="2024-06"><span>Qwen2</span><div>My <a href="https://github.com/zsxkib/cog-qwen-2/blob/ea0eeaf7e579fcdfe872ee7b7f5acc61602d0a23/predict.py#L115-L261">text generation server</a> loads models on demand, keeps them in memory for later requests and streams the answer as the <a href="https://replicate.com/zsxkib/qwen2-1.5b-instruct/versions">Qwen2 model</a> generates it.</div></li>
+    <li id="bagel" data-topics="vision language systems" data-date="2025-05"><span>BAGEL</span><div>I wrote the <a href="https://github.com/zsxkib/cog-bagel/blob/69949a07993e217b8092c3969065a3dfb5c1dd3a/predict.py#L69-L136">text-to-image interface</a> for <a href="https://replicate.com/bytedance/bagel/versions">ByteDance’s BAGEL on Replicate</a>, with controls for the random seed, guidance and denoising steps.</div></li>
     <li id="dia" data-topics="audio systems" data-date="2025-04"><span>Dia</span><div>I built an <a href="https://github.com/zsxkib/cog-dia/blob/309afcca2057998de5d096928b51cb4f80b7cc84/predict.py">API for dialogue</a> using Nari Labs’ model. Hume AI evaluated the deployment in <a href="https://arxiv.org/pdf/2607.14846#page=29">RW-Voice-EQ Bench</a>.</div></li>
-    <li id="embeddings" data-topics="systems vision" data-date="2025-09"><span>EmbeddingGemma &amp; Jina CLIP</span><div>My implementation of <a href="https://github.com/zsxkib/cog-google-embeddinggemma-300m/blob/06c8cca6054bde710eb77c09cd6578dbbc0b1397/predict.py#L106-L189">EmbeddingGemma</a> distinguishes search queries from documents. My <a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py">Jina CLIP v2 interface</a> embeds images and text together.</div></li>
     <li id="pulid" data-topics="vision systems" data-date="2024-09"><span>PuLID for FLUX</span><div>The <a href="https://github.com/ToTheBeginning/PuLID/blob/1aa2fc7df4bf51080df39f355f9abdc1cbfefbaa/README.md#L97">PuLID authors</a> credit my two portrait demos. <a href="https://github.com/AIProxyTeam/AIProxySwift/commit/553c5b14f96dc294b907eb3b67f197d00826240d">AIProxy’s Swift library</a> pins my FLUX deployment and uses its input schema.</div></li>
     <li id="mimicmotion" data-topics="video vision" data-date="2024-07"><span>MimicMotion</span><div>Tencent’s team merged my <a href="https://github.com/Tencent/MimicMotion/pull/23">original integration</a>. A maintainer <a href="https://github.com/Tencent/MimicMotion/pull/23#issuecomment-2212954308">asked me</a> to add a checkpoint for up to 72 frames. I made it the default in a <a href="https://github.com/Tencent/MimicMotion/pull/49">second contribution</a>.</div></li>
     <li id="whisper" data-topics="audio video vision systems" data-date="2024-07"><span>Whisper &amp; SAM 2</span><div>I published two versions of Replicate’s <a href="https://replicate.com/openai/whisper/versions">Whisper speech recognition API</a> and packaged <a href="https://replicate.com/meta/sam-2-video/versions">Meta’s SAM 2</a> for segmenting objects in video.</div></li>
@@ -282,23 +313,23 @@
     Brave AI hackathon, Toronto, 21 September 2025. Co-host and featured speaker.</p>
   <ul class="movies">
     <li>
-      <a href="https://www.youtube.com/watch?v=xzXeb9b3nIk"><span class="still"><img width="320" height="180" alt="Plot of deepfake detection results" src="/assets/work/hunyuan.jpg"></span>Fine-tuning a video model</a>
+      <a href="https://www.youtube.com/watch?v=xzXeb9b3nIk"><span class="still"><img width="320" height="180" alt="" src="/assets/work/hunyuan.jpg"></span>Fine-tuning a video model</a>
       <span class="byline">Replicate, 2025</span>
     </li>
     <li>
-      <a href="https://www.youtube.com/watch?v=-neHXRZJKMg"><span class="still"><img width="320" height="180" alt="Plot of deepfake detection results" src="/assets/work/guide.jpg"></span>Wan2.1 · Guidance scale</a>
+      <a href="https://www.youtube.com/watch?v=-neHXRZJKMg"><span class="still"><img width="320" height="180" alt="" src="/assets/work/guide.jpg"></span>Wan2.1 · Guidance scale</a>
       <span class="byline">Replicate, 2025</span>
     </li>
     <li>
-      <a href="https://www.youtube.com/watch?v=yBDz6oUMt34"><span class="still"><img width="320" height="180" alt="Plot of deepfake detection results" src="/assets/work/wan.jpg"></span>Wan2.1 · Shift</a>
+      <a href="https://www.youtube.com/watch?v=yBDz6oUMt34"><span class="still"><img width="320" height="180" alt="" src="/assets/work/wan.jpg"></span>Wan2.1 · Shift</a>
       <span class="byline">Replicate, 2025</span>
     </li>
     <li>
-      <a href="https://www.youtube.com/watch?v=kLqRv0V8UwA"><span class="still"><img width="320" height="180" alt="Plot of deepfake detection results" src="/assets/work/apple-silicon.jpg"></span>Running SD3 on a Mac</a>
+      <a href="https://www.youtube.com/watch?v=kLqRv0V8UwA"><span class="still"><img width="320" height="180" alt="" src="/assets/work/apple-silicon.jpg"></span>Running SD3 on a Mac</a>
       <span class="byline">Sakib Ahamed, 2024</span>
     </li>
     <li>
-      <a href="https://www.youtube.com/watch?v=Kd-ZG3k0fOE"><span class="still"><img width="320" height="180" alt="Plot of deepfake detection results" src="/assets/work/comfyui.jpg"></span>Running SD3 in ComfyUI</a>
+      <a href="https://www.youtube.com/watch?v=Kd-ZG3k0fOE"><span class="still"><img width="320" height="180" alt="" src="/assets/work/comfyui.jpg"></span>Running SD3 in ComfyUI</a>
       <span class="byline">Sakib Ahamed, 2024</span>
     </li>
   </ul>
@@ -317,7 +348,8 @@
 </section>
 <section aria-labelledby="early">
   <h2 id="early">Earlier work</h2>
-  <p>Before I worked on video, I worked on railways. At Lenz Labs we combined weather forecasts, satellite images and sensor readings to predict where trains might lose grip on the rails. A year earlier, at Artificial Lift Performance, I used time series to predict when pumps would need maintenance.</p>
+  <p>At Lenz Labs I was promoted to lead machine learning engineer. We used temporal graph neural networks to predict where trains might lose grip on the rails, combining weather forecasts, satellite images and sensor readings. I automated training and deployment on Azure.</p>
+  <p>During an earlier internship at Artificial Lift Performance I used recurrent neural networks to predict when oil well pumps would need maintenance.</p>
   <p>These days I’m especially interested in how to evaluate models once they leave the lab. If you’re working on that, <a href="/profile/#contact">I’d love to hear from you</a>.</p>
 </section>
 </div>

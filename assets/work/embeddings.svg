@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 236" width="352" height="236" role="img">
+  <title>A picture and a caption become two vectors that can be compared. Illustration.</title>
+  <rect width="352" height="236" fill="#f8fbfd"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#183752">
+    <rect x="23" y="23" width="135" height="82" rx="5" fill="#cfe5f4"/>
+    <circle cx="124" cy="46" r="12" fill="#e39a51"/>
+    <path d="M23 89 60 44 96 82 114 64 158 98V105H23Z" fill="#6186ad"/>
+    <path d="m46 61 14-17 19 20-14-6-4 7-5-8Z" fill="#fff"/>
+    <path d="m23 98 21-19 31 12 22-15 40 17 21-8v20H23Z" fill="#328478"/>
+    <rect x="194" y="23" width="135" height="82" rx="5" fill="#e1f2eb"/>
+    <g font-size="19"><text x="261" y="57">“Sun over</text><text x="261" y="81">the hills”</text></g>
+    <g stroke="#7490a6" fill="none" stroke-width="2.6"><path d="M90 111v21m-7-7 7 7 7-7M261 111v21m-7-7 7 7 7-7"/></g>
+    <g transform="translate(23 142)">
+      <rect width="135" height="26" rx="3" fill="#ccdeef"/>
+      <g fill="#266ca2"><rect width="15" height="26"/><rect x="35" width="15" height="26" opacity=".63"/><rect x="52" width="15" height="26" opacity=".22"/><rect x="69" width="15" height="26" opacity=".88"/><rect x="86" width="15" height="26" opacity=".42"/><rect x="120" width="15" height="26" opacity=".73"/></g>
+    </g>
+    <g transform="translate(194 142)">
+      <rect width="135" height="26" rx="3" fill="#c4e7de"/>
+      <g fill="#18776f"><rect width="15" height="26" opacity=".86"/><rect x="18" width="15" height="26" opacity=".23"/><rect x="35" width="15" height="26" opacity=".57"/><rect x="69" width="15" height="26"/><rect x="86" width="15" height="26" opacity=".29"/><rect x="120" width="15" height="26" opacity=".83"/></g>
+    </g>
+    <path d="M90 176v10h171v-10" fill="none" stroke="#7490a6" stroke-width="2.5"/>
+    <text x="176" y="216" font-size="20" font-weight="700">Compare vectors</text>
+  </g>
+</svg>
