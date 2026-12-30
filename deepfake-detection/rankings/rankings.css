@@ -1,0 +1,54 @@
+main {width:min(88%,43rem);padding-top:2rem}
+.mast {display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.95rem;padding-bottom:1rem;border-bottom:1px solid var(--rule);margin-bottom:2.6rem}
+h1 {font-size:clamp(2.55rem,7vw,4.3rem);letter-spacing:-.05em}
+h2 {font-size:clamp(1.8rem,5vw,2.3rem);line-height:1.12}
+strong {color:var(--ink);font-variant-numeric:tabular-nums}
+p + p,.prose p,section p {margin-top:.94rem}
+figure {margin:1.9rem 0 1.5rem;padding:1.35rem clamp(.9rem,3vw,1.5rem);border-radius:.6rem;background:var(--tint)}
+figure h2 {font-size:clamp(1.6rem,4.5vw,2rem)}
+figcaption p {margin-top:.45rem}
+svg {width:100%;max-width:33rem;display:block;overflow:visible;margin:1.5rem auto .6rem;color:var(--ink);font:500 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+svg text,svg circle {fill:currentColor}
+svg path {stroke:currentColor;stroke-width:1.7;fill:none}
+.guides path {stroke:var(--rule);stroke-width:1}
+.head {color:var(--soft);font-size:11px}
+.vit {color:var(--link)}
+.middle {color:var(--focus);font-weight:700}
+.middle path {stroke-width:3}
+.sources {font-size:.88rem;margin-top:.45rem}
+section {display:block;padding-top:1.6rem;margin-top:2rem}
+#interactive {margin-top:1.4rem}
+label {font-weight:600;color:var(--ink)}
+.control {display:flex;align-items:center;gap:1rem;padding-block:.3rem}
+input {accent-color:var(--link);cursor:pointer}
+input[type=range] {flex:1;min-width:4rem;height:2.6rem;margin:0}
+output {font:600 1.35rem var(--mono);color:var(--link)}
+.shortcuts {display:flex;gap:.45rem;flex-wrap:wrap}
+button {font:550 .9rem var(--mono);border:1px solid var(--soft);border-radius:.36rem;min-height:2.6rem;padding:.35rem .7rem;background:var(--paper);color:var(--ink);cursor:pointer}
+button[aria-pressed=true] {background:var(--link);color:var(--paper);border-color:var(--link)}
+button:hover {border-color:var(--link);text-decoration:underline}
+.check {display:flex;align-items:center;gap:.65rem;font-size:1rem;font-weight:500;margin-top:.9rem;cursor:pointer}
+.check input {flex-shrink:0;margin:0;width:1.23rem;height:1.23rem}
+#summary {font-size:1.21rem;line-height:1.4;color:var(--ink);font-weight:600}
+table {margin-top:.9rem;width:100%;border-collapse:collapse;font-size:1rem}
+th,td {padding:.58rem .3rem;text-align:center;border-bottom:1px solid var(--rule)}
+th:first-child {text-align:left;padding-left:0;font-weight:500}
+thead th {font-size:.9em;color:var(--soft)}
+td,.key b {color:var(--link);font:500 1em var(--mono)}
+td.changed {color:var(--focus);font-weight:650;background:color-mix(in srgb,var(--sun) 8%,transparent)}
+.key {display:flex;flex-wrap:wrap;column-gap:.95rem;row-gap:.18rem}
+.key .symbol {color:var(--focus);font-weight:700}
+code {display:block;font:.95rem/1.55 var(--mono);color:var(--ink);padding:.8rem;margin:1rem 0;border-radius:.3rem;background:var(--tint);overflow-wrap:anywhere}
+@media (max-width:530px) {
+  main {padding-top:1.2rem}
+  .mast {margin-bottom:1.8rem;font-size:.87rem}
+  figure {margin:1.5rem -.42rem}
+  .subtle {font-size:.91rem}
+  table {font-size:clamp(.79rem,3.82vw,.98rem)}
+  button {font-size:.8rem;padding:.3rem .48rem}
+  .key {font-size:.88rem}
+}
+@media print {
+  figure,table {break-inside:avoid}
+  .mast,.control,.shortcuts,label,.links,footer {display:none}
+}

@@ -1,0 +1,25 @@
+scope,test,unit,candidates,random_leaders,random_rows,averaged_leaders,averaged_rows,minimax_choices,choice_random_rows,choice_averaged_rows,required_margin
+all,CDFv2,video,9,ViT/CDFv2/random,5,ViT/CDFv2/average,7,ViT/CDFv2/average,6,7,0.004
+all,CDFv2,image,9,OC-FakeDect1/CDFv2/random,9,OC-FakeDect1/CDFv2/average,11,ViT/CDFv2/average,13,16,0.042
+all,DF,video,9,Meso4/DF*/na,8,ViT/CDFv2/average,27,MesoInception/DF*/na,10,32,0.044
+all,DF,image,9,MesoInception/DF*/na,18,ViT/CDFv2/average,29,ViT/CDFv2/average,21,29,0.019
+all,F2F,video,9,Meso4/F2F*/na | MesoInception/F2F*/na,4 | 3,Meso4/F2F*/na,26,Meso4/F2F*/na,4,26,0.000
+all,F2F,image,9,MesoInception/F2F*/na,15,Meso4/F2F*/na,36,Meso4/F2F*/na,17,36,0.015
+all,NT,video,9,ViT/CDFv2/random,57,ViT/CDFv2/random,82,ViT/CDFv2/random,57,82,0.000
+all,NT,image,9,ViT/CDFv2/average,51,ViT/CDFv2/average,87,ViT/CDFv2/average,51,87,0.000
+all,FSHFT,video,9,Meso4/DF*/na,30,ViT/CDFv2/average,37,MesoInception/DF*/na,31,47,0.013
+all,FSHFT,image,9,ViT/CDFv2/average,44,ViT/CDFv2/average,49,ViT/CDFv2/average,44,49,0.000
+all,FS,video,9,ViT/CDFv2/average,79,ViT/CDFv2/random,65,ViT/CDFv2/average,79,68,0.003
+all,FS,image,9,ViT/CDFv2/average,63,ViT/CDFv2/random,73,ViT/CDFv2/average,63,76,0.003
+different_labels,CDFv2,video,5,Meso4/F2F*/na,43,MesoInception/F2F*/na,40,MesoInception/F2F*/na,53,40,0.019
+different_labels,CDFv2,image,5,MesoInception/F2F*/na,77,MesoInception/F2F*/na,67,MesoInception/F2F*/na,77,67,0.000
+different_labels,DF,video,7,ViT/CDFv2/average,20,ViT/CDFv2/average,27,ViT/CDFv2/average,20,27,0.000
+different_labels,DF,image,7,ViT/CDFv2/average,21,ViT/CDFv2/average,29,ViT/CDFv2/average,21,29,0.000
+different_labels,F2F,video,7,ViT/CDFv2/random,54,ViT/CDFv2/average,75,ViT/CDFv2/average,59,75,0.005
+different_labels,F2F,image,7,ViT/CDFv2/average,55,ViT/CDFv2/average,85,ViT/CDFv2/average,55,85,0.000
+different_labels,NT,video,9,ViT/CDFv2/random,57,ViT/CDFv2/random,82,ViT/CDFv2/random,57,82,0.000
+different_labels,NT,image,9,ViT/CDFv2/average,51,ViT/CDFv2/average,87,ViT/CDFv2/average,51,87,0.000
+different_labels,FSHFT,video,9,Meso4/DF*/na,30,ViT/CDFv2/average,37,MesoInception/DF*/na,31,47,0.013
+different_labels,FSHFT,image,9,ViT/CDFv2/average,44,ViT/CDFv2/average,49,ViT/CDFv2/average,44,49,0.000
+different_labels,FS,video,9,ViT/CDFv2/average,79,ViT/CDFv2/random,65,ViT/CDFv2/average,79,68,0.003
+different_labels,FS,image,9,ViT/CDFv2/average,63,ViT/CDFv2/random,73,ViT/CDFv2/average,63,76,0.003

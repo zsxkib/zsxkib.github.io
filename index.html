@@ -111,19 +111,30 @@
 
 <section aria-labelledby="research">
   <h2 id="research">Research</h2>
+  <div>
+  <article>
+    <div class="meta">Interactive note · December 2026</div>
+    <h3><a href="/deepfake-detection/rankings/">When the runner-up is the safer choice</a></h3>
+    <p>Two ways of preparing video frames gave different winners on FaceShifter. The detector that came second both times stayed within 0.013 AUC of the leader. Try changing the margin across 12 comparisons from my thesis.</p>
+    <a class="go" href="/deepfake-detection/rankings/">Compare the detectors</a>
+  </article>
   <article>
     <div class="meta">University of Edinburgh · MInf · 2022</div>
     <h3>Can a detector spot a new kind of deepfake?</h3>
     <p>I kept the people in my Celeb-DF v2 test set out of training. Then I tested the detector on other kinds of fakes. The same Vision Transformer scored 0.864 AUC on Celeb-DF v2 and 0.586 on FaceSwap.</p>
     <p>My thesis, <em>A.I. Vision for Social Good: Deepfake Video Detection</em>, is on Edinburgh’s <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">outstanding projects list</a>.</p>
-    <a class="go" href="/deepfake-detection/">Explore all 225 results</a>
-    <div class="links"><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">Read the thesis (PDF)</a><a href="/deepfake-detection/table-8-1.csv" download>Results (CSV)</a></div>
+    <div class="links"><a href="/deepfake-detection/">All 225 results →</a><a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf">Read the thesis (PDF)</a><a href="/deepfake-detection/table-8-1.csv" download>Results (CSV)</a></div>
   </article>
+  </div>
 </section>
 
 <section aria-labelledby="open-source">
   <h2 id="open-source">Open source</h2>
   <ul class="entries">
+    <li id="chatterbox"><time datetime="2025-09">Sep 2025</time><div>
+      <h3>Chatterbox Multilingual</h3>
+      <p>I built the <a href="https://github.com/zsxkib/cog-ResembleAI-Chatterbox-Multilingual-TTS/blob/bee82c46ee1f18f546a66277802af4caaec5b915/predict.py#L132-L215">Replicate interface</a> for Resemble AI’s speech model, including language selection and optional reference audio. <a href="https://replicate.com/resemble-ai/chatterbox-multilingual/versions">Replicate</a> links my code to the version listed in <a href="https://github.com/dograh-hq/experiments/blob/cd2ed098bfe7f7649101ec7f4b73e093e2781701/benchmarks/tts-verbalization/configs/synthetic_en.yaml#L79-L85">Dograh’s test configuration</a>.</p>
+    </div></li>
     <li id="embeddings"><time datetime="2025-09">Sep 2025</time><div>
       <h3>Text and image search</h3>
       <p>For <a href="https://github.com/zsxkib/cog-google-embeddinggemma-300m/blob/06c8cca6054bde710eb77c09cd6578dbbc0b1397/predict.py#L106-L189">Google’s EmbeddingGemma</a>, I exposed separate settings for search queries and documents, with vector sizes from 128 to 768. My <a href="https://github.com/zsxkib/cog-jinaai-jina-clip-v2/blob/4e38a540742c018cc9b1f2409a6d8c95168b330c/predict.py">Jina CLIP v2 implementation</a> can embed an image and text in one call.</p>

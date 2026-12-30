@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When the runner‑up is the safer choice · Sakib Ahamed</title>
+  <meta name="description" content="One change to video preprocessing can flip a detector ranking. Explore 12 comparisons from Sakib Ahamed’s Edinburgh thesis and reproduce them from the original table.">
+  <link rel="canonical" href="https://zsxkib.github.io/deepfake-detection/rankings/">
+  <link rel="stylesheet" href="/portfolio.css">
+  <link rel="stylesheet" href="rankings.css">
+  <script defer src="rankings.js"></script>
+</head>
+<body>
+<main id="top">
+  <nav class="mast"><a href="/">← Sakib Ahamed</a><a href="../">All 225 results</a></nav>
+  <header>
+    <p class="meta">Research note · 30 December 2026</p>
+    <h1>When the runner‑up is the safer choice</h1>
+    <p class="intro">Suppose you have to pick a deepfake detector before you know how the video frames will be prepared. Would you pick the one with the highest score?</p>
+    <p>In one test from my Edinburgh thesis, the best way to stay close to first place was to choose a detector that finished <strong>second both times</strong>.</p>
+  </header>
+  <figure aria-labelledby="example-title">
+    <figcaption>
+      <h2 id="example-title">Three detectors, two winners</h2>
+      <p class="subtle">FaceShifter · one score per video · higher AUC is better</p>
+    </figcaption>
+    <svg viewBox="0 0 330 212" role="img" aria-labelledby="plot-title plot-desc">
+      <title id="plot-title">Detector scores cross when the test frames change</title>
+      <desc id="plot-desc">Meso4 goes from 0.704 to 0.631. MesoInception stays second at 0.692 and 0.662. The Vision Transformer goes from 0.663 to 0.675.</desc>
+      <g class="guides"><path d="M150 24V201 M277 24V201"/></g>
+      <g class="head" text-anchor="middle"><text x="150" y="13">Random</text><text x="277" y="13">Averaged</text></g>
+      <g class="meso">
+        <path d="M150 40L277 186" stroke-dasharray="4 3"/>
+        <circle cx="150" cy="40" r="3.5"/><circle cx="277" cy="186" r="3.5"/>
+        <text x="0" y="44">Meso4</text><text x="140" y="44" text-anchor="end">0.704</text><text x="287" y="190">0.631</text>
+      </g>
+      <g class="vit">
+        <path d="M150 122L277 98"/><circle cx="150" cy="122" r="3.5"/><circle cx="277" cy="98" r="3.5"/>
+        <text x="0" y="126">ViT</text><text x="140" y="126" text-anchor="end">0.663</text><text x="287" y="102">0.675</text>
+      </g>
+      <g class="middle">
+        <path d="M150 64L277 124"/><circle cx="150" cy="64" r="4"/><circle cx="277" cy="124" r="4"/>
+        <text x="0" y="68">MesoInception</text><text x="140" y="68" text-anchor="end">0.692</text><text x="287" y="128">0.662</text>
+      </g>
+    </svg>
+    <p class="subtle">Three of nine configurations shown. The two Meso models use pretrained DeepFakes weights. The Vision Transformer (ViT) was trained on averaged Celeb-DF v2 frames.</p>
+    <p class="sources">Table 8.1 · <a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">rows 30, 31, 37, 46, 47</a> and <a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=51">66</a>.</p>
+  </figure>
+  <div class="prose">
+    <p>For each block of 15 face crops, one method picks a frame at random. The other averages the crops into one image. Both methods then average predictions across each video. AUC measures how well the scores separate real videos from fake ones. A score of 0.5 is chance and 1 is perfect separation.</p>
+    <p>Pick Meso4 and you finish <strong>0.044</strong> behind the leader when the frames are averaged. Pick the ViT and you lose <strong>0.041</strong> with random frames. MesoInception trails by just <strong>0.012</strong> and <strong>0.013</strong>. That’s the smallest worst-case gap of all nine configurations here.</p>
+  </div>
+  <section aria-labelledby="cases">
+    <h2 id="cases">How often does the choice change?</h2>
+    <p>Each of six test sets was scored two ways, once per image and once per video. In <strong>8 of 12 comparisons</strong>, no configuration took first place under both frame methods. Allow a margin of 0.010 AUC and that count falls to <strong>5 of 12</strong>.</p>
+    <div id="interactive" hidden>
+      <label for="tolerance">How far behind first is close enough?</label>
+      <div class="control"><input type="range" id="tolerance" min="0" max="50" step="1" value="10"><output for="tolerance" id="value">0.010</output></div>
+      <div class="shortcuts" aria-label="Set an AUC margin">
+        <button type="button" data-gap="0">Exact</button><button type="button" data-gap="10">0.010</button><button type="button" data-gap="20">0.020</button><button type="button" data-gap="50">0.050</button>
+      </div>
+      <label class="check"><input type="checkbox" id="exclude">Exclude matching training and test labels</label>
+      <p id="summary" role="status"></p>
+      <p class="subtle">Each number is the smallest margin that lets one configuration work for both methods. A marked cell exceeds your margin.</p>
+      <table aria-label="Smallest shared margin in AUC">
+        <thead><tr><th scope="col">Test set</th><th scope="col">Video</th><th scope="col">Image</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+      <p class="subtle key"><span><b class="symbol">×</b> Different choices needed</span> <span><b>✓</b> Shared choice possible</span></p>
+    </div>
+    <p id="fallback">The <a href="comparisons.csv">comparison table</a> lists the winner under each method, the best compromise and the source row numbers.</p>
+    <p>Several differences are small. At a margin of just 0.003, one configuration works for both FaceSwap video tests. Another case, Face2Face video, has a tie for first with random frames. One of those two leaders wins on averaged frames, so it counts as a shared choice.</p>
+  </section>
+  <section aria-labelledby="limits">
+    <h2 id="limits">What the table can tell us</h2>
+    <p>This is a retrospective comparison of reported scores. The test sets overlap in source material, and the scores are rounded. The 12 comparisons aren’t independent trials. The margin is a decision threshold. It gives no measure of statistical confidence.</p>
+    <p>Excluding matches drops configurations with the same training and test dataset label, ignoring the asterisk for pretrained weights. At a margin of 0.010 the count falls to 2 of 12. Different labels can still share original footage.</p>
+    <p>I’d report the gap alongside the winner. To check whether it holds up on new videos, the next experiment would choose a detector on separate validation videos, repeat the sampling and test on unseen identities.</p>
+  </section>
+  <section id="method" aria-labelledby="reproduce">
+    <h2 id="reproduce">Reproduce the calculation</h2>
+    <p>The input is Table 8.1 from my 2022 <a href="https://project-archive.inf.ed.ac.uk/ug4/20223047/ug4_proj.pdf#page=50">University of Edinburgh thesis</a>. Nine still-image rows have no frame choice, leaving 216 results. A configuration fixes the detector, training set and training frame method.</p>
+    <p>For each configuration, subtract its score from the best score under each method. Keep the larger of those two gaps. The smallest such gap across configurations is the margin in the table. Ties are preserved.</p>
+    <div class="links"><a href="../table-8-1.csv" download>Input CSV</a><a href="compare.py" download>Python script</a><a href="comparisons.csv" download>All comparisons</a></div>
+    <p class="subtle">Save the script and input together. Run with Python 3.9 or later, using only the standard library.</p>
+    <code>python3 compare.py table-8-1.csv</code>
+    <p class="subtle">The 2022 experiments are mine. This interactive reanalysis uses AI-assisted code and writing. It uses the original measurements and has not been peer reviewed.</p>
+  </section>
+  <footer><a href="../">Explore the original results</a><a href="#top">Back to top ↑</a></footer>
+</main>
+</body></html>
