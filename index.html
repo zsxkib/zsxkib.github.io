@@ -55,7 +55,7 @@
 <header class="bio home">
   <div>
     <h1>Sakib Ahamed</h1>
-    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>. At <a href="https://www.hedra.com/">Hedra</a>, I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">connected language, image and video models</a> to help people make their first video.</p>
+    <p>I’m an AI engineer at <a href="https://statecraft.ai/">Statecraft</a>, where I built <a href="#isometric-cities">Isometric Cities</a> to turn 3D surveys into illustrated maps. At <a href="https://www.hedra.com/">Hedra</a>, I <a href="https://www.linkedin.com/posts/michael-lingelbach-81980917a_if-youve-ever-wrestled-with-getting-a-dozen-activity-7427772249199243264-utvV">connected language, image and video models</a> to help people make their first video.</p>
     <p>At <a href="https://replicate.com/">Replicate</a>, I chose which research to turn into APIs, built <a href="#video-training">training tools</a> and wrote <a href="#articles">guides</a>. <a href="/archive/?view=million">Eight of my deployments</a> have each run more than a million times, including tools for <a href="#embeddings">multimodal search</a>, <a href="#ic-light">relighting photos</a> and <a href="#visual-questions">answering questions about images</a>.</p>
     <p>Researchers in Valencia used my Molmo API to <a href="/in-use/#controls">read industrial controls</a>. In Denmark, artist Andreas Refsgaard used my PuLID deployment for a <a href="/in-use/#kolding">photo booth at Kolding Light Festival</a>. He says 800 people tried it in three days.</p>
     <p>Earlier, I led machine learning at Lenz Labs, <a href="#early">predicting where trains might lose grip</a>. I earned a first-class Master of Informatics at <a href="https://informatics.ed.ac.uk/">the University of Edinburgh</a>, where my <a href="/deepfake-detection/">deepfake detection thesis</a> was one of <a href="https://project-archive.inf.ed.ac.uk/ug4/2022-outstanding.html">40 outstanding projects</a> in 2022.</p>
@@ -125,6 +125,19 @@
     <a id="extended" href="/archive/" hidden>Search the full archive for this term →</a>
   </form>
   <div id="work">
+    <article id="isometric-cities" data-topics="vision systems video" data-date="2026-11">
+      <a class="figure" href="/in-use/#palmanova" tabindex="-1"><img width="800" height="450" src="/assets/work/edinburgh.png" alt="Edinburgh Castle and its courtyard in the isometric map"></a>
+      <div>
+        <h3><a href="/in-use/#palmanova">Isometric Cities</a></h3>
+        <p class="credit">Statecraft Labs, 2026</p>
+        <p>I built a tool that turns survey data into pixel-art maps on a Mac. To keep streets and roofs aligned, I feed the model part of the neighbouring scene every time it draws a new patch. RafDouglas Tommasi adapted the software for <a href="https://github.com/Statecraft-Labs/isometric-cities/pull/2">Linux</a> and used the project to <a href="https://www.linkedin.com/posts/rafdouglas_palmanova-lidar-fotovoltaico-activity-7528710388524343297-h1C-">map Palmanova</a>, a fortress town in Italy shaped like a nine-pointed star.</p>
+        <div class="links">
+          <a href="https://github.com/Statecraft-Labs/isometric-cities/commit/8d1d34cea00b42dd4edbee2ffb427a07b0c694cb">my code</a>
+          <span aria-hidden="true">/</span> <a href="/in-use/#windows">how the patches fit</a>
+          <span aria-hidden="true">/</span> <a href="/in-use/#map-credit">Edinburgh map credits · CC BY-SA 4.0</a>
+        </div>
+      </div>
+    </article>
     <article id="video-datasets" data-topics="video systems vision language" data-date="2025-01">
       <a class="figure" href="https://github.com/zsxkib/cog-create-video-dataset/blob/cafb75d6d7425d9233825670767aabd6f66ac062/create-video-dataset.py" tabindex="-1"><img width="352" height="236" src="/assets/work/dataset.svg" alt="An input video cut into clips, each with a matching caption"></a>
       <div>

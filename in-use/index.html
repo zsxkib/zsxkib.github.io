@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>What people built · Sakib Ahamed</title>
-  <meta name="description" content="An art installation in Denmark, a study of industrial controls in Valencia, video training and open-source tools that use my software.">
+  <meta name="description" content="A map of Palmanova in Italy, a photo booth in Denmark, a study of industrial controls in Valencia and the code behind them.">
   <link rel="canonical" href="https://zsxkib.github.io/in-use/">
   <meta property="og:url" content="https://zsxkib.github.io/in-use/">
   <meta property="og:title" content="What people built · Sakib Ahamed">
-  <meta property="og:description" content="An art installation in Denmark, a study of industrial controls in Valencia, video training and open-source tools that use my software.">
+  <meta property="og:description" content="A map of Palmanova in Italy, a photo booth in Denmark, a study of industrial controls in Valencia and the code behind them.">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://zsxkib.github.io/images/sakib-ahamed.jpg">
   <link rel="icon" href="/assets/sa.svg" type="image/svg+xml">
@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="/portfolio.css">
   <link rel="stylesheet" href="/notes.css">
   <link rel="stylesheet" href="in-use.css">
+  <script defer src="windows.js"></script>
 </head>
 <body>
 <main id="top">
@@ -24,7 +25,7 @@
   <header>
     <h1>What people built</h1>
     <p class="intro">I put Molmo on Replicate so anyone could ask questions about an image. A team in Valencia used it to read dials. At the Australian National University, it became part of an art installation.</p>
-    <nav class="contents" aria-label="On this page"><a href="#installations">Art</a><a href="#controls">Research</a><a href="#training">Video training</a><a href="#software">Software</a><a href="#credits">Credits</a></nav>
+    <nav class="contents" aria-label="On this page"><a href="#installations">Art</a><a href="#palmanova">Maps</a><a href="#controls">Research</a><a href="#training">Video training</a><a href="#software">Software</a><a href="#films">Film</a><a href="#credits">Credits</a></nav>
   </header>
   <section id="installations">
     <figure>
@@ -39,6 +40,39 @@
     <p>In <a href="https://derivative.ca/community-post/fluctuation-time-boundary-%E5%88%BB%E9%99%90%E7%95%8C%E3%81%AE%E3%82%86%E3%82%89%E3%81%8E/68284"><cite>The Fluctuation of the Time Boundary</cite></a>, artist Ken-ichi Kawamura asks visitors to imagine themselves 40 years from now. His installation used <a href="https://replicate.com/zsxkib/clip-age-predictor/versions">my CLIP age predictor</a> to estimate age and <a href="https://replicate.com/yuval-alaluf/sam">Yuval Alaluf’s SAM</a> to transform the face. Kawamura describes a practical problem for a live show. To keep visitors from waiting for the models to start, he called the API every five minutes.</p>
     <h3 id="panic">An image that describes itself</h3>
     <p>The School of Cybernetics at the Australian National University built <a href="https://cybernetics.anu.edu.au/projects/panic/">PANIC!</a>, an installation where a model describes an image and another model draws what it reads. Its <a href="https://github.com/ANUcybernetics/panic/blob/65616482b286efab1532a2680fb45eac5fcabe8d/lib/panic/model.ex#L173-L189">captioning code</a> calls my Molmo API. In <a href="https://github.com/ANUcybernetics/panic/blob/412d78897863854372b14a0ff8eb93f5b59d3d7a/lib/panic/model.ex#L196-L217">a later version</a>, Ben Swift strips quotation marks from the caption before passing it on.</p>
+  </section>
+  <section id="palmanova">
+    <p class="kicker">Isometric Cities · Statecraft Labs · 2026</p>
+    <h2>From Edinburgh to Palmanova</h2>
+    <p>To keep Edinburgh’s buildings in the right places, I started with a 3D view made from laser surveys and street maps. Then I had an image model paint over it, keeping the camera fixed.</p>
+    <figure>
+      <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/examples/edinburgh.png"><img width="800" height="450" src="/assets/work/edinburgh.png" alt="Illustrated stone walls and slate roofs around the courtyard of Edinburgh Castle"></a>
+      <figcaption>Edinburgh Castle, a detail from our <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/examples/edinburgh.png">finished map</a>. Compare it with the <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/examples/edinburgh-source.png">3D source</a>. <a href="#map-credit">Image credits</a></figcaption>
+    </figure>
+    <p>Two days after I <a href="https://github.com/Statecraft-Labs/isometric-cities/commit/8d1d34cea00b42dd4edbee2ffb427a07b0c694cb">published the code</a>, RafDouglas Tommasi <a href="https://github.com/Statecraft-Labs/isometric-cities/pull/2">proposed a Linux port</a>. He connected a new worker to the queue interface I’d written for the Mac. He reported rendering a 1,024 × 1,024 patch of Edinburgh on a laptop with a 6 GB NVIDIA GPU.</p>
+    <p>Four days later, Tommasi shared <a href="https://www.linkedin.com/posts/rafdouglas_palmanova-lidar-fotovoltaico-activity-7528710388524343297-h1C-">his map of Palmanova, Italy</a>. In the video, a slider moves between the 3D model he made from regional LiDAR data and the illustrated nine-pointed fortress town.</p>
+    <h3 id="windows">How the roofs line up</h3>
+    <p>The <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/examples/edinburgh.json">Edinburgh map</a> is 3,456 × 1,803 pixels. The model paints just 1,024 × 1,024 at a time. If you draw each square independently, a roof that crosses a boundary can change shape halfway through.</p>
+    <p>My <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/source/context_infill.py#L143-L170">painting loop</a> gives each new square the work already on the canvas. Where the squares overlap, I <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/source/context_infill.py#L28-L41">blend the edges</a> over 128 pixels.</p>
+    <figure id="window-demo" hidden>
+      <div class="key"><span>Already painted</span><span>Current square</span><span>Overlap</span></div>
+      <svg role="img" aria-label="Position of each square on the Edinburgh canvas" viewBox="0 0 3456 1803" width="3456" height="1803">
+        <defs><pattern id="stripes" width="52" height="52" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="52" height="52" fill="#fff2d2"/><rect width="15" height="52" fill="#ad6710"/></pattern></defs>
+        <rect width="3456" height="1803" fill="#edf1f6"/>
+        <g id="previous-windows" fill="#a4c0da"></g>
+        <g id="tile-grid" fill="none" stroke="#46627e" stroke-width="5" stroke-dasharray="19 18"></g>
+        <rect id="current-window" width="1024" height="1024" fill="#06665e"/>
+        <g id="tile-overlaps" fill="url(#stripes)"></g>
+        <rect id="tile-border" width="1024" height="1024" fill="none" stroke="#083e37" stroke-width="16"/>
+      </svg>
+      <label for="window-step">Edinburgh <output for="window-step" id="window-number"></output></label>
+      <input id="window-step" type="range" min="1" max="10" step="1" value="7">
+      <figcaption id="window-explanation"></figcaption>
+    </figure>
+    <details id="map-credit"><summary>Edinburgh map credits and licence</summary>
+      <p><a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/examples/readme/edinburgh.png">Edinburgh Castle</a> by Statecraft Labs, shared unchanged under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Contains Scottish Government and Fugro LiDAR Phase 5 data, Crown copyright 2020–2021, <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">OGL v3</a>. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors, ODbL</a>.</p>
+      <p>The palette draws on Andrew Shiva’s <a href="https://commons.wikimedia.org/wiki/File:Scotland-2016-Aerial-Edinburgh_Castle.jpg">Edinburgh Castle photograph</a> on Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The <a href="https://github.com/Statecraft-Labs/isometric-cities/blob/c4f26475fc87c74177b1feef2b77a968a0d89cfa/examples/README.md">project notes</a> describe the source data, model and hand corrections.</p>
+    </details>
   </section>
   <section id="controls">
     <p class="kicker">Computer vision · Universitat Politècnica de València · 2025</p>
@@ -78,6 +112,8 @@
     <p>These links go to the code that selects a model, calls a release or offers it as an option.</p>
     <dl>
       <div id="extrapolate"><dt>Extrapolate</dt><dd>Steven Tey’s app includes an <a href="https://github.com/steven-tey/extrapolate/blob/90031932a6492e15ee92ae16a9d9e9271440f2c3/components/age-predict-modal.tsx#L134-L136">age prediction form</a>. The <a href="https://github.com/steven-tey/extrapolate/blob/90031932a6492e15ee92ae16a9d9e9271440f2c3/app/actions/uploadAgePredict.ts#L49-L55">server request</a> uses a 64-character version ID. It matches <a href="https://replicate.com/zsxkib/clip-age-predictor/versions">my CLIP age predictor</a>, the same tool Kawamura used in his installation.</dd></div>
+      <div id="trusteval"><dt>TrustEval</dt><dd>The authors of this <a href="https://aclanthology.org/2025.naacl-demo.8/">evaluation toolkit</a> pinned <a href="https://replicate.com/zsxkib/idefics3/versions/b06f5f6b6249b27d0b00d1b794240e5641190d1582ad68c40ef53778459bb593">my Idefics3 release</a> in both their <a href="https://github.com/TrustGen/TrustEval-toolkit/blob/0334fef00c60728a4cc145754a613b3e99a057c0/trusteval/src/generation/handlers/api_handler.py#L367-L418">synchronous and asynchronous calls</a>. Their code sends a question and an image to <a href="https://github.com/zsxkib/cog-idefics3/blob/063ecbe92b25d488d2502131d3b613ed2aaa5ca3/predict.py#L72-L140">my interface</a>.</dd></div>
+      <div id="gu-systems"><dt>GU-Systems</dt><dd>Another use for the Molmo release in the Valencia study is <a href="https://github.com/SamthinkGit/GU-systems/blob/aacbfc68cad4ceb1792eb25d5bb16069ad21ccc2/action_space/vision/molmo_multiple/actions.py#L9-L25">finding buttons on a screen</a>. The project asks <a href="https://github.com/SamthinkGit/GU-systems/blob/aacbfc68cad4ceb1792eb25d5bb16069ad21ccc2/action_space/vision/molmo_multiple/request.py#L14-L30">my API</a> to point to matching objects. Its <a href="https://github.com/SamthinkGit/GU-systems/blob/aacbfc68cad4ceb1792eb25d5bb16069ad21ccc2/cognition_layer/tools/vision/molmo/description2coordinates.py#L69-L96">second implementation</a> identifies the same release by its version number alone.</dd></div>
       <div id="nodetool"><dt>NodeTool</dt><dd>I found <strong>17 of my deployments</strong> in the <a href="https://unpkg.com/@nodetool-ai/replicate-nodes@0.8.32/dist/replicate-manifest.json">shipped list of nodes</a> for version 0.8.32. They include <a href="https://github.com/nodetool-ai/nodetool/blob/1d20b244ac06750ebbd9427102dc1b79e0a26a1e/packages/runtime/src/providers/replicate-provider.ts#L978-L988">Jina CLIP v2</a> for representing images and text in the same search space, <a href="https://github.com/nodetool-ai/nodetool/blob/1d20b244ac06750ebbd9427102dc1b79e0a26a1e/packages/replicate-codegen/src/configs/image-upscale.ts#L133-L152">four upscalers</a> and tools for <a href="https://github.com/nodetool-ai/nodetool/blob/1d20b244ac06750ebbd9427102dc1b79e0a26a1e/packages/replicate-codegen/src/configs/image-generate.ts#L607-L617">relighting and editing</a>.</dd></div>
       <div id="clapper"><dt>Clapper</dt><dd>Julian Bilcke’s video editor offers a <a href="https://github.com/jbilcke-hf/clapper/blob/5efef3dea30e84a8ebeeac86f1d70baa3804a6f1/packages/app/src/services/editors/workflow-editor/workflows/replicate/defaultWorkflows.ts#L45-L57">FLUX PuLID workflow</a> credited to <code>@zsxkib</code>. Its <a href="https://github.com/jbilcke-hf/clapper/blob/5efef3dea30e84a8ebeeac86f1d70baa3804a6f1/packages/app/src/app/api/resolve/providers/replicate/index.ts#L71-L137">Replicate integration</a> handles the request. It uses the same model as the Kolding photo booth.</dd></div>
       <div id="aiproxy"><dt>AIProxySwift</dt><dd>The Swift library’s <a href="https://github.com/AIProxyTeam/AIProxySwift/blob/99624f90106ad072bdddc4c35af3029d5e59ab19/Sources/AIProxy/Replicate/ReplicateService+Convenience.swift#L160-L178">image generation method</a> defaults to the same <a href="https://replicate.com/bytedance/flux-pulid/versions">PuLID for FLUX release</a> as Clapper, <code>8baa7ef2</code>. Developers can override it.</dd></div>
@@ -85,8 +121,13 @@
       <div id="flowrabbit"><dt>Flowrabbit Studio</dt><dd>Its <a href="https://github.com/FlowrabbitStudio/flowrabbit-studio/blob/60267e38010b308e5650c02c5a96ac9e291235ac/studio/src/util/aimodels/image.js#L3813-L3818">image inpainting tool</a> fills in a selected area of a picture. Its <a href="https://github.com/FlowrabbitStudio/flowrabbit-studio/blob/60267e38010b308e5650c02c5a96ac9e291235ac/studio/src/util/aimodels/image.js#L3892-L3898">request template</a> specifies <a href="https://replicate.com/zsxkib/flux-dev-inpainting/versions/11cca3274341de7aef06f04e4dab3d651ea8ac04eff003f23603d4fdf5b56ff0">my FLUX release</a> by its full version ID.</dd></div>
       <div id="hackclub"><dt>Hack Club AI</dt><dd>Its Replicate configuration includes <a href="https://github.com/hackclub/ai/blob/fc356432ca22d85085d04d038a0b7c6471372cca/src/config/replicate-models.ts#L56-L61">IC-Light Background</a> for relighting and <a href="https://github.com/hackclub/ai/blob/fc356432ca22d85085d04d038a0b7c6471372cca/src/config/replicate-models.ts#L16-L21">Dia</a> for dialogue. The <a href="https://github.com/hackclub/ai/blob/fc356432ca22d85085d04d038a0b7c6471372cca/src/config/allowed-replicate-model-versions.json#L2-L31">list of permitted versions</a> includes five of my releases across the two tools.</dd></div>
       <div id="interpolation"><dt>Video interpolation</dt><dd>A <a href="https://huggingface.co/spaces/najimino/video/blob/c631eaaf1a8d0945844131fbde9059dda905ae5f/app.py#L135-L195">Hugging Face Space by najimino</a> chained two of my APIs together in 2023. AnimateDiff generated the clip, then ST-MFNet filled in the motion between frames.</dd></div>
+      <div id="atelier"><dt>Atelier</dt><dd>In <a href="https://github.com/wiztools/atelier/releases/tag/v0.1.9">version 0.1.9</a>, the desktop app <a href="https://github.com/wiztools/atelier/blob/76a95a56a81ab534146e7db69d7200b0d6fa9da8/replicate_client.go#L158-L165">defaults to my MMAudio deployment</a> for video sound effects when the user selects Replicate and leaves the model blank. The <a href="https://github.com/wiztools/atelier/blob/76a95a56a81ab534146e7db69d7200b0d6fa9da8/audio_provider_test.go#L444-L510">tests</a> also cover my ThinkSound interface.</dd></div>
       <div id="foley"><dt>ClipForge</dt><dd>For product videos, the editor offers a <a href="https://github.com/xixihhhh/clipforge/blob/69854e82af245b91d3230b620ba9ab030c538ff8/docs/releases/v0.13.0.md#L54">sound effects option</a> that calls <a href="https://github.com/xixihhhh/clipforge/blob/69854e82af245b91d3230b620ba9ab030c538ff8/src/lib/providers/foley-sfx.ts#L701-L743">my MMAudio deployment</a>. One example is the sound of a drink being poured in sync with the picture.</dd></div>
     </dl>
+  </section>
+  <section id="films">
+    <h2>Adding sound to a silent clip</h2>
+    <p>@merijnvanes listed <a href="https://x.com/merijnvanes/status/1911699040024117411">my MMAudio deployment</a> alongside FLUX and Kling in the credits for <a href="https://x.com/merijnvanes/status/1911699038493192537"><em>A dune beyond</em></a>. @kennycruzado used the same tool for <a href="https://x.com/kennycruzado/status/1950594095283417223">a Beetle driving along a beach</a> and again on a pair of <a href="https://x.com/kennycruzado/status/1957692691245900233">Wan2.2 clips</a>.</p>
   </section>
   <section id="credits">
     <h2>Project credits and citations</h2>
